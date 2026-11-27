@@ -1,0 +1,165 @@
+{
+  "id": "pastiglie-dischi-anteriori",
+  "titolo": "Pastiglie e dischi anteriori",
+  "sistema": "freni",
+  "difficolta": 2,
+  "minuti": {
+    "valore": {
+      "min": 90,
+      "max": 180
+    },
+    "unita": "min",
+    "nota": "stima per un principiante, entrambi i lati"
+  },
+  "giudizio": "fai_da_te_esperto",
+  "giudizioSpiegazione": "Si può fare a casa con cric, cavalletti e chiave dinamometrica, ma sono i freni: un errore non si scopre in garage ma in frenata. Se è la prima volta, fallo con qualcuno che l'ha già fatto, o lascialo al meccanico.",
+  "introduzione": "Dischi e pastiglie si cambiano sempre su entrambe le ruote dello stesso asse. I dischi vanno cambiati se sono sotto lo spessore minimo, rigati o con spessore irregolare; le pastiglie si cambiano sempre insieme ai dischi.",
+  "attrezzi": [
+    "cric",
+    "cavalletti",
+    "chiave-ruote",
+    "bussole-set",
+    "cricchetto",
+    "chiave-dinamometrica",
+    "arretra-pistoncino",
+    "spazzola-ferro",
+    "calibro"
+  ],
+  "ricambi": [
+    {
+      "nome": "Coppia di dischi anteriori 258 mm",
+      "costo": {
+        "valore": 66,
+        "unita": "€",
+        "fonti": [
+          "autodoc-ferodo-ddf1740"
+        ],
+        "nota": "un esempio di listino (nov. 2026): verifica la compatibilità con il tuo telaio"
+      },
+      "codici": [
+        "Ferodo DDF1740"
+      ]
+    },
+    {
+      "nome": "Pastiglie anteriori (set)",
+      "costo": {
+        "valore": {
+          "min": 25,
+          "max": 50
+        },
+        "unita": "€",
+        "nota": "stima di gioco"
+      },
+      "codici": []
+    }
+  ],
+  "datiTecnici": [
+    "coppia-bulloni-ruota",
+    "coppia-perni-pinza",
+    "coppia-staffa-pinza",
+    "disco-anteriore-diametro",
+    "disco-anteriore-spessore-min",
+    "pastiglie-spessore-min",
+    "liquido-freni"
+  ],
+  "avvisi": [
+    "auto-sollevata",
+    "impianto-frenante"
+  ],
+  "passi": [
+    {
+      "id": "allenta",
+      "testo": "Apri il tappo del serbatoio del liquido freni e avvolgilo con uno straccio. Con l'auto a terra allenta di mezzo giro i bulloni della ruota.",
+      "attrezzo": "chiave-ruote",
+      "testoGioco": "Allenta i bulloni della ruota con l'auto ancora a terra. Che cosa usi?"
+    },
+    {
+      "id": "solleva",
+      "testo": "Solleva l'anteriore dal punto previsto e appoggialo sui cavalletti. Solo allora togli la ruota.",
+      "attrezzo": "cavalletti",
+      "testoGioco": "L'auto è sollevata con il cric. Prima di togliere la ruota, su cosa la appoggi?",
+      "avviso": "auto-sollevata"
+    },
+    {
+      "id": "perni",
+      "testo": "Per le sole pastiglie: svita la vite della colonnetta inferiore tenendo ferma la colonnetta con una seconda chiave, ruota la pinza verso l'alto e bloccala. Se cambi i dischi svita anche quella superiore e appendi la pinza con un filo: non deve restare appesa al tubo.",
+      "attrezzo": "bussole-set",
+      "testoGioco": "Svita i perni guida della pinza. Che cosa usi?"
+    },
+    {
+      "id": "pastiglie-vecchie",
+      "testo": "Togli le pastiglie e i due fermi di guida (vanno sostituiti). Guarda se sono consumate in modo uguale: una molto più consumata dell'altra indica una pinza che non scorre."
+    },
+    {
+      "id": "staffa",
+      "testo": "Se cambi i dischi, svita le due viti del supporto della pinza e sfila il disco, senza aprire il circuito dei freni."
+    },
+    {
+      "id": "mozzo",
+      "testo": "Pulisci il mozzo dalla ruggine: anche un po' di sporco sotto il disco lo fa ondeggiare e vibrare.",
+      "attrezzo": "spazzola-ferro",
+      "testoGioco": "Il mozzo è arrugginito dove appoggia il disco. Con che cosa lo pulisci?"
+    },
+    {
+      "id": "disco-nuovo",
+      "testo": "Pulisci il disco nuovo dal prodotto protettivo, montalo, rimonta il supporto e serralo alla coppia indicata. Con dischi nuovi servono sempre pastiglie nuove, e si cambiano su tutti e due i lati.",
+      "attrezzo": "chiave-dinamometrica",
+      "datoTecnico": "coppia-staffa-pinza",
+      "testoGioco": "Serra le viti della staffa della pinza alla coppia indicata. Con che cosa?"
+    },
+    {
+      "id": "pistoncino",
+      "testo": "Controlla il parapolvere e spingi il pistoncino della pinza fino in fondo con un attrezzo adatto, controllando che il liquido nel serbatoio non trabocchi.",
+      "attrezzo": "arretra-pistoncino",
+      "testoGioco": "Le pastiglie nuove sono più spesse: devi far rientrare il pistoncino della pinza. Che cosa usi?"
+    },
+    {
+      "id": "pastiglie-nuove",
+      "testo": "Monta i fermi nuovi e le pastiglie, senza toccare la superficie d'attrito con le dita unte, controlla le piastrine antirumore e rimetti la pinza."
+    },
+    {
+      "id": "serra-perni",
+      "testo": "Serra le viti delle colonnette alla coppia indicata.",
+      "datoTecnico": "coppia-perni-pinza"
+    },
+    {
+      "id": "ruota",
+      "testo": "Rimonta la ruota, togli i cavalletti, abbassa l'auto e serra i bulloni alla coppia indicata, a croce.",
+      "datoTecnico": "coppia-bulloni-ruota"
+    },
+    {
+      "id": "pompa",
+      "testo": "Prima di muoverti pompa il pedale del freno finché torna duro. Controlla il livello del liquido."
+    },
+    {
+      "id": "rodaggio",
+      "testo": "Prova a bassa velocità e per i primi 500 km circa evita frenate brusche: pastiglie e dischi devono assestarsi."
+    }
+  ],
+  "erroriTipici": [
+    "Mettersi sotto l'auto sorretta solo dal cric.",
+    "Lasciare la pinza appesa al tubo del freno, che si danneggia.",
+    "Non pulire il mozzo: il disco nuovo vibra subito.",
+    "Partire senza aver pompato il pedale: alla prima frenata il pedale va a fondo.",
+    "Cambiare i freni di un solo lato.",
+    "Toccare dischi e pastiglie con dita sporche di grasso o olio."
+  ],
+  "gioco": {
+    "distrattoriAttrezzi": [
+      "chiave-a-pappagallo",
+      "martello",
+      "cacciavite",
+      "saldatrice",
+      "compressore-molle"
+    ]
+  },
+  "fonti": [
+    "haynes-mk7-2013-manutenzione",
+    "fofiesta7-pinza",
+    "fiestastoc-pinza",
+    "ford-shop-dischi-258",
+    "wilco-disco-258",
+    "foc-vibrazioni-freni",
+    "rta-216-fiesta-vi"
+  ]
+}

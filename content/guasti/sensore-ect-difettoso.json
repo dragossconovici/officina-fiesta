@@ -1,0 +1,18 @@
+{
+  "id": "sensore-ect-difettoso",
+  "nome": "Sensore temperatura liquido (ECT) che legge male",
+  "componente": "sensore-ect",
+  "spiegazione": "Il sensore della temperatura dice alla centralina che il motore è più caldo di quanto sia. A freddo la centralina inietta quindi meno benzina di quanta ne serve e il motore fatica a partire. A motore caldo la lettura torna giusta e il problema sparisce. Spesso non c’è nessun codice di errore, perché il valore resta plausibile.",
+  "sintomi": [
+    "avviamento-lungo-freddo",
+    "consumi-alti"
+  ],
+  "riparazione": "Sostituzione del sensore (si perde un po’ di liquido di raffreddamento, da rabboccare e spurgare).",
+  "frequenza": "possibile",
+  "fonti": [
+    "camperonline-gpl-riparte-male"
+  ],
+  "osservazioni": {
+    "obd-temperatura-freddo": "sballata"
+  }
+}

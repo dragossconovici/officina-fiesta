@@ -1,0 +1,22 @@
+{
+  "id": "ronzio-velocita",
+  "titolo": "Ronzio che aumenta con la velocità",
+  "difficolta": 1,
+  "racconto": "Da qualche settimana, in strada extraurbana, sento un ronzio, tipo un aereo lontano, che cresce con la velocità. In città quasi non lo sento.",
+  "domandeCliente": [
+    { "domanda": "Cambia se acceleri o se vai in folle?", "risposta": "No, dipende solo da quanto vado veloce, non dal motore." },
+    { "domanda": "Da dove sembra venire?", "risposta": "Non saprei, forse da un lato... ma non sono sicuro." },
+    { "domanda": "Hai cambiato le gomme di recente?", "risposta": "No, le gomme hanno qualche anno." },
+    { "domanda": "Lo senti anche in frenata?", "risposta": "Frenando non cambia." }
+  ],
+  "guastiPossibili": [
+    { "guasto": "cuscinetto-anteriore-usurato", "peso": 3 },
+    { "guasto": "mozzo-posteriore-usurato", "peso": 2 },
+    { "guasto": "pneumatici-dentellati", "peso": 2 }
+  ],
+  "controlliDisponibili": ["prova-strada-ronzio", "ispezione-pneumatici", "ruota-anteriore-sollevata", "ruota-posteriore-sollevata"],
+  "sostituzioniPossibili": ["cuscinetto-anteriore", "mozzo-posteriore", "gomme-posteriori"],
+  "percorsoConsigliato": ["prova-strada-ronzio", "ispezione-pneumatici", "ruota-anteriore-sollevata", "ruota-posteriore-sollevata"],
+  "ragionamento": "Il cliente ha già dato l'indizio più importante: il rumore segue la velocità, non i giri del motore. Quindi viene da qualcosa che gira con le ruote: cuscinetti o gomme.\n\nUn buon meccanico comincia gratis: la prova su strada (se il ronzio cambia in curva il carico si sposta su un cuscinetto; se cambia con l'asfalto è più probabile la gomma) e la mano sul battistrada. Solo dopo solleva l'auto e prova ogni ruota a mano: il cuscinetto consumato ha un filo di gioco e gira ruvido.\n\nAttenzione al lato: in curva a destra l'auto si appoggia sulle ruote di sinistra, quindi un ronzio che cresce curvando a destra indica un cuscinetto sinistro. E le gomme dentellate ingannano spesso: prima di ordinare un cuscinetto, guarda il battistrada.",
+  "fonti": ["tyrepower-ronzio", "7zap-ronzio-gomme", "repxpert-cuscinetti", "foc-cuscinetto-post"]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "serbatoio-benzina", "nome": "Serbatoio benzina", "sistema": "alimentazione-benzina", "svgId": "serbatoio-benzina",
+    "cosaFa": "Contiene la benzina e, immerso dentro, il gruppo pompa con il galleggiante del livello.",
+    "comeSiRompe": "Raramente si rompe. Il problema tipico di un'auto a GPL è la benzina che resta mesi nel serbatoio e invecchia: perde le parti più volatili e si accende peggio a freddo.",
+    "sintomi": ["avviamento-lungo-freddo"],
+    "collegatoA": ["pompa-benzina", "canister"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "pompa-benzina", "nome": "Pompa benzina (con valvola di non ritorno)", "sistema": "alimentazione-benzina", "svgId": "pompa-benzina",
+    "cosaFa": "Pompa elettrica nel serbatoio che spinge la benzina verso il motore in pressione. Quando giri la chiave la senti ronzare un paio di secondi: sta mettendo in pressione il circuito. Contiene una [[valvola-non-ritorno]] che tiene la pressione a motore spento.",
+    "comeSiRompe": "Con l'età la valvola di non ritorno non chiude più bene: durante una lunga sosta la benzina torna indietro e il circuito si svuota. La pompa stessa può indebolirsi e non arrivare alla pressione giusta. Su un'auto a GPL lavora poco ma non per questo dura di più: la benzina vecchia e i lunghi periodi fermi non la aiutano.",
+    "sintomi": ["avviamento-lungo-freddo"],
+    "collegatoA": ["serbatoio-benzina", "rail-benzina", "centralina-motore"],
+    "datiTecnici": ["pressione-benzina"],
+    "procedure": []
+  },
+  {
+    "id": "rail-benzina", "nome": "Tubazioni e flauto (rail)", "sistema": "alimentazione-benzina", "svgId": "rail-benzina",
+    "cosaFa": "Un tubo porta la benzina dal serbatoio al vano motore; il [[rail]] la distribuisce ai quattro iniettori.",
+    "comeSiRompe": "Raccordi che trasudano benzina (odore di benzina). Se presente, la valvolina di prova sul flauto serve per collegare il manometro.",
+    "sintomi": [],
+    "collegatoA": ["pompa-benzina", "iniettori-benzina"],
+    "datiTecnici": ["pressione-benzina"],
+    "procedure": []
+  },
+  {
+    "id": "iniettori-benzina", "nome": "Iniettori benzina", "sistema": "alimentazione-benzina", "svgId": "iniettori-benzina",
+    "cosaFa": "Quattro [[iniettore|iniettori]] che spruzzano benzina nel [[collettore]], uno per cilindro. La centralina decide per quanto tempo restano aperti. Quando viaggi a gas restano chiusi e la centralina gas usa i loro comandi per pilotare gli iniettori GPL.",
+    "comeSiRompe": "Si sporcano e spruzzano male, oppure non chiudono bene e gocciolano a motore spento (la pressione cala e il cilindro si allaga). Su un'auto a GPL lavorano poco e con benzina vecchia.",
+    "sintomi": ["avviamento-lungo-freddo", "minimo-irregolare"],
+    "collegatoA": ["rail-benzina", "centralina-motore", "centralina-gpl"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "canister", "nome": "Canister (filtro vapori benzina)", "sistema": "alimentazione-benzina", "svgId": "canister",
+    "cosaFa": "Un barattolo di carbone attivo che raccoglie i vapori di benzina del serbatoio, invece di farli uscire nell'aria. A motore acceso una valvola li fa aspirare e bruciare.",
+    "comeSiRompe": "La valvola di spurgo resta aperta: i vapori entrano nel collettore quando non dovrebbero. Il sintomo tipico è l'avviamento difficile subito dopo il rifornimento.",
+    "sintomi": [],
+    "collegatoA": ["serbatoio-benzina", "centralina-motore"],
+    "datiTecnici": [],
+    "procedure": []
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "procedura": "pastiglie-dischi-anteriori",
+  "id": "disco-spessore-irregolare",
+  "nome": "Dischi anteriori con spessore irregolare e depositi",
+  "componente": "disco-anteriore",
+  "spiegazione": "Il disco ha zone con più materiale di pastiglia depositato e spessore non uniforme: a ogni giro la pastiglia spinge in modo diverso e pedale e volante vibrano.",
+  "sintomi": [
+    "vibrazione-frenata"
+  ],
+  "riparazione": "Sostituzione di dischi e pastiglie anteriori; controllo del mozzo.",
+  "frequenza": "documentata",
+  "fonti": [
+    "foc-dischi-1-25",
+    "foc-vibrazioni-freni"
+  ],
+  "osservazioni": {
+    "prova-frenata": "vibra",
+    "comparatore-disco": "irregolare"
+  }
+}

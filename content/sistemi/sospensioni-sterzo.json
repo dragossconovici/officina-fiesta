@@ -1,0 +1,26 @@
+{
+  "id": "sospensioni-sterzo",
+  "nome": "Sospensioni e sterzo",
+  "ordine": 9,
+  "descrizione": "Davanti montanti MacPherson, dietro ponte torcente; servosterzo elettrico.",
+  "svg": "sospensioni-sterzo.svg",
+  "componenti": [
+    "montante-anteriore",
+    "supporto-montante",
+    "biellette",
+    "barra-stabilizzatrice",
+    "braccio-inferiore",
+    "cuscinetto-anteriore",
+    "sterzo-epas",
+    "ponte-posteriore",
+    "ammortizzatore-posteriore",
+    "mozzo-posteriore"
+  ],
+  "avvisi": [
+    "auto-sollevata",
+    "molle-compresse",
+    "airbag"
+  ],
+  "soloInstallatore": false,
+  "stato": "completo"
+}

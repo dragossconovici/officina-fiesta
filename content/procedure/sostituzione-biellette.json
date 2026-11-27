@@ -1,0 +1,32 @@
+{
+  "id": "sostituzione-biellette",
+  "titolo": "Biellette della barra stabilizzatrice",
+  "sistema": "sospensioni-sterzo",
+  "difficolta": 1,
+  "minuti": { "valore": { "min": 30, "max": 60 }, "unita": "min", "nota": "stima, entrambi i lati" },
+  "giudizio": "fai_da_te",
+  "giudizioSpiegazione": "Uno dei lavori di sospensione più semplici: due dadi per bielletta e niente molle da comprimere. L'unico trucco è tenere fermo il perno dello snodo mentre giri il dado, e lavorare con l'auto sui cavalletti.",
+  "introduzione": "Le [[biellette]] collegano la barra stabilizzatrice ai montanti. Si cambiano di solito in coppia. Un aiuto: con le ruote appoggiate (per esempio su rampe) la barra non è in tensione e i fori si allineano meglio.",
+  "attrezzi": ["cric", "cavalletti", "chiave-ruote", "chiavi-combinate", "bussole-set", "cricchetto", "chiave-dinamometrica", "spazzola-ferro"],
+  "ricambi": [
+    { "nome": "Coppia di biellette", "costo": { "valore": { "min": 20, "max": 50 }, "unita": "€", "nota": "stima di gioco" }, "codici": [] }
+  ],
+  "datiTecnici": ["coppia-biellette", "coppia-bulloni-ruota"],
+  "avvisi": ["auto-sollevata"],
+  "passi": [
+    { "id": "solleva", "testo": "Allenta i bulloni, solleva l'anteriore, metti i cavalletti e togli la ruota.", "attrezzo": "cavalletti", "testoGioco": "L'auto è sollevata con il cric. Su cosa la appoggi prima di lavorarci?", "avviso": "auto-sollevata" },
+    { "id": "pulisci", "testo": "Spazzola i filetti dei perni e metti un po' di sbloccante: spesso sono arrugginiti.", "attrezzo": "spazzola-ferro", "testoGioco": "I filetti dei perni della bielletta sono arrugginiti. Con che cosa li pulisci?" },
+    { "id": "svita", "testo": "Svita il dado superiore tenendo fermo il perno dello snodo (ha una presa esagonale o a brugola in punta), poi quello inferiore.", "attrezzo": "chiavi-combinate", "testoGioco": "Il perno dello snodo gira insieme al dado. Con che cosa tieni il dado mentre blocchi il perno?" },
+    { "id": "monta", "testo": "Monta la bielletta nuova e avvita i dadi nuovi a mano." },
+    { "id": "serra", "testo": "Serra i dadi alla coppia indicata, sempre tenendo fermo il perno.", "attrezzo": "chiave-dinamometrica", "datoTecnico": "coppia-biellette", "testoGioco": "Serra i dadi della bielletta alla coppia indicata. Con che cosa?" },
+    { "id": "ruota", "testo": "Ripeti dall'altro lato, rimonta la ruota, abbassa e serra i bulloni alla coppia indicata.", "datoTecnico": "coppia-bulloni-ruota" }
+  ],
+  "erroriTipici": [
+    "Usare una pinza a pappagallo sul perno: si rovina e non tiene.",
+    "Riutilizzare i dadi autobloccanti vecchi.",
+    "Serrare a sentimento: troppo poco e torna il rumore, troppo e si rompe lo snodo.",
+    "Cambiare le biellette senza aver verificato che il rumore venisse da lì."
+  ],
+  "gioco": { "distrattoriAttrezzi": ["chiave-a-pappagallo", "martello", "compressore-molle", "multimetro"] },
+  "fonti": ["autodoc-biellette-mk7", "rac-biellette", "fiestast-strut-torque"]
+}

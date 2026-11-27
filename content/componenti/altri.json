@@ -1,0 +1,119 @@
+[
+  {
+    "id": "iniettori-gpl",
+    "nome": "Iniettori GPL",
+    "sistema": "impianto-gpl",
+    "svgId": "iniettori-gpl",
+    "soloInstallatore": true,
+    "cosaFa": "Quattro iniettori del gas, uno per cilindro, che spruzzano il GPL già evaporato nel [[collettore]]. Li comanda la centralina gas.",
+    "comeSiRompe": "Si sporcano con i residui oleosi del gas (per questo ci sono i filtri) oppure non chiudono più bene: durante la sosta il gas trafila nel collettore e la mattina la miscela è troppo ricca all'avviamento. Intervento solo da installatore autorizzato.",
+    "sintomi": [
+      "avviamento-lungo-freddo",
+      "minimo-irregolare",
+      "odore-gas"
+    ],
+    "collegatoA": [
+      "riduttore-gpl",
+      "centralina-gpl"
+    ],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "riduttore-gpl",
+    "nome": "Riduttore (polmone) GPL",
+    "sistema": "impianto-gpl",
+    "svgId": "riduttore-gpl",
+    "soloInstallatore": true,
+    "cosaFa": "Il [[riduttore]] riceve il GPL liquido, lo fa evaporare scaldandolo con il liquido di raffreddamento e ne abbassa la pressione. Per questo l'impianto passa a gas solo quando il motore è un po' caldo.",
+    "comeSiRompe": "Membrane interne che invecchiano: pressione del gas instabile, buchi in accelerazione, spegnimenti nel passaggio benzina/gas. Si revisiona o si sostituisce, solo da installatore.",
+    "sintomi": [
+      "minimo-irregolare"
+    ],
+    "collegatoA": [
+      "iniettori-gpl",
+      "sensore-ect"
+    ],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "centralina-gpl",
+    "nome": "Centralina gas",
+    "sistema": "impianto-gpl",
+    "svgId": "centralina-gpl",
+    "soloInstallatore": true,
+    "cosaFa": "Legge i comandi che la centralina motore manda agli iniettori benzina e li traduce in comandi per gli iniettori GPL. Decide anche quando passare da benzina a gas (temperatura del riduttore).",
+    "comeSiRompe": "Più che guasti, problemi di taratura (mappatura): con iniettori o riduttore invecchiati la miscela a gas non è più giusta. Si legge e si regola solo con il software dell'installatore.",
+    "sintomi": [
+      "minimo-irregolare",
+      "consumi-alti"
+    ],
+    "collegatoA": [
+      "iniettori-gpl",
+      "iniettori-benzina",
+      "centralina-motore"
+    ],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "sensore-ect",
+    "nome": "Sensore temperatura liquido (ECT)",
+    "sistema": "raffreddamento",
+    "svgId": "sensore-ect",
+    "cosaFa": "Il [[ect]] è avvitato nel circuito del liquido di raffreddamento e dice alla centralina la temperatura del motore. A freddo la centralina inietta molta più benzina, perché la benzina evapora male sulle pareti fredde.",
+    "comeSiRompe": "Con l'età la sua lettura si sposta: può dire 'caldo' quando il motore è freddo. Spesso non accende la spia, perché il valore resta plausibile. Il risultato è poca benzina all'avviamento a freddo.",
+    "sintomi": [
+      "avviamento-lungo-freddo",
+      "consumi-alti"
+    ],
+    "collegatoA": [
+      "centralina-motore"
+    ],
+    "datiTecnici": [
+      "coppia-sensore-ect"
+    ],
+    "procedure": []
+  },
+  {
+    "id": "batteria",
+    "nome": "Batteria",
+    "sistema": "avviamento-ricarica",
+    "svgId": "batteria",
+    "cosaFa": "Accumula energia per far girare il motorino di avviamento e alimentare l'auto a motore spento.",
+    "comeSiRompe": "Invecchia e perde capacità: a riposo può sembrare carica ma durante l'avviamento la tensione crolla. Il freddo peggiora tutto.",
+    "sintomi": [
+      "avviamento-lento",
+      "avviamento-lungo-freddo"
+    ],
+    "collegatoA": [
+      "motorino-avviamento",
+      "alternatore",
+      "centralina-motore"
+    ],
+    "datiTecnici": [
+      "tensione-batteria-riposo",
+      "tensione-batteria-avviamento"
+    ],
+    "procedure": [
+      "sostituzione-batteria"
+    ]
+  },
+  {
+    "id": "motorino-avviamento",
+    "nome": "Motorino di avviamento",
+    "sistema": "avviamento-ricarica",
+    "svgId": "motorino-avviamento",
+    "cosaFa": "Motore elettrico che fa girare il motore finché non si avvia.",
+    "comeSiRompe": "Spazzole o contatti consumati: fa clic senza girare, o gira lentamente.",
+    "sintomi": [
+      "avviamento-lento"
+    ],
+    "collegatoA": [
+      "batteria"
+    ],
+    "datiTecnici": [],
+    "procedure": []
+  }
+]

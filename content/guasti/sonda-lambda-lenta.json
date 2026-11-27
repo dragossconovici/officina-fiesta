@@ -1,0 +1,20 @@
+{
+  "procedura": null,
+  "id": "sonda-lambda-lenta",
+  "nome": "Sonda lambda prima del catalizzatore invecchiata",
+  "componente": "sonda-lambda",
+  "spiegazione": "La sonda lambda risponde lentamente: la centralina regola la miscela in ritardo, i consumi salgono e si accende la spia.",
+  "sintomi": [
+    "spia-motore",
+    "consumi-alti"
+  ],
+  "riparazione": "Sostituzione della sonda lambda.",
+  "frequenza": "possibile",
+  "fonti": [
+    "autodoc-obd-elenco"
+  ],
+  "osservazioni": {
+    "obd-codici": "p0133",
+    "obd-sonda-lambda": "lenta"
+  }
+}

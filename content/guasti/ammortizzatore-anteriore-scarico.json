@@ -1,0 +1,19 @@
+{
+  "procedura": "ammortizzatori-molle-anteriori",
+  "id": "ammortizzatore-anteriore-scarico",
+  "nome": "Ammortizzatore anteriore scarico",
+  "componente": "montante-anteriore",
+  "spiegazione": "L'ammortizzatore ha perso olio e non frena più i movimenti della molla: la ruota rimbalza e sulle buche il montante arriva a fine corsa con un colpo.",
+  "sintomi": [
+    "colpo-buche"
+  ],
+  "riparazione": "Sostituzione degli ammortizzatori anteriori in coppia.",
+  "frequenza": "possibile",
+  "fonti": [
+    "foc-montanti-mk7"
+  ],
+  "osservazioni": {
+    "test-rimbalzo": "rimbalza",
+    "ispezione-ammortizzatori": "trafila"
+  }
+}

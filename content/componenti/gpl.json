@@ -1,0 +1,29 @@
+[
+  {
+    "id": "serbatoio-gpl", "nome": "Serbatoio GPL e multivalvola", "sistema": "impianto-gpl", "svgId": "serbatoio-gpl", "soloInstallatore": true,
+    "cosaFa": "Bombola (spesso toroidale, al posto della ruota di scorta) che contiene il GPL liquido sotto pressione. La multivalvola montata sopra comprende il rubinetto, l'indicatore di livello e le sicurezze che fermano il riempimento e il flusso in caso di rottura di un tubo.",
+    "comeSiRompe": "Ha una scadenza di legge dalla data di collaudo (durata da verificare sul tuo certificato). La multivalvola può dare problemi di livello o di rifornimento. Mai intervenire da soli.",
+    "sintomi": ["odore-gas"],
+    "collegatoA": ["filtri-gpl", "commutatore-gpl"],
+    "datiTecnici": [],
+    "procedure": ["manutenzione-gpl"]
+  },
+  {
+    "id": "filtri-gpl", "nome": "Filtri GPL (fase liquida e gassosa)", "sistema": "impianto-gpl", "svgId": "filtri-gpl", "soloInstallatore": true,
+    "cosaFa": "Il filtro in fase liquida, prima del riduttore, trattiene impurità del gas liquido. Quello in fase gassosa, dopo il riduttore, trattiene i residui oleosi che altrimenti sporcano gli iniettori GPL.",
+    "comeSiRompe": "Si intasano: sotto sforzo il gas non arriva abbastanza e il motore perde potenza o strappa a gas. Si sostituiscono a intervalli, solo da installatore.",
+    "sintomi": ["strappi-accelerazione"],
+    "collegatoA": ["serbatoio-gpl", "riduttore-gpl", "iniettori-gpl"],
+    "datiTecnici": ["intervallo-filtri-gpl"],
+    "procedure": ["manutenzione-gpl"]
+  },
+  {
+    "id": "commutatore-gpl", "nome": "Commutatore benzina/GPL", "sistema": "impianto-gpl", "svgId": "commutatore-gpl", "soloInstallatore": true,
+    "cosaFa": "Il pulsante con i LED in abitacolo: scegli il carburante e vedi il livello del gas. Sopra c'è spesso il marchio dell'impianto.",
+    "comeSiRompe": "Raramente. Un cicalino o un LED lampeggiante segnala che l'impianto è tornato a benzina (gas finito o anomalia).",
+    "sintomi": [],
+    "collegatoA": ["centralina-gpl", "serbatoio-gpl"],
+    "datiTecnici": [],
+    "procedure": []
+  }
+]

@@ -1,0 +1,479 @@
+[
+  {
+    "id": "candele",
+    "nome": "Candele (set da 4)",
+    "costo": {
+      "valore": {
+        "min": 20,
+        "max": 40
+      },
+      "unita": "€",
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 45,
+    "risolve": [
+      "candele-usurate"
+    ]
+  },
+  {
+    "id": "pompa-benzina",
+    "nome": "Gruppo pompa benzina nel serbatoio",
+    "costo": {
+      "valore": {
+        "min": 80,
+        "max": 200
+      },
+      "unita": "€",
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 90,
+    "risolve": [
+      "pompa-valvola-non-ritorno"
+    ]
+  },
+  {
+    "id": "sensore-ect",
+    "nome": "Sensore temperatura liquido (ECT)",
+    "costo": {
+      "valore": {
+        "min": 15,
+        "max": 40
+      },
+      "unita": "€",
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 40,
+    "risolve": [
+      "sensore-ect-difettoso"
+    ]
+  },
+  {
+    "id": "batteria",
+    "nome": "Batteria",
+    "costo": {
+      "valore": {
+        "min": 70,
+        "max": 120
+      },
+      "unita": "€",
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 20,
+    "risolve": [
+      "batteria-debole"
+    ]
+  },
+  {
+    "id": "cuscinetto-anteriore",
+    "nome": "Cuscinetto ruota anteriore (montato)",
+    "costo": {
+      "valore": {
+        "min": 40,
+        "max": 90
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 120,
+    "risolve": [
+      "cuscinetto-anteriore-usurato"
+    ]
+  },
+  {
+    "id": "mozzo-posteriore",
+    "nome": "Mozzo posteriore con cuscinetto",
+    "costo": {
+      "valore": {
+        "min": 40,
+        "max": 100
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 60,
+    "risolve": [
+      "mozzo-posteriore-usurato"
+    ]
+  },
+  {
+    "id": "gomme-posteriori",
+    "nome": "Coppia di gomme posteriori",
+    "costo": {
+      "valore": {
+        "min": 100,
+        "max": 180
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 40,
+    "risolve": [
+      "pneumatici-dentellati"
+    ]
+  },
+  {
+    "id": "biellette",
+    "nome": "Coppia di biellette",
+    "costo": {
+      "valore": {
+        "min": 20,
+        "max": 50
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 45,
+    "risolve": [
+      "bielletta-usurata"
+    ]
+  },
+  {
+    "id": "boccole-ponte",
+    "nome": "Boccole del ponte posteriore",
+    "costo": {
+      "valore": {
+        "min": 30,
+        "max": 70
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 150,
+    "risolve": [
+      "boccole-ponte-usurate"
+    ]
+  },
+  {
+    "id": "supporti-montante",
+    "nome": "Coppia di supporti montante",
+    "costo": {
+      "valore": {
+        "min": 40,
+        "max": 90
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 150,
+    "risolve": [
+      "supporto-montante-usurato"
+    ]
+  },
+  {
+    "id": "ammortizzatori-anteriori",
+    "nome": "Coppia ammortizzatori anteriori",
+    "costo": {
+      "valore": {
+        "min": 60,
+        "max": 130
+      },
+      "unita": "€",
+      "fonti": [
+        "autodoc-ridex-ammortizzatore"
+      ],
+      "nota": "circa 30 € l’uno per un marchio economico (listino nov. 2026), di più per marchi di qualità"
+    },
+    "minutiLavoro": 150,
+    "risolve": [
+      "ammortizzatore-anteriore-scarico"
+    ]
+  },
+  {
+    "id": "dischi-pastiglie-anteriori",
+    "nome": "Dischi e pastiglie anteriori",
+    "costo": {
+      "valore": {
+        "min": 90,
+        "max": 150
+      },
+      "unita": "€",
+      "fonti": [
+        "autodoc-ferodo-ddf1740"
+      ],
+      "nota": "coppia di dischi circa 66 € su listino (nov. 2026) più pastiglie (stima)"
+    },
+    "minutiLavoro": 90,
+    "risolve": [
+      "disco-spessore-irregolare",
+      "pastiglie-finite"
+    ]
+  },
+  {
+    "id": "pastiglie-anteriori",
+    "nome": "Solo pastiglie anteriori",
+    "costo": {
+      "valore": {
+        "min": 25,
+        "max": 50
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 45,
+    "risolve": [
+      "pastiglie-finite"
+    ]
+  },
+  {
+    "id": "pinza-anteriore",
+    "nome": "Pinza anteriore destra",
+    "costo": {
+      "valore": {
+        "min": 50,
+        "max": 110
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 60,
+    "risolve": [
+      "pinza-grippata"
+    ]
+  },
+  {
+    "id": "filtri-gpl",
+    "nome": "Filtri GPL (dall’installatore)",
+    "costo": {
+      "valore": {
+        "min": 40,
+        "max": 80
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 40,
+    "risolve": [
+      "filtro-gpl-intasato"
+    ]
+  },
+  {
+    "id": "revisione-riduttore",
+    "nome": "Revisione riduttore GPL (dall’installatore)",
+    "costo": {
+      "valore": {
+        "min": 100,
+        "max": 250
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 120,
+    "risolve": [
+      "riduttore-gpl-usurato"
+    ]
+  },
+  {
+    "id": "taratura-gpl",
+    "nome": "Nuova taratura GPL (dall’installatore)",
+    "costo": {
+      "valore": {
+        "min": 50,
+        "max": 100
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 60,
+    "risolve": [
+      "taratura-gpl-sbagliata"
+    ]
+  },
+  {
+    "id": "cavi-candela",
+    "nome": "Set cavi candela",
+    "costo": {
+      "valore": {
+        "min": 20,
+        "max": 50
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 20,
+    "risolve": [
+      "cavo-candela-2-difettoso"
+    ]
+  },
+  {
+    "id": "bobina",
+    "nome": "Bobina di accensione",
+    "costo": {
+      "valore": {
+        "min": 40,
+        "max": 90
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 30,
+    "risolve": []
+  },
+  {
+    "id": "sonda-lambda",
+    "nome": "Sonda lambda anteriore",
+    "costo": {
+      "valore": {
+        "min": 40,
+        "max": 110
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 40,
+    "risolve": [
+      "sonda-lambda-lenta"
+    ]
+  },
+  {
+    "id": "catalizzatore",
+    "nome": "Catalizzatore",
+    "costo": {
+      "valore": {
+        "min": 200,
+        "max": 500
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 90,
+    "risolve": [
+      "catalizzatore-esaurito"
+    ]
+  },
+  {
+    "id": "alternatore",
+    "nome": "Alternatore",
+    "costo": {
+      "valore": {
+        "min": 120,
+        "max": 250
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 90,
+    "risolve": [
+      "alternatore-non-carica"
+    ]
+  },
+  {
+    "id": "interruttore-portellone",
+    "nome": "Interruttore/serratura del portellone",
+    "costo": {
+      "valore": {
+        "min": 20,
+        "max": 60
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 45,
+    "risolve": [
+      "assorbimento-parassita"
+    ]
+  },
+  {
+    "id": "scatola-termostato",
+    "nome": "Scatola termostato con termostato e guarnizione",
+    "costo": {
+      "valore": {
+        "min": 30,
+        "max": 70
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 75,
+    "risolve": [
+      "perdita-scatola-termostato",
+      "termostato-bloccato"
+    ]
+  },
+  {
+    "id": "motorino-ventola",
+    "nome": "Elettroventola",
+    "costo": {
+      "valore": {
+        "min": 70,
+        "max": 160
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 60,
+    "risolve": [
+      "ventola-guasta"
+    ]
+  },
+  {
+    "id": "guarnizione-testata",
+    "nome": "Guarnizione testata (lavoro completo)",
+    "costo": {
+      "valore": {
+        "min": 400,
+        "max": 900
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 300,
+    "risolve": [
+      "guarnizione-testata"
+    ]
+  },
+  {
+    "id": "kit-frizione",
+    "nome": "Kit frizione con cilindretto concentrico",
+    "costo": {
+      "valore": {
+        "min": 150,
+        "max": 300
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 300,
+    "risolve": [
+      "disco-frizione-consumato",
+      "cilindretto-frizione-perde"
+    ]
+  },
+  {
+    "id": "tubetto-aspirazione",
+    "nome": "Tubetto in gomma di aspirazione",
+    "costo": {
+      "valore": {
+        "min": 5,
+        "max": 20
+      },
+      "unita": "€",
+      "fonti": [],
+      "nota": "stima di gioco, da confermare su listino"
+    },
+    "minutiLavoro": 20,
+    "risolve": [
+      "perdita-aria-aspirazione"
+    ]
+  }
+]

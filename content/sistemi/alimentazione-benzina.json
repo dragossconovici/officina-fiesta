@@ -1,0 +1,19 @@
+{
+  "id": "alimentazione-benzina",
+  "nome": "Alimentazione benzina",
+  "ordine": 2,
+  "descrizione": "Porta la benzina dal serbatoio agli iniettori, alla pressione giusta. La pompa è immersa nel serbatoio; gli iniettori spruzzano nel collettore di aspirazione. Anche se viaggi a gas, ogni avviamento avviene a benzina.",
+  "svg": "alimentazione-benzina.svg",
+  "componenti": [
+    "serbatoio-benzina",
+    "pompa-benzina",
+    "rail-benzina",
+    "iniettori-benzina",
+    "canister"
+  ],
+  "avvisi": [
+    "benzina-pressione"
+  ],
+  "soloInstallatore": false,
+  "stato": "completo"
+}

@@ -1,0 +1,20 @@
+{
+  "procedura": null,
+  "id": "alternatore-non-carica",
+  "nome": "Alternatore che non ricarica",
+  "componente": "alternatore",
+  "spiegazione": "L'alternatore non produce più corrente (spazzole o regolatore consumati): l'auto va con la sola batteria finché si scarica.",
+  "sintomi": [
+    "batteria-scarica",
+    "spia-batteria"
+  ],
+  "riparazione": "Sostituzione o revisione dell'alternatore.",
+  "frequenza": "documentata",
+  "fonti": [
+    "foc-alternatore-126",
+    "foc-spia-batteria"
+  ],
+  "osservazioni": {
+    "tensione-motore-acceso": "non-carica"
+  }
+}

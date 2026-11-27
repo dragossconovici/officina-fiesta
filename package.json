@@ -1,0 +1,33 @@
+{
+  "name": "officina-fiesta",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "npm run validate && tsc -b && vite build",
+    "preview": "vite preview --host",
+    "validate": "tsx scripts/validate.ts",
+    "simula": "tsx scripts/simula.ts",
+    "collaudo:atteso": "tsx scripts/genera-atteso.ts",
+    "prova:sim": "tsx scripts/prova-sim.ts",
+    "prova:guida": "tsx scripts/prova-guida.ts"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.26.2",
+    "three": "^0.169.0",
+    "zod": "3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "20.16.10",
+    "@types/react": "18.3.11",
+    "@types/react-dom": "18.3.0",
+    "@types/three": "^0.169.0",
+    "@vitejs/plugin-react": "4.3.2",
+    "tsx": "4.19.1",
+    "typescript": "5.6.2",
+    "vite": "5.4.8"
+  }
+}

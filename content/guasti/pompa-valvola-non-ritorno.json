@@ -1,0 +1,19 @@
+{
+  "id": "pompa-valvola-non-ritorno",
+  "nome": "Pompa benzina: valvola di non ritorno che non tiene",
+  "componente": "pompa-benzina",
+  "spiegazione": "La valvola di non ritorno della pompa non chiude più bene. Durante la notte la benzina torna lentamente verso il serbatoio e il circuito si svuota. Al mattino i primi secondi di trascinamento servono solo a riempirlo di nuovo. Dopo una sosta breve la pressione è ancora lì e il motore parte subito.",
+  "sintomi": [
+    "avviamento-lungo-freddo"
+  ],
+  "riparazione": "Sostituzione del gruppo pompa nel serbatoio (lavoro sul circuito benzina: meglio in officina). Prima di cambiarla si esclude un iniettore benzina che gocciola, che dà lo stesso calo di pressione.",
+  "frequenza": "documentata",
+  "fonti": [
+    "fiestast-long-crank",
+    "fiestaitalia-difficolta-avviamento"
+  ],
+  "osservazioni": {
+    "prova-chiave-attesa": "parte-subito",
+    "manometro-tenuta-pressione": "cala"
+  }
+}

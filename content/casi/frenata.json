@@ -1,0 +1,58 @@
+{
+  "id": "frenata",
+  "titolo": "Vibrazioni o rumori in frenata",
+  "difficolta": 2,
+  "racconto": "Quando freno c'è qualcosa che non mi piace: a volte vibra, a volte fa rumore, non saprei dire bene. Mi preoccupa perché sono i freni.",
+  "domandeCliente": [
+    {
+      "domanda": "Quando hai cambiato pastiglie e dischi?",
+      "risposta": "Non lo so, non ho le fatture."
+    },
+    {
+      "domanda": "Succede di più frenando forte o piano?",
+      "risposta": "Mi pare di più quando freno forte in superstrada."
+    },
+    {
+      "domanda": "Hai notato un odore di bruciato dopo un giro?",
+      "risposta": "Una volta sì, forse."
+    }
+  ],
+  "guastiPossibili": [
+    {
+      "guasto": "disco-spessore-irregolare",
+      "peso": 3
+    },
+    {
+      "guasto": "pastiglie-finite",
+      "peso": 2
+    },
+    {
+      "guasto": "pinza-grippata",
+      "peso": 2
+    }
+  ],
+  "controlliDisponibili": [
+    "prova-frenata",
+    "spessore-pastiglie",
+    "comparatore-disco",
+    "ispezione-pinze"
+  ],
+  "sostituzioniPossibili": [
+    "pastiglie-anteriori",
+    "dischi-pastiglie-anteriori",
+    "pinza-anteriore"
+  ],
+  "percorsoConsigliato": [
+    "prova-frenata",
+    "spessore-pastiglie",
+    "comparatore-disco",
+    "ispezione-pinze"
+  ],
+  "ragionamento": "Con i freni si va per gradi ma senza rimandare. La prova su strada distingue il fischio metallico delle pastiglie finite dalla vibrazione. Ma la vibrazione ha due cause possibili: un disco con spessore irregolare, oppure una pinza che non rilascia e surriscalda il disco.\n\nPoi si tolgono le ruote e si guardano le pastiglie: spessore e, soprattutto, se sono consumate in modo uguale. Una pastiglia interna molto più consumata dell'esterna dice che la pinza non scorre. Per la vibrazione, prima di dire 'disco storto' si misura: spesso è uno spessore irregolare causato da depositi di pastiglia, o un mozzo sporco.\n\nCambiare solo le pastiglie quando il disco è irregolare non toglie la vibrazione; cambiare dischi e pastiglie quando la pinza è bloccata li rovina di nuovo in poco tempo. Dopo qualsiasi lavoro ai freni: coppie corrette e prova a bassa velocità.",
+  "fonti": [
+    "foc-dischi-1-25",
+    "foc-vibrazioni-freni",
+    "goparts-pinza-fiesta",
+    "haynes-mk7-2013-manutenzione"
+  ]
+}

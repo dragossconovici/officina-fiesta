@@ -1,0 +1,31 @@
+{
+  "id": "sostituzione-filtro-aria",
+  "titolo": "Filtro dell'aria",
+  "sistema": "motore",
+  "difficolta": 1,
+  "minuti": { "valore": { "min": 10, "max": 20 }, "unita": "min", "nota": "stima" },
+  "giudizio": "fai_da_te",
+  "giudizioSpiegazione": "Il lavoro più facile di tutti: si apre la scatola del filtro, si cambia il pannello, si richiude. L'unica attenzione è non far cadere sporco nel condotto verso il motore.",
+  "introduzione": "Il filtro sta nella scatola di plastica dell'aspirazione. Come è fissato il coperchio (viti o clip) sulla tua auto è da verificare aprendo il cofano. L'intervallo di sostituzione è indicato nel libretto di manutenzione.",
+  "attrezzi": ["cacciavite", "bussole-set", "cricchetto"],
+  "ricambi": [
+    { "nome": "Filtro aria", "costo": { "valore": { "min": 8, "max": 20 }, "unita": "€", "nota": "stima di gioco" }, "codici": [] }
+  ],
+  "datiTecnici": [],
+  "avvisi": ["motore-freddo"],
+  "passi": [
+    { "id": "spegni", "testo": "Motore spento e chiave tolta." },
+    { "id": "apri", "testo": "Apri il coperchio della scatola del filtro svitando le viti o sganciando le clip.", "attrezzo": "cacciavite", "testoGioco": "Il coperchio della scatola del filtro è chiuso da viti con taglio o clip. Che cosa usi?" },
+    { "id": "togli", "testo": "Sfila il filtro vecchio notando il verso di montaggio." },
+    { "id": "pulisci", "testo": "Togli con un panno foglie e polvere dalla scatola, senza farli cadere nel condotto verso il motore." },
+    { "id": "monta", "testo": "Metti il filtro nuovo nello stesso verso, con la guarnizione ben seduta tutto intorno." },
+    { "id": "chiudi", "testo": "Richiudi il coperchio controllando che non resti un bordo sollevato da cui entra aria non filtrata." }
+  ],
+  "erroriTipici": [
+    "Montare il filtro storto o con la guarnizione piegata: l'aria passa senza essere filtrata.",
+    "Far cadere sporco nel condotto pulito, dopo il filtro.",
+    "Soffiare il filtro vecchio con aria compressa e rimetterlo: la carta si buca."
+  ],
+  "gioco": { "distrattoriAttrezzi": ["chiave-dinamometrica", "martello", "chiave-a-pappagallo"] },
+  "fonti": ["autodoc-filtro-aria-fiesta"]
+}

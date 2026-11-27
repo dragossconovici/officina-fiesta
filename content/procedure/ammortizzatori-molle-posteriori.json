@@ -1,0 +1,130 @@
+{
+  "id": "ammortizzatori-molle-posteriori",
+  "titolo": "Ammortizzatori e molle posteriori",
+  "sistema": "sospensioni-sterzo",
+  "difficolta": 2,
+  "minuti": {
+    "valore": {
+      "min": 90,
+      "max": 150
+    },
+    "unita": "min",
+    "nota": "stima, entrambi i lati"
+  },
+  "giudizio": "fai_da_te_esperto",
+  "giudizioSpiegazione": "Dietro molla e ammortizzatore sono separati: non serve comprimere la molla con un compressore. Il ponte va però sostenuto e abbassato con controllo con un cric, e le viti vanno serrate con l'auto all'altezza di marcia. Fattibile con attrezzi e calma; la prima volta meglio farsi aiutare.",
+  "introduzione": "Gli ammortizzatori posteriori sono fissati con due viti in alto e una in basso. Ford indica viti nuove. La molla si toglie abbassando piano il ponte, a ammortizzatori smontati.",
+  "attrezzi": [
+    "cric",
+    "cavalletti",
+    "chiave-ruote",
+    "bussole-set",
+    "cricchetto",
+    "chiave-dinamometrica",
+    "compressore-molle"
+  ],
+  "ricambi": [
+    {
+      "nome": "Coppia ammortizzatori posteriori",
+      "costo": {
+        "valore": {
+          "min": 50,
+          "max": 120
+        },
+        "unita": "€",
+        "nota": "stima di gioco"
+      },
+      "codici": []
+    },
+    {
+      "nome": "Viti di fissaggio nuove",
+      "costo": {
+        "valore": {
+          "min": 5,
+          "max": 15
+        },
+        "unita": "€",
+        "nota": "stima di gioco"
+      },
+      "codici": []
+    }
+  ],
+  "datiTecnici": [
+    "coppia-ammortizzatore-post-sup",
+    "coppia-ammortizzatore-post-inf",
+    "coppia-bulloni-ruota"
+  ],
+  "avvisi": [
+    "auto-sollevata"
+  ],
+  "passi": [
+    {
+      "id": "solleva",
+      "testo": "Allenta i bulloni, solleva il posteriore, metti i cavalletti sotto la carrozzeria e togli le ruote.",
+      "attrezzo": "cavalletti",
+      "testoGioco": "L'auto è sollevata dietro. Su cosa la appoggi prima di lavorarci?",
+      "avviso": "auto-sollevata"
+    },
+    {
+      "id": "sostieni",
+      "testo": "Metti il martinetto sotto il ponte, dal lato su cui lavori, e alzalo quanto basta per scaricare la vite inferiore dell'ammortizzatore.",
+      "attrezzo": "cric",
+      "testoGioco": "Devi scaricare il peso del ponte dalla vite inferiore dell'ammortizzatore. Con che cosa lo sostieni?"
+    },
+    {
+      "id": "vite-bassa",
+      "testo": "Svita la vite inferiore dell'ammortizzatore.",
+      "attrezzo": "bussole-set",
+      "testoGioco": "Svita la vite inferiore dell'ammortizzatore. Che cosa usi?"
+    },
+    {
+      "id": "viti-alte",
+      "testo": "Stacca il rivestimento del passaruota, svita la vite della pinza superiore dell'ammortizzatore sulla scocca e sfila l'ammortizzatore."
+    },
+    {
+      "id": "molla",
+      "testo": "Se cambi le molle: comprimile con un compressore adatto finché escono dalle loro calotte. Non affidarti solo al martinetto: una molla che scatta è pericolosa."
+    },
+    {
+      "id": "monta",
+      "testo": "Monta la molla nella sua posizione, con le calotte nelle sedi, e l'ammortizzatore nuovo; avvita le viti senza serrarle."
+    },
+    {
+      "id": "serra-alte",
+      "testo": "Serra la vite superiore alla coppia indicata.",
+      "attrezzo": "chiave-dinamometrica",
+      "datoTecnico": "coppia-ammortizzatore-post-sup",
+      "testoGioco": "Serra le viti superiori alla coppia indicata. Con che cosa?"
+    },
+    {
+      "id": "altezza",
+      "testo": "Alza il ponte con il cric fino all'altezza di marcia (come se l'auto fosse appoggiata a terra) e solo allora serra la vite inferiore alla coppia indicata.",
+      "datoTecnico": "coppia-ammortizzatore-post-inf"
+    },
+    {
+      "id": "ruote",
+      "testo": "Ripeti dall'altro lato, rimonta le ruote, abbassa l'auto e serra i bulloni alla coppia indicata.",
+      "datoTecnico": "coppia-bulloni-ruota"
+    }
+  ],
+  "erroriTipici": [
+    "Serrare la vite inferiore con la ruota appesa: la boccola resta torta e si rompe presto.",
+    "Riusare le viti vecchie quando Ford le indica da sostituire.",
+    "Abbassare il ponte di colpo, tirando tubi dei freni e cavi.",
+    "Cambiare un solo ammortizzatore."
+  ],
+  "gioco": {
+    "distrattoriAttrezzi": [
+      "compressore-molle",
+      "martello",
+      "chiave-a-pappagallo",
+      "leva"
+    ]
+  },
+  "fonti": [
+    "ford-perf-handling-pack",
+    "autodoc-ammortizzatori-post-mk6",
+    "msfmh-ammortizzatori-post-mk7",
+    "rta-216-fiesta-vi"
+  ]
+}

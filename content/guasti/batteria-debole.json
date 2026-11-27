@@ -1,0 +1,20 @@
+{
+  "id": "batteria-debole",
+  "nome": "Batteria invecchiata",
+  "componente": "batteria",
+  "spiegazione": "La batteria ha perso capacità. Al freddo durante l’avviamento la tensione crolla: il motorino gira più piano e centralina e bobina lavorano con poca tensione. Dopo un viaggio la batteria è più carica e il motore caldo si avvia con meno sforzo.",
+  "sintomi": [
+    "avviamento-lento",
+    "avviamento-lungo-freddo"
+  ],
+  "riparazione": "Sostituzione della batteria (attenzione all’ordine di scollegamento dei poli).",
+  "frequenza": "possibile",
+  "fonti": [
+    "rac-tensione-batteria",
+    "haynes-test-batteria"
+  ],
+  "osservazioni": {
+    "misura-batteria": "debole",
+    "test-batteria-carico": "esaurita"
+  }
+}

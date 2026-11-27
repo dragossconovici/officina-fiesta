@@ -1,0 +1,20 @@
+{
+  "id": "raffreddamento",
+  "nome": "Raffreddamento",
+  "ordine": 5,
+  "descrizione": "Il liquido toglie calore al motore e lo porta al radiatore. Il termostato lo fa circolare nel radiatore solo a motore caldo. Il liquido scalda anche il riduttore del GPL.",
+  "svg": "raffreddamento.svg",
+  "componenti": [
+    "radiatore",
+    "termostato",
+    "pompa-acqua",
+    "ventola-radiatore",
+    "vaschetta-espansione",
+    "sensore-ect"
+  ],
+  "avvisi": [
+    "liquido-caldo"
+  ],
+  "soloInstallatore": false,
+  "stato": "completo"
+}

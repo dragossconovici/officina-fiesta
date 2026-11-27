@@ -1,0 +1,47 @@
+{
+  "id": "avviamento-lungo-freddo",
+  "titolo": "Avviamento lungo la mattina",
+  "difficolta": 2,
+  "racconto": "Buongiorno. La mia Fiesta 1.25 a GPL la mattina fa fatica a partire: il motorino gira tre secondi buoni prima che il motore si accenda. Poi durante la giornata, se la spengo e la riaccendo, parte subito. Vado quasi sempre a gas e ha 260.000 km.",
+  "domandeCliente": [
+    { "domanda": "Succede anche a motore caldo?", "risposta": "No, solo la prima volta della giornata. Dopo parte al primo colpo." },
+    { "domanda": "E dopo una sosta di un'ora o due?", "risposta": "Mi sembra che parta normale, il problema è proprio la mattina." },
+    { "domanda": "Il motorino gira veloce o lento?", "risposta": "Gira, ma non saprei dire se più piano del solito." },
+    { "domanda": "Una volta partito, il motore va bene?", "risposta": "Sì, il minimo mi sembra regolare e a gas va come sempre." },
+    { "domanda": "Quando ha cambiato le candele l'ultima volta?", "risposta": "Non lo so, l'ho comprata usata." },
+    { "domanda": "Fa spesso benzina?", "risposta": "Quasi mai: la benzina nel serbatoio ci sarà da mesi." },
+    { "domanda": "È peggiorato dopo un rifornimento?", "risposta": "No, non ci ho mai fatto caso, e di benzina ne metto poca." }
+  ],
+  "guastiPossibili": [
+    { "guasto": "pompa-valvola-non-ritorno", "peso": 3 },
+    { "guasto": "sensore-ect-difettoso", "peso": 2 },
+    { "guasto": "benzina-vecchia", "peso": 2 },
+    { "guasto": "candele-usurate", "peso": 2 },
+    { "guasto": "iniettore-gpl-trafila", "peso": 1 },
+    { "guasto": "batteria-debole", "peso": 1 }
+  ],
+  "controlliDisponibili": [
+    "prova-chiave-attesa",
+    "annusa-vano-motore",
+    "misura-batteria",
+    "obd-codici",
+    "obd-temperatura-freddo",
+    "smonta-candele",
+    "manometro-tenuta-pressione",
+    "pieno-benzina-fresca",
+    "verifica-impianto-gpl"
+  ],
+  "sostituzioniPossibili": ["candele", "pompa-benzina", "sensore-ect", "batteria"],
+  "percorsoConsigliato": [
+    "prova-chiave-attesa",
+    "annusa-vano-motore",
+    "misura-batteria",
+    "obd-temperatura-freddo",
+    "pieno-benzina-fresca",
+    "smonta-candele",
+    "manometro-tenuta-pressione",
+    "verifica-impianto-gpl"
+  ],
+  "ragionamento": "Un buon meccanico parte dal racconto: il problema c'è solo dopo una lunga sosta a motore freddo, mai a caldo né dopo una sosta breve. Questo esclude i guasti che darebbero fastidio sempre (sensore albero motore, motorino) e indica qualcosa che cambia durante la notte: la pressione della benzina che si perde lentamente, la temperatura del motore letta male, una benzina che evapora male a freddo, oppure gas che si accumula nel collettore.\n\nPoi sceglie i controlli in ordine di costo e di informazione. La prova della chiave è gratis e separa subito il caso più frequente: se aspettando 3 secondi con il quadro acceso il motore parte subito, il circuito si stava svuotando di notte. Anche annusare il vano motore la mattina non costa niente. Seguono le misure da pochi euro: batteria con il multimetro e temperatura letta dalla centralina con il lettore OBD. Il cliente ha detto che la benzina è nel serbatoio da mesi: provare con benzina fresca costa poco e non richiede attrezzi. Solo dopo si passa a smontare le candele, al manometro sul circuito benzina e infine all'installatore GPL, che costa di più. Un indizio forte (la prova della chiave che cambia tutto, un odore di gas) va poi confermato con il controllo specifico prima di spendere: il manometro per la pompa, l'installatore per il gas.\n\nCosa non si fa: cambiare la pompa benzina o la batteria per tentativi. Sono i pezzi più cari della lista e senza un controllo che li indichi hai buone probabilità di spendere per niente. Da ricordare: l'assenza di codici di errore non scagiona il sensore di temperatura, perché un valore sbagliato ma plausibile non accende la spia.",
+  "fonti": ["fiestast-long-crank", "fiestaitalia-difficolta-avviamento", "motor1-avviamento-lungo-gpl", "camperonline-gpl-riparte-male", "fordfiestaorg-ckp"]
+}

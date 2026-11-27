@@ -1,0 +1,19 @@
+{
+  "id": "accensione",
+  "nome": "Accensione",
+  "ordine": 4,
+  "descrizione": "Fa scoccare la scintilla nel cilindro giusto al momento giusto. La centralina decide il momento, la bobina crea l’alta tensione, i cavi la portano alle candele.",
+  "svg": "accensione.svg",
+  "componenti": [
+    "candele",
+    "bobina",
+    "cavi-candela",
+    "centralina-motore",
+    "sensore-albero-motore"
+  ],
+  "avvisi": [
+    "chiave-tolta"
+  ],
+  "soloInstallatore": false,
+  "stato": "completo"
+}

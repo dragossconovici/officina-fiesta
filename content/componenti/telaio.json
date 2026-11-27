@@ -1,0 +1,227 @@
+[
+  {
+    "id": "alternatore", "nome": "Alternatore", "sistema": "avviamento-ricarica", "svgId": "alternatore",
+    "cosaFa": "Generatore trascinato dalla cinghia servizi: a motore acceso produce corrente per l'auto e ricarica la batteria. Sulla tua generazione la tensione è decisa dalla centralina (ricarica 'intelligente'), quindi varia apposta.",
+    "comeSiRompe": "Spazzole, regolatore o diodi si consumano: la batteria non viene più ricaricata e si accende la spia rossa della batteria. Un guasto del collegamento con la centralina può dare spia intermittente e giri che salgono.",
+    "sintomi": ["spia-batteria", "batteria-scarica"],
+    "collegatoA": ["batteria", "cinghia-servizi", "centralina-motore"],
+    "datiTecnici": ["tensione-ricarica"],
+    "procedure": []
+  },
+  {
+    "id": "cinghia-servizi", "nome": "Cinghia servizi", "sistema": "avviamento-ricarica", "svgId": "cinghia-servizi",
+    "cosaFa": "Cinghia a coste, visibile sul lato del motore, che trascina l'alternatore e gli altri accessori.",
+    "comeSiRompe": "Si secca e si crepa, oppure perde tensione e slitta: fischia a freddo o quando accendi molti carichi, e l'alternatore carica meno.",
+    "sintomi": ["batteria-scarica"],
+    "collegatoA": ["alternatore"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "pompa-frizione", "nome": "Pedale e pompa frizione", "sistema": "frizione-cambio", "svgId": "pompa-frizione",
+    "cosaFa": "Premendo il pedale, una piccola pompa spinge liquido idraulico verso il cilindretto della frizione. Il liquido arriva dal serbatoio dei freni (su molte Ford è in comune: da verificare sulla tua).",
+    "comeSiRompe": "Le guarnizioni interne perdono: il pedale diventa molle o resta giù.",
+    "sintomi": ["frizione-slitta"],
+    "collegatoA": ["cilindretto-frizione"],
+    "datiTecnici": ["liquido-freni"],
+    "procedure": []
+  },
+  {
+    "id": "cilindretto-frizione", "nome": "Cilindretto concentrico (reggispinta idraulico)", "sistema": "frizione-cambio", "svgId": "cilindretto-frizione",
+    "cosaFa": "Cilindro idraulico ad anello, montato dentro la campana del cambio attorno all'albero, che fa anche da cuscinetto reggispinta: spinge sulla molla della frizione per staccarla.",
+    "comeSiRompe": "Le guarnizioni perdono: il liquido cola dentro la campana e può bagnare il disco, che allora slitta. Per cambiarlo bisogna smontare il cambio, quindi conviene farlo insieme alla frizione.",
+    "sintomi": ["frizione-slitta"],
+    "collegatoA": ["pompa-frizione", "disco-frizione"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "disco-frizione", "nome": "Disco e spingidisco frizione", "sistema": "frizione-cambio", "svgId": "disco-frizione",
+    "cosaFa": "Il disco, con il materiale d'attrito, viene schiacciato tra volano e spingidisco: così il motore trasmette la forza al cambio. Premendo il pedale lo si libera.",
+    "comeSiRompe": "Il materiale d'attrito si consuma con i km: la frizione 'stacca alta' e poi slitta, soprattutto in marcia alta a pieno carico. Olio o liquido sul disco lo fanno slittare anche se non è consumato.",
+    "sintomi": ["frizione-slitta"],
+    "collegatoA": ["cilindretto-frizione", "cambio-ib5"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "cambio-ib5", "nome": "Cambio manuale IB5 e semiassi", "sistema": "frizione-cambio", "svgId": "cambio-ib5",
+    "cosaFa": "Cambio a 5 marce con differenziale incorporato. Due semiassi con giunti omocinetici portano il moto alle ruote anteriori anche mentre sterzano.",
+    "comeSiRompe": "Perdite d'olio dai paraoli (segnalate come comuni sulla Mk7). Le cuffie dei giunti si rompono, entra sporco e il giunto 'schiocca' in curva stretta.",
+    "sintomi": [],
+    "collegatoA": ["disco-frizione"],
+    "datiTecnici": ["olio-cambio"],
+    "procedure": []
+  },
+  {
+    "id": "pinza-anteriore", "nome": "Pinze freno anteriori", "sistema": "freni", "svgId": "pinza-anteriore",
+    "cosaFa": "Quando premi il pedale, il liquido spinge un pistoncino nella pinza che schiaccia le pastiglie contro il disco. La pinza scorre su due perni guida per lavorare su entrambi i lati.",
+    "comeSiRompe": "I perni guida si grippano o il pistoncino si blocca: una pastiglia resta appoggiata, quella ruota scalda, l'auto tira da un lato e le pastiglie si consumano in modo diverso.",
+    "sintomi": ["auto-tira-lato", "vibrazione-frenata"],
+    "collegatoA": ["pastiglie", "disco-anteriore", "pompa-freni"],
+    "datiTecnici": ["coppia-perni-pinza", "coppia-staffa-pinza"],
+    "procedure": ["pastiglie-dischi-anteriori"]
+  },
+  {
+    "id": "pastiglie", "nome": "Pastiglie anteriori", "sistema": "freni", "svgId": "pastiglie",
+    "cosaFa": "Placchette di materiale d'attrito che frenano sfregando sul disco.",
+    "comeSiRompe": "Si consumano. Quando il materiale finisce, il supporto metallico stride sul disco con un fischio metallico e lo rovina.",
+    "sintomi": ["fischio-frenata"],
+    "collegatoA": ["pinza-anteriore", "disco-anteriore"],
+    "datiTecnici": ["pastiglie-spessore-min"],
+    "procedure": ["pastiglie-dischi-anteriori"]
+  },
+  {
+    "id": "disco-anteriore", "nome": "Dischi freno anteriori", "sistema": "freni", "svgId": "disco-anteriore",
+    "cosaFa": "Dischi d'acciaio autoventilati (due facce con canali in mezzo per raffreddarsi) che girano con la ruota.",
+    "comeSiRompe": "Si consumano fino allo spessore minimo. Più spesso, la vibrazione in frenata dipende da depositi irregolari di materiale delle pastiglie o da un disco che 'ondeggia' sul mozzo, più che da un disco davvero storto.",
+    "sintomi": ["vibrazione-frenata"],
+    "collegatoA": ["pinza-anteriore", "pastiglie", "cuscinetto-anteriore"],
+    "datiTecnici": ["disco-anteriore-diametro", "disco-anteriore-spessore-min"],
+    "procedure": ["pastiglie-dischi-anteriori"]
+  },
+  {
+    "id": "freni-posteriori", "nome": "Freni posteriori", "sistema": "freni", "svgId": "freni-posteriori",
+    "cosaFa": "Sul 1.25 probabilmente a tamburo: due ganasce che si allargano dentro un tamburo che gira con la ruota. Lavorano anche come freno a mano. Da verificare guardando la tua auto.",
+    "comeSiRompe": "Ganasce consumate, cilindretto che perde liquido, freno a mano che si allenta.",
+    "sintomi": [],
+    "collegatoA": ["pompa-freni", "mozzo-posteriore"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "pompa-freni", "nome": "Pompa freni, servofreno e liquido", "sistema": "freni", "svgId": "pompa-freni",
+    "cosaFa": "Il pedale spinge la pompa freni, aiutata dal servofreno (che usa la depressione del motore). Il liquido nei tubi trasmette la spinta alle pinze e ai freni posteriori.",
+    "comeSiRompe": "Il liquido assorbe umidità negli anni e bolle prima: va sostituito periodicamente. Perdite o aria nel circuito rendono il pedale molle. È l'impianto di sicurezza principale.",
+    "sintomi": [],
+    "collegatoA": ["pinza-anteriore", "freni-posteriori", "pompa-frizione"],
+    "datiTecnici": ["liquido-freni"],
+    "procedure": []
+  },
+  {
+    "id": "montante-anteriore", "nome": "Montanti anteriori (ammortizzatore + molla)", "sistema": "sospensioni-sterzo", "svgId": "montante-anteriore",
+    "cosaFa": "Sospensione MacPherson: ammortizzatore e molla formano un unico montante, fissato in alto alla carrozzeria e in basso al portamozzo. La molla regge il peso, l'ammortizzatore frena i rimbalzi.",
+    "comeSiRompe": "L'ammortizzatore perde olio e non frena più: l'auto rimbalza e 'galleggia'. La molla può spezzarsi all'estremità. Smontare il montante richiede di comprimere la molla: lavoro pericoloso.",
+    "sintomi": ["colpo-buche"],
+    "collegatoA": ["supporto-montante", "biellette", "braccio-inferiore"],
+    "datiTecnici": ["coppia-dado-stelo"],
+    "procedure": ["ammortizzatori-molle-anteriori"]
+  },
+  {
+    "id": "supporto-montante", "nome": "Supporto superiore del montante (con cuscinetto)", "sistema": "sospensioni-sterzo", "svgId": "supporto-montante",
+    "cosaFa": "Tassello di gomma con un cuscinetto, sotto il cofano in cima al montante: attutisce le vibrazioni e lascia ruotare il montante quando sterzi.",
+    "comeSiRompe": "Il cuscinetto si consuma o la gomma si stacca: un colpo sordo quando sterzi da fermo o a bassa velocità, a volte sulle buche.",
+    "sintomi": ["colpo-sterzata", "colpo-buche"],
+    "collegatoA": ["montante-anteriore"],
+    "datiTecnici": ["coppia-supporto-montante"],
+    "procedure": ["ammortizzatori-molle-anteriori"]
+  },
+  {
+    "id": "biellette", "nome": "Biellette barra stabilizzatrice", "sistema": "sospensioni-sterzo", "svgId": "biellette",
+    "cosaFa": "Asticelle con uno snodo sferico per lato che collegano la barra stabilizzatrice ai montanti. La barra riduce il rollio in curva.",
+    "comeSiRompe": "Gli snodi prendono gioco: un 'toc' secco sulle buche piccole e sul pavé, soprattutto a bassa velocità.",
+    "sintomi": ["colpo-buche"],
+    "collegatoA": ["barra-stabilizzatrice", "montante-anteriore"],
+    "datiTecnici": ["coppia-biellette"],
+    "procedure": ["sostituzione-biellette"]
+  },
+  {
+    "id": "barra-stabilizzatrice", "nome": "Barra stabilizzatrice", "sistema": "sospensioni-sterzo", "svgId": "barra-stabilizzatrice",
+    "cosaFa": "Barra d'acciaio che collega le due ruote anteriori: quando in curva una si abbassa, la barra si torce e limita l'inclinazione dell'auto.",
+    "comeSiRompe": "Le boccole di gomma che la fissano si consumano e cigolano o battono.",
+    "sintomi": ["colpo-buche"],
+    "collegatoA": ["biellette"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "braccio-inferiore", "nome": "Braccio inferiore (con snodo e silent block)", "sistema": "sospensioni-sterzo", "svgId": "braccio-inferiore",
+    "cosaFa": "Braccio che collega il fondo del portamozzo al telaietto. Ha uno snodo sferico verso la ruota e due boccole di gomma (silent block) verso l'auto.",
+    "comeSiRompe": "I silent block si crepano e lo snodo prende gioco: colpi in frenata e sulle buche, auto meno precisa. Per lo snodo Ford avverte di non fare leva tra snodo e portamozzo.",
+    "sintomi": ["colpo-buche"],
+    "collegatoA": ["montante-anteriore", "cuscinetto-anteriore"],
+    "datiTecnici": ["coppia-snodo-braccio"],
+    "procedure": []
+  },
+  {
+    "id": "cuscinetto-anteriore", "nome": "Cuscinetti ruota anteriori", "sistema": "sospensioni-sterzo", "svgId": "cuscinetto-anteriore",
+    "cosaFa": "Cuscinetto piantato a pressione nel portamozzo che permette alla ruota di girare senza attrito. Contiene anche l'anello magnetico letto dal sensore ABS.",
+    "comeSiRompe": "Si consuma: un ronzio o rombo che cresce con la velocità e cambia in curva. Per sostituirlo serve una pressa.",
+    "sintomi": ["ronzio-velocita"],
+    "collegatoA": ["disco-anteriore", "braccio-inferiore"],
+    "datiTecnici": ["coppia-dado-mozzo"],
+    "procedure": ["cuscinetto-ruota"]
+  },
+  {
+    "id": "mozzo-posteriore", "nome": "Mozzi posteriori (cuscinetto incorporato)", "sistema": "sospensioni-sterzo", "svgId": "mozzo-posteriore",
+    "cosaFa": "Dietro il cuscinetto è dentro un mozzo completo imbullonato al ponte: si cambia tutto il pezzo, non si regola.",
+    "comeSiRompe": "Come davanti: ronzio che cresce con la velocità, a volte gioco della ruota.",
+    "sintomi": ["ronzio-velocita"],
+    "collegatoA": ["ponte-posteriore", "freni-posteriori"],
+    "datiTecnici": [],
+    "procedure": ["cuscinetto-ruota"]
+  },
+  {
+    "id": "ponte-posteriore", "nome": "Ponte torcente posteriore e boccole", "sistema": "sospensioni-sterzo", "svgId": "ponte-posteriore",
+    "cosaFa": "Una trave che collega le due ruote posteriori e si torce un po' quando una ruota sale. È fissata alla carrozzeria con due grosse boccole di gomma.",
+    "comeSiRompe": "Le boccole si crepano o si staccano dalla loro sede: colpi sordi dietro sulle buche e in partenza. Segnalate come punto debole della Mk7.",
+    "sintomi": ["colpo-buche"],
+    "collegatoA": ["ammortizzatore-posteriore", "mozzo-posteriore"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "ammortizzatore-posteriore", "nome": "Ammortizzatori e molle posteriori", "sistema": "sospensioni-sterzo", "svgId": "ammortizzatore-posteriore",
+    "cosaFa": "Dietro molla e ammortizzatore sono separati: la molla sta tra ponte e carrozzeria, l'ammortizzatore è fissato con viti sopra e sotto.",
+    "comeSiRompe": "L'ammortizzatore perde olio o si scarica: il posteriore rimbalza e batte sulle buche. La molla può rompersi all'estremità.",
+    "sintomi": ["colpo-buche"],
+    "collegatoA": ["ponte-posteriore"],
+    "datiTecnici": ["coppia-ammortizzatore-post-sup", "coppia-ammortizzatore-post-inf"],
+    "procedure": ["ammortizzatori-molle-posteriori"]
+  },
+  {
+    "id": "sterzo-epas", "nome": "Sterzo e servosterzo elettrico", "sistema": "sospensioni-sterzo", "svgId": "sterzo-epas",
+    "cosaFa": "Scatola guida a cremagliera con un motore elettrico che aiuta a girare il volante. Il piantone porta il movimento dal volante alla scatola attraverso giunti.",
+    "comeSiRompe": "Un giunto del piantone può prendere gioco ('tac' nel volante, segnalato dai forum sulla Mk7). Con tensione di batteria bassa il servosterzo elettrico può andare in errore.",
+    "sintomi": ["colpo-sterzata"],
+    "collegatoA": ["batteria", "montante-anteriore"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "collettore-scarico", "nome": "Collettore di scarico", "sistema": "scarico", "svgId": "collettore-scarico",
+    "cosaFa": "Raccoglie i gas caldi dai quattro cilindri e li manda al catalizzatore.",
+    "comeSiRompe": "Guarnizioni che soffiano (ticchettio a freddo) o crepe per il calore.",
+    "sintomi": [],
+    "collegatoA": ["sonda-lambda", "testata-valvole"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "sonda-lambda", "nome": "Sonde lambda", "sistema": "scarico", "svgId": "sonda-lambda",
+    "cosaFa": "Misurano l'ossigeno nei gas di scarico. Quella prima del catalizzatore dice alla centralina se la miscela è ricca o magra; quella dopo controlla che il catalizzatore funzioni.",
+    "comeSiRompe": "Invecchiano e diventano lente: la centralina regola peggio la miscela, i consumi salgono, si accende la spia motore. Con il GPL una sonda pigra si nota anche nella taratura del gas.",
+    "sintomi": ["spia-motore", "consumi-alti"],
+    "collegatoA": ["catalizzatore", "centralina-motore", "centralina-gpl"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "catalizzatore", "nome": "Catalizzatore", "sistema": "scarico", "svgId": "catalizzatore",
+    "cosaFa": "Un blocco a nido d'ape con metalli preziosi che trasforma i gas più inquinanti in gas meno nocivi.",
+    "comeSiRompe": "Si esaurisce con l'età o si danneggia se nel motore ci sono mancate accensioni a lungo (la benzina incombusta lo surriscalda). La spia motore con codice P0420 è il segnale tipico.",
+    "sintomi": ["spia-motore"],
+    "collegatoA": ["sonda-lambda", "silenziatore"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "silenziatore", "nome": "Tubi e silenziatori", "sistema": "scarico", "svgId": "silenziatore",
+    "cosaFa": "Portano i gas fino in coda e ne riducono il rumore.",
+    "comeSiRompe": "Ruggine e gommini di sostegno rotti: rumore di scarico forte o tubo che sbatte sotto l'auto.",
+    "sintomi": [],
+    "collegatoA": ["catalizzatore"],
+    "datiTecnici": [],
+    "procedure": []
+  }
+]

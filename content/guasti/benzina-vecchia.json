@@ -1,0 +1,17 @@
+{
+  "id": "benzina-vecchia",
+  "nome": "Benzina vecchia nel serbatoio",
+  "componente": "serbatoio-benzina",
+  "spiegazione": "Viaggiando quasi sempre a gas, la benzina resta mesi nel serbatoio. Con il tempo perde le parti più volatili, quelle che evaporano facilmente e permettono di accendere un motore freddo. A caldo il problema non si nota.",
+  "sintomi": [
+    "avviamento-lungo-freddo"
+  ],
+  "riparazione": "Consumare la benzina vecchia e rifornire con benzina fresca; poi usare la benzina ogni tanto, senza tenere il serbatoio fermo per mesi.",
+  "frequenza": "possibile",
+  "fonti": [
+    "fiestaitalia-difficolta-avviamento"
+  ],
+  "osservazioni": {
+    "pieno-benzina-fresca": "migliora"
+  }
+}

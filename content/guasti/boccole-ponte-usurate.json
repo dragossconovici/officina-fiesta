@@ -1,0 +1,20 @@
+{
+  "procedura": null,
+  "id": "boccole-ponte-usurate",
+  "nome": "Boccole del ponte posteriore rotte",
+  "componente": "ponte-posteriore",
+  "spiegazione": "Le boccole di gomma che fissano il ponte alla carrozzeria si sono crepate: il ponte si muove e batte sulle buche e in partenza.",
+  "sintomi": [
+    "colpo-buche"
+  ],
+  "riparazione": "Sostituzione delle boccole (servono pressa o estrattore: officina).",
+  "frequenza": "documentata",
+  "fonti": [
+    "polybush-ponte-mk7",
+    "foc-rumore-posteriore"
+  ],
+  "osservazioni": {
+    "prova-buche": "dietro",
+    "ispezione-ponte": "crepata"
+  }
+}

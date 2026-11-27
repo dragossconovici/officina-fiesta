@@ -1,0 +1,21 @@
+{
+  "id": "iniettore-gpl-trafila",
+  "nome": "Iniettore GPL che trafila durante la sosta",
+  "componente": "iniettori-gpl",
+  "spiegazione": "Un iniettore del gas non chiude più bene. Durante la notte una piccola quantità di gas passa nel collettore: al mattino la miscela è troppo ricca e il motore fatica finché il gas in eccesso non viene aspirato. Dopo una sosta breve se ne accumula troppo poco per dare fastidio.",
+  "sintomi": [
+    "avviamento-lungo-freddo",
+    "odore-gas"
+  ],
+  "riparazione": "Revisione o sostituzione degli iniettori GPL: solo installatore autorizzato.",
+  "frequenza": "possibile",
+  "fonti": [
+    "motor1-avviamento-lungo-gpl",
+    "camperonline-gpl-riparte-male"
+  ],
+  "osservazioni": {
+    "verifica-impianto-gpl": "trafila",
+    "annusa-vano-motore": "gas-lieve",
+    "diagnosi-centralina-gas": "trafila"
+  }
+}

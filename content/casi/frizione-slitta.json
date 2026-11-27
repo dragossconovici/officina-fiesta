@@ -1,0 +1,20 @@
+{
+  "id": "frizione-slitta",
+  "titolo": "La frizione slitta",
+  "difficolta": 1,
+  "racconto": "In salita, in quarta o quinta, se accelero forte il motore sale di giri ma la macchina non va avanti come dovrebbe.",
+  "domandeCliente": [
+    { "domanda": "La frizione è mai stata cambiata?", "risposta": "Non lo so. Ha 260.000 km." },
+    { "domanda": "Il pedale è cambiato?", "risposta": "Forse è più morbido di prima." },
+    { "domanda": "Hai dovuto rabboccare il liquido dei freni?", "risposta": "Non ci ho mai guardato." }
+  ],
+  "guastiPossibili": [
+    { "guasto": "disco-frizione-consumato", "peso": 3 },
+    { "guasto": "cilindretto-frizione-perde", "peso": 2 }
+  ],
+  "controlliDisponibili": ["prova-slittamento", "punto-stacco", "livello-liquido-freni", "ispezione-campana"],
+  "sostituzioniPossibili": ["kit-frizione"],
+  "percorsoConsigliato": ["prova-slittamento", "punto-stacco", "livello-liquido-freni", "ispezione-campana"],
+  "ragionamento": "Prima si conferma che è davvero la frizione: in marcia alta, accelerando a fondo, i giri salgono senza che la velocità segua. Poi si capisce perché slitta: un disco consumato (a 260.000 km è normale, e la frizione attacca molto in alto) oppure un disco bagnato dal liquido del cilindretto concentrico.\n\nIl livello del liquido che cala senza perdite ai freni e la campana bagnata sotto indicano il cilindretto. In entrambi i casi il lavoro è lo stesso, cambio smontato, ma conoscere la causa evita sorprese: se il cilindretto perde, va cambiato insieme al disco, altrimenti bagna subito anche quello nuovo. Per questo si cambia sempre il kit completo con il cilindretto.",
+  "fonti": ["honestjohn-frizione", "fiestast-cilindretto"]
+}

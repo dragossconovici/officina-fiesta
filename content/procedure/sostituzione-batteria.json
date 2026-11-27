@@ -1,0 +1,115 @@
+{
+  "id": "sostituzione-batteria",
+  "titolo": "Sostituzione della batteria",
+  "sistema": "avviamento-ricarica",
+  "difficolta": 1,
+  "minuti": {
+    "valore": {
+      "min": 20,
+      "max": 40
+    },
+    "unita": "min",
+    "nota": "stima per un principiante"
+  },
+  "giudizio": "fai_da_te",
+  "giudizioSpiegazione": "Lavoro semplice e senza sollevare l'auto. Il rischio vero è il cortocircuito: se una chiave tocca il polo positivo e la carrozzeria insieme fa scintille. Si evita scollegando sempre prima il negativo.",
+  "introduzione": "Prima di cambiare la batteria assicurati che sia davvero lei il problema: se l'alternatore non carica o qualcosa la scarica di notte, anche quella nuova si scaricherà (vedi il caso 'La batteria si scarica'). Dopo lo scollegamento potresti dover reimpostare orologio, radio e alzacristalli.",
+  "attrezzi": [
+    "chiavi-combinate",
+    "bussole-set",
+    "cricchetto",
+    "spazzola-ferro"
+  ],
+  "ricambi": [
+    {
+      "nome": "Batteria",
+      "costo": {
+        "valore": {
+          "min": 70,
+          "max": 120
+        },
+        "unita": "€",
+        "nota": "stima di gioco: scegli capacità e spunto uguali a quelli scritti sulla batteria vecchia"
+      },
+      "codici": []
+    }
+  ],
+  "datiTecnici": [
+    "coppia-morsetti-batteria",
+    "tensione-batteria-riposo",
+    "batteria-caratteristiche"
+  ],
+  "avvisi": [
+    "batteria",
+    "airbag"
+  ],
+  "passi": [
+    {
+      "id": "spegni",
+      "testo": "Spegni tutto, togli la chiave e chiudi le portiere senza bloccarle con la chiave dentro."
+    },
+    {
+      "id": "dati",
+      "testo": "Leggi sull'etichetta della batteria vecchia capacità (Ah), spunto (A) e misure, confrontale con il dato originale e compra una batteria equivalente.",
+      "datoTecnico": "batteria-caratteristiche"
+    },
+    {
+      "id": "negativo",
+      "testo": "Scollega per primo il morsetto del polo negativo (–) e allontanalo dalla batteria.",
+      "attrezzo": "chiavi-combinate",
+      "testoGioco": "Allenta il dado del morsetto del polo negativo. Che cosa usi?",
+      "avviso": "batteria"
+    },
+    {
+      "id": "positivo",
+      "testo": "Solleva la protezione e scollega il morsetto del polo positivo (+)."
+    },
+    {
+      "id": "staffa",
+      "testo": "Svita la staffa che blocca la batteria alla base e sollevala tenendola dritta (è pesante).",
+      "attrezzo": "bussole-set",
+      "testoGioco": "Svita la staffa di fissaggio in fondo alla batteria. Che cosa usi?"
+    },
+    {
+      "id": "pulisci",
+      "testo": "Pulisci i morsetti dall'ossido bianco o verde finché il metallo è lucido.",
+      "attrezzo": "spazzola-ferro",
+      "testoGioco": "I morsetti sono coperti di ossido. Con che cosa li pulisci?"
+    },
+    {
+      "id": "monta",
+      "testo": "Appoggia la batteria nuova con i poli dalla stessa parte della vecchia e rimonta la staffa."
+    },
+    {
+      "id": "ricollega-positivo",
+      "testo": "Collega per primo il morsetto positivo (+) e stringilo bene."
+    },
+    {
+      "id": "ricollega-negativo",
+      "testo": "Collega per ultimo il morsetto negativo (–)."
+    },
+    {
+      "id": "prova",
+      "testo": "Avvia e reimposta orologio, radio e alzacristalli se serve. Porta la batteria vecchia a un centro di raccolta."
+    }
+  ],
+  "erroriTipici": [
+    "Scollegare per primo il positivo: se la chiave tocca la carrozzeria fa un cortocircuito.",
+    "Montare una batteria con i poli invertiti rispetto ai cavi.",
+    "Lasciare la batteria senza staffa: con le vibrazioni si muove e si danneggia.",
+    "Cambiare la batteria senza aver controllato la ricarica dell'alternatore."
+  ],
+  "gioco": {
+    "distrattoriAttrezzi": [
+      "chiave-a-pappagallo",
+      "martello",
+      "cacciavite",
+      "chiave-dinamometrica"
+    ]
+  },
+  "fonti": [
+    "rac-tensione-batteria",
+    "haynes-test-batteria",
+    "rta-216-fiesta-vi"
+  ]
+}

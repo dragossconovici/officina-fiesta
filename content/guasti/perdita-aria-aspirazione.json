@@ -1,0 +1,23 @@
+{
+  "procedura": null,
+  "id": "perdita-aria-aspirazione",
+  "nome": "Tubetto di aspirazione crepato (entra aria)",
+  "componente": "iniettori-benzina",
+  "spiegazione": "Un tubetto in gomma collegato al collettore si è crepato: entra aria che i sensori non vedono. Al minimo pesa molto, la miscela è magra e il motore oscilla, a benzina e ancora di più a gas.",
+  "sintomi": [
+    "minimo-irregolare",
+    "spegnimento-passaggio-gpl",
+    "spia-motore"
+  ],
+  "riparazione": "Sostituzione del tubetto crepato.",
+  "frequenza": "possibile",
+  "fonti": [
+    "autodoc-p0171",
+    "autodoc-p0174"
+  ],
+  "osservazioni": {
+    "ascolta-sibilo": "sibilo",
+    "obd-correzioni-miscela": "magra",
+    "obd-codici": "p0171"
+  }
+}

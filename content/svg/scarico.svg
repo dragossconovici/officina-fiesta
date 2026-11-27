@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-label="Schema dello scarico">
+  <rect class="sfondo" x="10" y="30" width="60" height="80" rx="6"/>
+  <text class="nota" x="40" y="128" text-anchor="middle">motore</text>
+  <g class="filo">
+    <path d="M110 70 H150"/>
+    <path d="M220 70 H260"/>
+  </g>
+
+  <g id="collettore-scarico" class="comp">
+    <path class="tratto" d="M70 50 C95 50 95 70 110 70 M70 90 C95 90 95 70 110 70"/>
+    <text x="90" y="40" text-anchor="middle" class="piccolo">collettore</text>
+  </g>
+
+  <g id="catalizzatore" class="comp">
+    <rect x="150" y="50" width="70" height="40" rx="12"/>
+    <text x="185" y="74" text-anchor="middle" class="piccolo">catalizzatore</text>
+  </g>
+
+  <g id="sonda-lambda" class="comp">
+    <rect x="128" y="36" width="10" height="26" rx="3"/>
+    <rect x="232" y="36" width="10" height="26" rx="3"/>
+    <text x="185" y="122" text-anchor="middle" class="piccolo">sonde lambda (prima e dopo)</text>
+  </g>
+
+  <g id="silenziatore" class="comp">
+    <rect x="260" y="54" width="86" height="32" rx="14"/>
+    <text x="303" y="74" text-anchor="middle" class="piccolo">silenziatori</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "procedura": null,
+  "id": "catalizzatore-esaurito",
+  "nome": "Catalizzatore esaurito",
+  "componente": "catalizzatore",
+  "spiegazione": "Il catalizzatore non trasforma più i gas come dovrebbe: la seconda sonda lambda vede quasi lo stesso segnale della prima e la centralina registra il codice P0420. A 260.000 km è un'usura possibile.",
+  "sintomi": [
+    "spia-motore"
+  ],
+  "riparazione": "Sostituzione del catalizzatore, dopo aver escluso sonde e mancate accensioni.",
+  "frequenza": "possibile",
+  "fonti": [
+    "autodoc-obd-elenco"
+  ],
+  "osservazioni": {
+    "obd-codici": "p0420"
+  }
+}

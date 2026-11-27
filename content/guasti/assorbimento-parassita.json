@@ -1,0 +1,18 @@
+{
+  "procedura": null,
+  "id": "assorbimento-parassita",
+  "nome": "Luce del bagagliaio sempre accesa (assorbimento a auto spenta)",
+  "componente": "batteria",
+  "spiegazione": "L'interruttore del portellone è difettoso e la luce del bagagliaio resta accesa a auto chiusa: in una notte o due scarica la batteria, che di per sé è sana.",
+  "sintomi": [
+    "batteria-scarica"
+  ],
+  "riparazione": "Sostituzione dell'interruttore (o della serratura) del portellone.",
+  "frequenza": "possibile",
+  "fonti": [
+    "foc-scarica-batteria"
+  ],
+  "osservazioni": {
+    "corrente-riposo": "alto"
+  }
+}

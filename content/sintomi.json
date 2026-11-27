@@ -1,0 +1,21 @@
+[
+  { "id": "avviamento-lungo-freddo", "descrizione": "La mattina il motorino gira qualche secondo prima che il motore parta", "spiegazione": "Ai primi giri manca qualcosa: pressione della benzina, miscela giusta per il freddo o una scintilla forte." },
+  { "id": "avviamento-lento", "descrizione": "Il motorino gira piano, stanco", "spiegazione": "Tipico di una batteria scarica o di collegamenti ossidati." },
+  { "id": "minimo-irregolare", "descrizione": "Il motore al minimo trema o oscilla", "spiegazione": "Un cilindro lavora male: candela, bobina, iniettore o perdita d'aria." },
+  { "id": "strappi-accelerazione", "descrizione": "Strappi o vuoti quando acceleri", "spiegazione": "Spesso una scintilla debole sotto sforzo (candele o bobina) o una miscela sbagliata." },
+  { "id": "consumi-alti", "descrizione": "Consuma più del solito", "spiegazione": "La centralina può arricchire la miscela se un sensore la inganna." },
+  { "id": "odore-gas", "descrizione": "Odore di gas nel vano motore", "spiegazione": "Possibile perdita nell'impianto GPL: va controllato subito da un installatore." },
+  { "id": "spegnimento-passaggio-gpl", "descrizione": "Il motore si spegne o vuole spegnersi quando passa da benzina a gas, o al minimo a gas", "spiegazione": "La miscela a gas non è giusta: pressione del gas, filtri, iniettori GPL o taratura." },
+  { "id": "spia-motore", "descrizione": "Spia motore accesa sul cruscotto", "spiegazione": "La centralina ha registrato un errore: va letto il codice con un lettore OBD." },
+  { "id": "temperatura-alta", "descrizione": "La lancetta della temperatura sale oltre il solito", "spiegazione": "Il calore non viene smaltito: poco liquido, termostato, ventola o pompa. Fermati prima che il motore si danneggi." },
+  { "id": "perdita-liquido", "descrizione": "Il liquido di raffreddamento cala o lascia macchie", "spiegazione": "C'è una perdita: tubi, scatola del termostato, pompa, radiatore o, nel caso peggiore, la guarnizione della testata." },
+  { "id": "batteria-scarica", "descrizione": "La batteria si scarica, l'auto a volte non parte", "spiegazione": "La batteria non tiene la carica, non viene ricaricata, oppure qualcosa la consuma a auto spenta." },
+  { "id": "spia-batteria", "descrizione": "Spia rossa della batteria accesa o intermittente", "spiegazione": "Il sistema di ricarica non funziona come dovrebbe." },
+  { "id": "ronzio-velocita", "descrizione": "Un ronzio che cresce con la velocità", "spiegazione": "Tipico di un cuscinetto ruota consumato, ma anche di pneumatici consumati in modo irregolare." },
+  { "id": "colpo-buche", "descrizione": "Colpi sordi o 'toc' passando sulle buche", "spiegazione": "Qualcosa nelle sospensioni ha gioco: biellette, boccole, supporti, ammortizzatori." },
+  { "id": "colpo-sterzata", "descrizione": "Un colpo quando giri il volante da fermo o piano", "spiegazione": "Tipico del supporto superiore del montante o di un giunto del piantone." },
+  { "id": "vibrazione-frenata", "descrizione": "Il pedale o il volante vibrano in frenata", "spiegazione": "Disco con spessore irregolare o depositi, disco che ondeggia sul mozzo, pinza che lavora male." },
+  { "id": "fischio-frenata", "descrizione": "Fischio o stridio metallico in frenata", "spiegazione": "Spesso pastiglie consumate fino al supporto metallico." },
+  { "id": "auto-tira-lato", "descrizione": "In frenata l'auto tira da un lato", "spiegazione": "Le due ruote frenano in modo diverso: pinza bloccata, pastiglie diverse, gomme o assetto." },
+  { "id": "frizione-slitta", "descrizione": "I giri salgono ma l'auto non accelera, soprattutto in marcia alta", "spiegazione": "La frizione non trasmette tutta la forza: disco consumato o bagnato d'olio." }
+]

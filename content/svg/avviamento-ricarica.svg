@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" role="img" aria-label="Schema di avviamento e ricarica">
+  <rect class="sfondo" x="170" y="80" width="170" height="150" rx="8"/>
+  <text class="nota" x="255" y="160" text-anchor="middle">motore</text>
+  <g class="filo">
+    <path d="M100 100 H200"/>
+    <path d="M60 130 V250 H200"/>
+  </g>
+  <text class="nota" x="110" y="94">ricarica</text>
+  <text class="nota" x="110" y="244">avviamento</text>
+
+  <g id="batteria" class="comp">
+    <rect x="16" y="70" width="84" height="60" rx="6"/>
+    <text x="58" y="105" text-anchor="middle">Batteria</text>
+  </g>
+
+  <g id="alternatore" class="comp">
+    <circle cx="225" cy="105" r="24"/>
+    <text x="225" y="60" text-anchor="middle" class="piccolo">alternatore</text>
+  </g>
+
+  <g id="cinghia-servizi" class="comp">
+    <path class="tratto" d="M248 98 C300 90 320 120 312 150 C304 180 270 175 250 115"/>
+    <circle cx="305" cy="150" r="12"/>
+    <text x="350" y="200" text-anchor="end" class="piccolo">cinghia servizi</text>
+  </g>
+
+  <g id="motorino-avviamento" class="comp">
+    <rect x="200" y="232" width="80" height="36" rx="10"/>
+    <text x="240" y="255" text-anchor="middle" class="piccolo">motorino</text>
+  </g>
+</svg>

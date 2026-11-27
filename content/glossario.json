@@ -1,0 +1,17 @@
+[
+  { "id": "coppia", "termine": "coppia di serraggio", "spiegazione": "Quanto forte va stretto un bullone, misurata in newton-metro (Nm). Si imposta sulla chiave dinamometrica." },
+  { "id": "candela", "termine": "candela", "spiegazione": "Il pezzo avvitato nella testata che fa la scintilla e accende la miscela di aria e carburante nel cilindro." },
+  { "id": "bobina", "termine": "bobina", "spiegazione": "Trasforma i 12 volt della batteria nelle decine di migliaia di volt che servono alla candela per fare la scintilla." },
+  { "id": "iniettore", "termine": "iniettore", "spiegazione": "Valvolina comandata elettricamente che spruzza carburante nel condotto di aspirazione. La tua auto ne ha quattro per la benzina e quattro per il GPL." },
+  { "id": "centralina", "termine": "centralina", "spiegazione": "Il computer del motore: legge i sensori e decide quanta benzina iniettare e quando far scoccare la scintilla." },
+  { "id": "ect", "termine": "sensore temperatura liquido (ECT)", "spiegazione": "Sensore che dice alla centralina quanto è caldo il motore. A freddo la centralina arricchisce la miscela; se il sensore sbaglia, l'avviamento ne soffre." },
+  { "id": "valvola-non-ritorno", "termine": "valvola di non ritorno", "spiegazione": "Valvolina nella pompa benzina che lascia passare il carburante in un solo verso, così il circuito resta in pressione a motore spento." },
+  { "id": "obd", "termine": "OBD", "spiegazione": "Presa diagnostica standard sotto il cruscotto: con un lettore si leggono codici di errore e dati della centralina." },
+  { "id": "testata", "termine": "testata", "spiegazione": "La parte alta del motore, in alluminio, dove ci sono valvole, alberi a camme e i fori delle candele." },
+  { "id": "riduttore", "termine": "riduttore GPL", "spiegazione": "Componente dell'impianto GPL (detto anche polmone) che fa evaporare il gas liquido e ne abbassa la pressione. È scaldato dal liquido di raffreddamento." },
+  { "id": "miscela", "termine": "miscela", "spiegazione": "Aria e carburante mescolati prima della combustione. Ricca = troppo carburante, magra = troppo poco." },
+  { "id": "spessimetro", "termine": "spessimetro", "spiegazione": "Attrezzo con lamine o fili di spessore noto per misurare piccole distanze, come gli elettrodi della candela." },
+  { "id": "sigma", "termine": "Sigma", "spiegazione": "Il nome della famiglia di motori Ford a cui appartiene il tuo 1.25 (chiamato commercialmente Duratec)." },
+  { "id": "collettore", "termine": "collettore di aspirazione", "spiegazione": "I condotti che portano l'aria ai cilindri. Gli iniettori di benzina e di GPL spruzzano qui dentro." },
+  { "id": "rail", "termine": "flauto (rail)", "spiegazione": "Il tubo rigido che distribuisce la benzina in pressione ai quattro iniettori." }
+]

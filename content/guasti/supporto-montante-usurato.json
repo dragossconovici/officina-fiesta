@@ -1,0 +1,20 @@
+{
+  "procedura": "ammortizzatori-molle-anteriori",
+  "id": "supporto-montante-usurato",
+  "nome": "Supporto superiore del montante consumato",
+  "componente": "supporto-montante",
+  "spiegazione": "Il cuscinetto del supporto superiore o la sua gomma sono consumati: il montante si sposta a scatti quando sterzi e batte sulle buche più forti.",
+  "sintomi": [
+    "colpo-sterzata",
+    "colpo-buche"
+  ],
+  "riparazione": "Sostituzione del supporto (si smonta il montante: molla compressa).",
+  "frequenza": "documentata",
+  "fonti": [
+    "foc-colpo-sterzo",
+    "passionford-supporto-montante"
+  ],
+  "osservazioni": {
+    "sterzata-da-fermo": "colpo"
+  }
+}

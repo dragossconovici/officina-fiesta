@@ -1,0 +1,16 @@
+{
+  "id": "scarico",
+  "nome": "Scarico",
+  "ordine": 10,
+  "descrizione": "Porta i gas combusti fuori dall’auto passando dal catalizzatore, che ne riduce gli inquinanti; le sonde lambda misurano l’ossigeno nei gas.",
+  "svg": "scarico.svg",
+  "componenti": [
+    "collettore-scarico",
+    "sonda-lambda",
+    "catalizzatore",
+    "silenziatore"
+  ],
+  "avvisi": [],
+  "soloInstallatore": false,
+  "stato": "completo"
+}

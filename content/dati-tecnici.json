@@ -1,0 +1,843 @@
+[
+  {
+    "id": "coppia-candele",
+    "nome": "Coppia di serraggio candele",
+    "dato": {
+      "valore": 15,
+      "unita": "Nm",
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "ford-wm-2002-motore-125",
+        "haynes-mk7-2013-manutenzione",
+        "ford-wm-2002-accensione"
+      ],
+      "nota": "Testata in alluminio: una coppia eccessiva rovina il filetto."
+    }
+  },
+  {
+    "id": "distanza-elettrodi-candele",
+    "nome": "Distanza tra gli elettrodi della candela",
+    "dato": {
+      "valore": null,
+      "affidabilita": "da_verificare",
+      "fonti": [],
+      "conflitto": [
+        {
+          "valore": 1.3,
+          "unita": "mm",
+          "fonti": [
+            "skauto-snjb",
+            "rta-216-fiesta-vi"
+          ],
+          "nota": "Valore originale, ricavato dalla sigla NGK TR5B-13."
+        },
+        {
+          "valore": 1,
+          "unita": "mm",
+          "fonti": [
+            "foc-distanza-candele"
+          ],
+          "nota": "Secondo i forum Ford l'ha ridotta con un bollettino tecnico per proteggere la bobina."
+        },
+        {
+          "valore": 1.2,
+          "unita": "mm",
+          "fonti": [
+            "foc-gap-nuove-candele"
+          ],
+          "nota": "Valore più citato oggi sui forum per tutta la famiglia Sigma."
+        }
+      ],
+      "nota": "Il bollettino Ford citato sui forum non è stato trovato. Con il GPL una distanza più piccola è coerente con i consigli dei forum. La guida del Ford Owners Club per il 1.25 indica un intervallo di 1-1,3 mm."
+    }
+  },
+  {
+    "id": "tipo-candela",
+    "nome": "Tipo di candela",
+    "dato": {
+      "valore": null,
+      "affidabilita": "da_verificare",
+      "fonti": [],
+      "nota": "Le fonti indicano candele diverse: leggi la sigla sulla candela vecchia e verifica con il numero di telaio. Con il GPL chiedi anche all’installatore.",
+      "conflitto": [
+        {
+          "valore": "Bosch HR7MEV (0 242 236 633), equivalente Motorcraft CYFS12VN; in alternativa NGK TR5B-13",
+          "fonti": [
+            "autodoc-bosch-hr7mev",
+            "spareto-bosch-0242236633",
+            "skauto-snjb"
+          ]
+        },
+        {
+          "valore": "Bosch HR8MEV",
+          "fonti": [
+            "rta-216-fiesta-vi"
+          ],
+          "nota": "Grado termico diverso dalla HR7MEV."
+        }
+      ]
+    }
+  },
+  {
+    "id": "bussola-candele",
+    "nome": "Misura della bussola per candele",
+    "dato": {
+      "valore": null,
+      "affidabilita": "da_verificare",
+      "fonti": [],
+      "conflitto": [
+        {
+          "valore": 14,
+          "unita": "mm",
+          "fonti": [
+            "foc-guida-candele-mk7"
+          ],
+          "nota": "Bussola 14 mm a doppio esagono, secondo un forum."
+        },
+        {
+          "valore": 16,
+          "unita": "mm",
+          "fonti": [
+            "autodoc-candele-fiesta-mk6"
+          ],
+          "nota": "Guida per la generazione precedente con motore 1.25."
+        }
+      ],
+      "nota": "Il 16 mm citato nella guida al 1.25 del Ford Owners Club viene da un'altra versione (Zetec S); per il 1.25 quella guida indica 14 mm a doppio esagono, ma Autodoc indica 16 mm sulla generazione precedente. Guarda la misura sulla candela nuova (o compra un set con entrambe)."
+    }
+  },
+  {
+    "id": "intervallo-candele-benzina",
+    "nome": "Intervallo di sostituzione candele (uso a benzina)",
+    "dato": {
+      "valore": 60000,
+      "affidabilita": "singola_fonte",
+      "fonti": [
+        "rta-216-fiesta-vi"
+      ],
+      "unita": "km",
+      "nota": "O 3 anni, quello che arriva prima. Vale a benzina: con il GPL vedi l’intervallo dedicato."
+    }
+  },
+  {
+    "id": "intervallo-candele-gpl",
+    "nome": "Intervallo di sostituzione candele con uso a GPL",
+    "dato": {
+      "valore": {
+        "min": 20000,
+        "max": 30000
+      },
+      "unita": "km",
+      "affidabilita": "singola_fonte",
+      "fonti": [
+        "motor1-gpl-manutenzione",
+        "sicurauto-gpl-manutenzione"
+      ],
+      "nota": "Articoli divulgativi. Il libretto del costruttore dell'impianto GPL ha la precedenza."
+    }
+  },
+  {
+    "id": "ordine-accensione",
+    "nome": "Ordine di accensione dei cilindri",
+    "dato": {
+      "valore": "1-3-4-2",
+      "affidabilita": "ufficiale_gen_prec",
+      "fonti": [
+        "ford-wm-2002-motore-125"
+      ]
+    }
+  },
+  {
+    "id": "coppia-bobina",
+    "nome": "Coppia viti bobina di accensione",
+    "dato": {
+      "valore": 6,
+      "unita": "Nm",
+      "affidabilita": "ufficiale_gen_prec",
+      "fonti": [
+        "ford-wm-2002-motore-125"
+      ],
+      "nota": "Sulla Mk7 la forma della bobina va confermata."
+    }
+  },
+  {
+    "id": "gioco-valvole",
+    "nome": "Gioco valvole a motore freddo",
+    "dato": {
+      "valore": "aspirazione 0,17-0,23 mm; scarico 0,27-0,33 mm",
+      "affidabilita": "ufficiale_gen_prec",
+      "fonti": [
+        "ford-wm-2002-motore-125",
+        "rta-216-fiesta-vi"
+      ],
+      "nota": "Punterie meccaniche: il gioco si corregge sostituendo le punterie."
+    }
+  },
+  {
+    "id": "pressione-benzina",
+    "nome": "Pressione della benzina",
+    "dato": {
+      "valore": null,
+      "affidabilita": "da_verificare",
+      "fonti": [],
+      "conflitto": [
+        {
+          "valore": 3.8,
+          "unita": "bar",
+          "fonti": [
+            "ford-wm-2002-alimentazione-125"
+          ],
+          "nota": "Generazione precedente, impianto con regolatore sul collettore."
+        },
+        {
+          "valore": 3,
+          "unita": "bar",
+          "fonti": [
+            "motor1-avviamento-freddo"
+          ],
+          "nota": "Soglia minima suggerita da un utente di forum."
+        }
+      ],
+      "nota": "La Mk7 potrebbe avere un impianto senza ritorno: valore e tenuta vanno letti sul manuale d'officina."
+    }
+  },
+  {
+    "id": "coppia-sensore-ect",
+    "nome": "Coppia sensore temperatura liquido",
+    "dato": {
+      "valore": 18,
+      "unita": "Nm",
+      "affidabilita": "ufficiale_gen_prec",
+      "fonti": [
+        "ford-wm-2002-motore-125"
+      ]
+    }
+  },
+  {
+    "id": "minimo",
+    "nome": "Regime di minimo",
+    "dato": {
+      "valore": 750,
+      "unita": "giri/min",
+      "affidabilita": "ufficiale_gen_prec",
+      "fonti": [
+        "ford-wm-2002-motore-125"
+      ]
+    }
+  },
+  {
+    "id": "tensione-batteria-riposo",
+    "nome": "Tensione batteria carica, a riposo",
+    "dato": {
+      "valore": 12.6,
+      "unita": "V",
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "rac-tensione-batteria",
+        "haynes-test-batteria"
+      ],
+      "nota": "Misurata con l'auto ferma da almeno un'ora. Indica la carica, non la salute della batteria."
+    }
+  },
+  {
+    "id": "tensione-batteria-avviamento",
+    "nome": "Tensione minima durante l'avviamento",
+    "dato": {
+      "valore": 9.6,
+      "unita": "V",
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "rac-tensione-batteria",
+        "haynes-test-batteria"
+      ],
+      "nota": "Riferimento nato per la prova sotto carico a circa 21 °C; durante un avviamento normale è un'indicazione."
+    }
+  },
+  {
+    "id": "coppia-bulloni-ruota",
+    "nome": "Coppia bulloni ruota (M12×1,5)",
+    "dato": {
+      "valore": 110,
+      "unita": "Nm",
+      "affidabilita": "ufficiale",
+      "fonti": [
+        "ford-uso-it-2012",
+        "rta-216-fiesta-vi"
+      ],
+      "nota": "Valore del manuale Ford italiano per tutti i tipi di cerchio. Ricontrollare dopo circa 800 km.",
+      "conflitto": [
+        {
+          "valore": 135,
+          "unita": "Nm",
+          "fonti": [
+            "ford-uso-2014-ruote",
+            "fiestast-psa-nuts"
+          ],
+          "nota": "Mk7 di altri mercati: non vale per la tua auto."
+        }
+      ]
+    }
+  },
+  {
+    "id": "capacita-olio",
+    "nome": "Olio motore: quantità con filtro",
+    "dato": {
+      "valore": 3.8,
+      "affidabilita": "ufficiale",
+      "fonti": [
+        "ford-uso-it-2012",
+        "rta-216-fiesta-vi",
+        "ford-wm-2002-motore-125",
+        "liquisearch-sigma-duratec",
+        "skauto-snjb",
+        "cararac-olio"
+      ],
+      "conflitto": [
+        {
+          "valore": 4.1,
+          "unita": "L",
+          "fonti": [
+            "haynes-mk7-2013-manutenzione"
+          ],
+          "nota": "Fiesta 2013-2017, con filtro."
+        }
+      ],
+      "nota": "Con filtro (3,5 L senza filtro). Versa circa 3,5 L, aspetta qualche minuto e rabbocca fino al segno MAX dell’astina.",
+      "unita": "L"
+    }
+  },
+  {
+    "id": "specifica-olio",
+    "nome": "Olio motore: tipo",
+    "dato": {
+      "valore": "SAE 5W-30, Ford WSS-M2C913-C",
+      "affidabilita": "ufficiale",
+      "fonti": [
+        "ford-uso-it-2012"
+      ],
+      "conflitto": [
+        {
+          "valore": "SAE 5W-20",
+          "fonti": [
+            "skauto-snjb"
+          ]
+        },
+        {
+          "valore": "SAE 0W-30, WSS-M2C950-A (modelli più recenti)",
+          "fonti": [
+            "haynes-mk7-2013-manutenzione"
+          ]
+        },
+        {
+          "valore": "SAE 5W-30, Ford WSS-M2C913-B",
+          "fonti": [
+            "ford-wm-2002-motore-125",
+            "rta-216-fiesta-vi"
+          ],
+          "nota": "Specifica precedente, indicata dal manuale RTA."
+        }
+      ],
+      "nota": "Controlla il libretto di manutenzione o il tappo dell’olio."
+    }
+  },
+  {
+    "id": "coppia-tappo-olio",
+    "nome": "Coppia tappo di scarico olio",
+    "dato": {
+      "valore": 28,
+      "unita": "Nm",
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "ford-wm-2002-motore-125",
+        "haynes-mk7-2013-manutenzione"
+      ],
+      "nota": "Usa una rondella di tenuta nuova.",
+      "conflitto": [
+        {
+          "valore": 27,
+          "unita": "Nm",
+          "fonti": [
+            "rta-216-fiesta-vi"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "capacita-liquido-raffreddamento",
+    "nome": "Liquido di raffreddamento: capacità circuito",
+    "dato": {
+      "valore": 5.5,
+      "affidabilita": "ufficiale",
+      "fonti": [
+        "ford-uso-it-2012",
+        "rta-216-fiesta-vi",
+        "liquisearch-sigma-duratec"
+      ],
+      "conflitto": [
+        {
+          "valore": 5.8,
+          "unita": "L",
+          "fonti": [
+            "haynes-mk7-2013-manutenzione"
+          ],
+          "nota": "Fiesta 2013-2017, tutti i benzina."
+        }
+      ],
+      "nota": "Valore circa. Svuotando non esce tutto: si riempie fino al segno della vaschetta e si spurga l’aria.",
+      "unita": "L"
+    }
+  },
+  {
+    "id": "tipo-liquido-raffreddamento",
+    "nome": "Liquido di raffreddamento: tipo",
+    "dato": {
+      "valore": "Ford WSS-M97B44-D (es. Motorcraft Super Plus), miscela con 50% di acqua",
+      "affidabilita": "ufficiale",
+      "fonti": [
+        "ford-uso-it-2012",
+        "rta-216-fiesta-vi"
+      ],
+      "nota": "Protezione fino a -25 °C secondo il manuale RTA."
+    }
+  },
+  {
+    "id": "intervallo-liquido-raffreddamento",
+    "nome": "Liquido di raffreddamento: intervallo di sostituzione",
+    "dato": {
+      "valore": "10 anni (liquido originale Ford)",
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "haynes-mk7-2013-manutenzione",
+        "rta-216-fiesta-vi"
+      ],
+      "conflitto": [
+        {
+          "valore": "prima volta 90.000 km o 6 anni, poi ogni 45.000 km o 3 anni",
+          "fonti": [
+            "autodoc-antigelo-fiesta"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "coppia-scatola-termostato",
+    "nome": "Coppia viti scatola termostato",
+    "dato": {
+      "valore": 10,
+      "unita": "Nm",
+      "affidabilita": "ufficiale_gen_prec",
+      "fonti": [
+        "ford-wm-2002-motore-125",
+        "rta-216-fiesta-vi"
+      ],
+      "conflitto": [
+        {
+          "valore": 11,
+          "unita": "Nm",
+          "fonti": [
+            "foc-termostato-mk7"
+          ],
+          "nota": "Guida forum per la Mk7 1.25."
+        }
+      ],
+      "nota": "Scatola in plastica: si crepa se stretta troppo."
+    }
+  },
+  {
+    "id": "coppia-perni-pinza",
+    "nome": "Coppia perni guida pinza anteriore",
+    "dato": {
+      "valore": null,
+      "affidabilita": "da_verificare",
+      "fonti": [],
+      "conflitto": [
+        {
+          "valore": 26,
+          "unita": "Nm",
+          "fonti": [
+            "haynes-mk7-2013-manutenzione",
+            "fofiesta7-pinza",
+            "fiestastoc-pinza"
+          ]
+        },
+        {
+          "valore": 28,
+          "unita": "Nm",
+          "fonti": [
+            "rta-216-fiesta-vi"
+          ],
+          "nota": "Manuale specifico per la Fiesta 2008-2012."
+        }
+      ],
+      "nota": "Le fonti non concordano: controlla sul manuale d’officina Ford prima di serrare."
+    }
+  },
+  {
+    "id": "coppia-staffa-pinza",
+    "nome": "Coppia viti staffa pinza anteriore",
+    "dato": {
+      "valore": null,
+      "affidabilita": "da_verificare",
+      "fonti": [],
+      "conflitto": [
+        {
+          "valore": 70,
+          "unita": "Nm",
+          "fonti": [
+            "haynes-mk7-2013-manutenzione",
+            "fofiesta7-pinza",
+            "fiestastoc-pinza"
+          ]
+        },
+        {
+          "valore": 75,
+          "unita": "Nm",
+          "fonti": [
+            "rta-216-fiesta-vi"
+          ],
+          "nota": "Manuale specifico per la Fiesta 2008-2012."
+        }
+      ],
+      "nota": "Le fonti non concordano: controlla sul manuale d’officina Ford prima di serrare."
+    }
+  },
+  {
+    "id": "disco-anteriore-diametro",
+    "nome": "Disco anteriore: diametro",
+    "dato": {
+      "valore": 258,
+      "unita": "mm",
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "ford-shop-dischi-258",
+        "wilco-disco-258",
+        "rta-216-fiesta-vi"
+      ],
+      "nota": "Autoventilato."
+    }
+  },
+  {
+    "id": "disco-anteriore-spessore-min",
+    "nome": "Disco anteriore: spessore nuovo / minimo",
+    "dato": {
+      "valore": "23 mm nuovo, 21 mm minimo",
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "wilco-disco-258",
+        "fofiesta7-pinza",
+        "rta-216-fiesta-vi"
+      ],
+      "nota": "Lo spessore minimo è anche stampato sul disco."
+    }
+  },
+  {
+    "id": "pastiglie-spessore-min",
+    "nome": "Pastiglie: spessore minimo del materiale d’attrito",
+    "dato": {
+      "valore": 1.5,
+      "affidabilita": "singola_fonte",
+      "fonti": [
+        "rta-216-fiesta-vi"
+      ],
+      "unita": "mm",
+      "nota": "Limite d’usura del materiale d’attrito."
+    }
+  },
+  {
+    "id": "liquido-freni",
+    "nome": "Liquido freni: tipo",
+    "dato": {
+      "valore": "DOT 4 LV, Ford WSS-M6C65-A2 o ISO 4925 Classe 6; sostituzione ogni 2 anni",
+      "affidabilita": "ufficiale",
+      "fonti": [
+        "ford-uso-it-2012",
+        "rta-216-fiesta-vi"
+      ],
+      "nota": "Specifica dal manuale Ford, intervallo dal manuale RTA."
+    }
+  },
+  {
+    "id": "coppia-dado-stelo",
+    "nome": "Coppia dado centrale stelo ammortizzatore anteriore",
+    "dato": {
+      "valore": 48,
+      "unita": "Nm",
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "fiestast-strut-torque",
+        "autodoc-montante-ja8",
+        "rta-216-fiesta-vi"
+      ]
+    }
+  },
+  {
+    "id": "coppia-supporto-montante",
+    "nome": "Coppia dadi supporto montante sulla carrozzeria",
+    "dato": {
+      "valore": 30,
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "rta-216-fiesta-vi",
+        "fiestast-strut-torque"
+      ],
+      "conflitto": [
+        {
+          "valore": 25,
+          "unita": "Nm",
+          "fonti": [
+            "ford-wm-2002-motore-125"
+          ],
+          "nota": "Generazione precedente."
+        }
+      ],
+      "unita": "Nm"
+    }
+  },
+  {
+    "id": "coppia-biellette",
+    "nome": "Coppia dadi biellette barra stabilizzatrice",
+    "dato": {
+      "valore": 48,
+      "unita": "Nm",
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "fiestast-strut-torque",
+        "rta-216-fiesta-vi"
+      ]
+    }
+  },
+  {
+    "id": "coppia-snodo-braccio",
+    "nome": "Coppia bullone bloccaggio snodo braccio inferiore",
+    "dato": {
+      "valore": 52,
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "rta-216-fiesta-vi",
+        "foc-braccio-mk7"
+      ],
+      "conflitto": [
+        {
+          "valore": 48,
+          "unita": "Nm",
+          "fonti": [
+            "ford-wm-2002-motore-125"
+          ],
+          "nota": "Generazione precedente."
+        }
+      ],
+      "unita": "Nm",
+      "nota": "Bullone da sostituire dopo ogni smontaggio."
+    }
+  },
+  {
+    "id": "coppia-ammortizzatore-post-sup",
+    "nome": "Coppia viti superiori ammortizzatore posteriore",
+    "dato": {
+      "valore": 25,
+      "unita": "Nm",
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "ford-perf-handling-pack",
+        "autodoc-ammortizzatori-post-mk6",
+        "rta-216-fiesta-vi"
+      ],
+      "nota": "Ford indica viti nuove."
+    }
+  },
+  {
+    "id": "coppia-ammortizzatore-post-inf",
+    "nome": "Coppia vite inferiore ammortizzatore posteriore",
+    "dato": {
+      "valore": null,
+      "affidabilita": "da_verificare",
+      "fonti": [],
+      "conflitto": [
+        {
+          "valore": 85,
+          "unita": "Nm",
+          "fonti": [
+            "autodoc-ammortizzatori-post-mk6"
+          ],
+          "nota": "Guida per un’altra generazione/carrozzeria."
+        },
+        {
+          "valore": 115,
+          "unita": "Nm",
+          "fonti": [
+            "ford-perf-handling-pack"
+          ]
+        },
+        {
+          "valore": 74,
+          "unita": "Nm",
+          "fonti": [
+            "rta-216-fiesta-vi"
+          ],
+          "nota": "Manuale specifico per la Fiesta 2008-2012."
+        }
+      ],
+      "nota": "Tre valori diversi: controlla sul manuale d’officina Ford. Serrare con l’auto all’altezza di marcia, vite nuova."
+    }
+  },
+  {
+    "id": "coppia-dado-mozzo",
+    "nome": "Coppia dado mozzo/semiasse anteriore",
+    "dato": {
+      "valore": 255,
+      "affidabilita": "singola_fonte",
+      "fonti": [
+        "rta-216-fiesta-vi"
+      ],
+      "unita": "Nm",
+      "nota": "Nel manuale è il dado di trasmissione."
+    }
+  },
+  {
+    "id": "intervallo-cinghia",
+    "nome": "Cinghia di distribuzione: intervallo",
+    "dato": {
+      "valore": 160000,
+      "unita": "km",
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "carsguide-cinghia",
+        "repco-fiesta-2010",
+        "rta-216-fiesta-vi"
+      ],
+      "conflitto": [
+        {
+          "valore": "8 anni",
+          "fonti": [
+            "carsguide-cinghia",
+            "repco-fiesta-2010",
+            "rta-216-fiesta-vi"
+          ]
+        },
+        {
+          "valore": "10 anni",
+          "fonti": [
+            "carmechanics-fiesta-2009"
+          ]
+        }
+      ],
+      "nota": "Quello che arriva prima tra km e anni. Sul limite di anni le fonti non concordano."
+    }
+  },
+  {
+    "id": "olio-cambio",
+    "nome": "Olio cambio IB5",
+    "dato": {
+      "valore": "2,3 L, SAE 75W sintetico (Ford WSD-M2C200-C o -D2)",
+      "affidabilita": "piu_fonti",
+      "fonti": [
+        "comma-ib5",
+        "haynes-mk7-2013-manutenzione",
+        "foc-olio-cambio"
+      ],
+      "nota": "Nessun tappo di scarico: si riempie dal tappo di carico.",
+      "conflitto": [
+        {
+          "valore": "SAE 75W-90, Ford WSD-M2C200-C",
+          "fonti": [
+            "rta-216-fiesta-vi"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tensione-ricarica",
+    "nome": "Tensione di ricarica a motore acceso",
+    "dato": {
+      "valore": {
+        "min": 14.05,
+        "max": 14.35
+      },
+      "affidabilita": "singola_fonte",
+      "fonti": [
+        "rta-216-fiesta-vi"
+      ],
+      "conflitto": [
+        {
+          "valore": {
+            "min": 13.6,
+            "max": 14.2
+          },
+          "unita": "V",
+          "fonti": [
+            "foc-smart-charge-125",
+            "foc-alternatore-126"
+          ],
+          "nota": "Valori citati dai forum. Con la ricarica comandata dalla centralina la tensione varia apposta."
+        }
+      ],
+      "unita": "V",
+      "nota": "Tensione di regolazione dell’alternatore a 20 °C. La centralina la fa variare apposta, quindi su strada può essere più bassa."
+    }
+  },
+  {
+    "id": "coppia-morsetti-batteria",
+    "nome": "Coppia morsetti batteria",
+    "dato": {
+      "valore": null,
+      "affidabilita": "da_verificare",
+      "fonti": []
+    }
+  },
+  {
+    "id": "intervallo-filtri-gpl",
+    "nome": "Filtri GPL: intervallo indicativo",
+    "dato": {
+      "valore": {
+        "min": 15000,
+        "max": 20000
+      },
+      "unita": "km",
+      "affidabilita": "singola_fonte",
+      "fonti": [
+        "motor1-gpl-manutenzione",
+        "quotidiano-filtro-gpl"
+      ],
+      "nota": "Il libretto della marca del tuo impianto ha la precedenza."
+    }
+  },
+  {
+    "id": "coppia-montante-portamozzo",
+    "nome": "Coppia fissaggio inferiore del montante sul portamozzo",
+    "dato": {
+      "valore": "82 Nm, poi altri 90°",
+      "affidabilita": "singola_fonte",
+      "fonti": [
+        "rta-216-fiesta-vi"
+      ],
+      "nota": "Fissaggi da sostituire dopo ogni smontaggio."
+    }
+  },
+  {
+    "id": "coppia-viti-mozzo-posteriore",
+    "nome": "Coppia viti del mozzo posteriore",
+    "dato": {
+      "valore": "65 Nm, allenta di 90°, di nuovo 65 Nm",
+      "affidabilita": "singola_fonte",
+      "fonti": [
+        "rta-216-fiesta-vi"
+      ],
+      "nota": "Serraggio in tre fasi."
+    }
+  },
+  {
+    "id": "batteria-caratteristiche",
+    "nome": "Batteria originale (motore benzina)",
+    "dato": {
+      "valore": "12 V, 43 Ah, 390 A di spunto",
+      "affidabilita": "singola_fonte",
+      "fonti": [
+        "rta-216-fiesta-vi"
+      ],
+      "nota": "Se la tua batteria attuale è diversa, confronta anche misure e posizione dei poli."
+    }
+  }
+]

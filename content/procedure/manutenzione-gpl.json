@@ -1,0 +1,32 @@
+{
+  "id": "manutenzione-gpl",
+  "titolo": "Manutenzione ordinaria dell'impianto GPL",
+  "sistema": "impianto-gpl",
+  "difficolta": 3,
+  "minuti": { "valore": { "min": 45, "max": 90 }, "unita": "min", "nota": "tempo indicativo dall'installatore" },
+  "giudizio": "solo_installatore",
+  "giudizioSpiegazione": "Ogni intervento sul circuito del gas spetta per legge e per sicurezza a un installatore autorizzato. Questa scheda serve a sapere cosa si fa, ogni quanto e perché, così puoi tenere il calendario e capire il preventivo.",
+  "introduzione": "Non conosciamo ancora la marca del tuo impianto: gli intervalli qui sono indicativi e quelli del libretto della tua marca hanno la precedenza (per esempio, il libretto BRC). Con il GPL anche le candele si consumano prima e il gioco valvole del tuo motore (punterie meccaniche) va tenuto d'occhio.",
+  "attrezzi": [],
+  "ricambi": [
+    { "nome": "Filtri GPL fase liquida e gassosa (montati)", "costo": { "valore": { "min": 40, "max": 80 }, "unita": "€", "nota": "stima di gioco" }, "codici": [] }
+  ],
+  "datiTecnici": ["intervallo-filtri-gpl", "intervallo-candele-gpl", "gioco-valvole"],
+  "avvisi": ["gpl-niente-fai-da-te"],
+  "passi": [
+    { "id": "filtri", "testo": "L'installatore sostituisce i filtri in fase liquida e gassosa, chiudendo prima il gas e lavorando con il motore a benzina." },
+    { "id": "tenuta", "testo": "Controlla con il rilevatore che raccordi, tubi e iniettori non perdano." },
+    { "id": "riduttore", "testo": "Controlla pressione e funzionamento del riduttore e la sua alimentazione dal liquido di raffreddamento." },
+    { "id": "diagnosi", "testo": "Collega il computer alla centralina gas: legge errori, controlla pressione, temperatura e taratura, ed eventualmente la corregge." },
+    { "id": "serbatoio", "testo": "Verifica la data di scadenza del serbatoio sul certificato e lo stato della multivalvola." },
+    { "id": "consigli", "testo": "Tu, intanto: candele più spesso che a benzina, un controllo del gioco valvole e un po' di benzina usata ogni tanto, così non invecchia nel serbatoio." }
+  ],
+  "erroriTipici": [
+    "Rimandare la sostituzione dei filtri finché il motore non comincia a strappare.",
+    "Smontare tubi o componenti del gas da soli.",
+    "Dimenticare la scadenza del serbatoio.",
+    "Ignorare un odore di gas: va controllato subito."
+  ],
+  "gioco": null,
+  "fonti": ["brc-uso-manutenzione-2024", "brc-uso-manutenzione-2021", "motor1-gpl-manutenzione", "quotidiano-filtro-gpl", "sicurauto-gpl-manutenzione", "sicurauto-polmone"]
+}

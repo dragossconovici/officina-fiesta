@@ -1,0 +1,147 @@
+{
+  "id": "sostituzione-candele",
+  "titolo": "Sostituzione delle candele",
+  "sistema": "accensione",
+  "difficolta": 1,
+  "minuti": {
+    "valore": {
+      "min": 30,
+      "max": 60
+    },
+    "unita": "min",
+    "nota": "stima per un principiante"
+  },
+  "giudizio": "fai_da_te",
+  "giudizioSpiegazione": "È uno dei lavori migliori per iniziare: si fa dall'alto, senza sollevare l'auto, con pochi attrezzi. I rischi veri sono due e si evitano con calma: rovinare il filetto della testata in alluminio (avvitando storto o stringendo troppo) e scambiare i cavi tra i cilindri. Lavorando una candela alla volta il secondo rischio sparisce.",
+  "introduzione": "Le [[candela|candele]] fanno la scintilla nei quattro cilindri. Con il GPL si consumano prima che a benzina. Sul tuo motore sono collegate alla [[bobina]] da quattro cavi numerati. Non si sa quando sono state cambiate l'ultima volta: è un buon primo lavoro.",
+  "attrezzi": [
+    "bussola-candele",
+    "prolunga",
+    "cricchetto",
+    "chiave-dinamometrica",
+    "spessimetro-candele",
+    "aria-compressa",
+    "tubetto-gomma"
+  ],
+  "ricambi": [
+    {
+      "nome": "Candele (4)",
+      "costo": {
+        "valore": {
+          "min": 20,
+          "max": 40
+        },
+        "unita": "€",
+        "nota": "stima di gioco, da confermare su listino"
+      },
+      "codici": [
+        "Bosch HR8MEV",
+        "Bosch HR7MEV (0 242 236 633)",
+        "Motorcraft CYFS12VN",
+        "NGK TR5B-13"
+      ]
+    }
+  ],
+  "datiTecnici": [
+    "tipo-candela",
+    "distanza-elettrodi-candele",
+    "coppia-candele",
+    "bussola-candele",
+    "ordine-accensione",
+    "intervallo-candele-gpl"
+  ],
+  "avvisi": [
+    "motore-freddo",
+    "chiave-tolta"
+  ],
+  "passi": [
+    {
+      "id": "raffredda",
+      "testo": "Parcheggia, togli la chiave dal quadro e lascia raffreddare il motore per un paio d'ore.",
+      "avviso": "motore-freddo"
+    },
+    {
+      "id": "prepara",
+      "testo": "Prepara le candele nuove: controlla che la sigla sia quella giusta per il tuo motore e misura la distanza tra gli elettrodi con lo spessimetro.",
+      "attrezzo": "spessimetro-candele",
+      "datoTecnico": "distanza-elettrodi-candele",
+      "testoGioco": "Prepara le candele nuove: controlla la sigla e misura la distanza tra gli elettrodi. Con che cosa la misuri?"
+    },
+    {
+      "id": "copertura",
+      "testo": "Sul tuo motore, nella scansione, non c'è una copertura di plastica: i quattro pozzetti delle candele si vedono direttamente nel coperchio punterie, sul lato verso il parabrezza. Se sulla tua auto ne trovi una, sfilala tirando dritto verso l'alto, senza fare leva."
+    },
+    {
+      "id": "numeri",
+      "testo": "Individua i quattro cavi che partono dalla bobina e controlla i numeri su cavi e bobina: ogni cavo va al suo cilindro. Non confonderli con i quattro connettori degli iniettori, che stanno sul lato del collettore di aspirazione. Se i numeri non sono leggibili, segnali con del nastro."
+    },
+    {
+      "id": "stacca",
+      "testo": "Lavora un cilindro alla volta. Stacca il cavo della prima candela tirando dal cappuccio, mai dal filo."
+    },
+    {
+      "id": "pulisci",
+      "testo": "Soffia o spazzola via lo sporco dal pozzetto della candela, così non cade nel cilindro quando la sviti.",
+      "attrezzo": "aria-compressa",
+      "testoGioco": "Prima di svitare la candela togli lo sporco dal pozzetto, così non cade nel cilindro. Che cosa usi?"
+    },
+    {
+      "id": "svita",
+      "testo": "Svita la candela con la bussola per candele, la prolunga e il cricchetto, in senso antiorario. Se oppone una resistenza strana, fermati: non forzare.",
+      "attrezzo": "bussola-candele",
+      "datoTecnico": "bussola-candele",
+      "testoGioco": "Svita la candela, in fondo al suo pozzetto, in senso antiorario. Quale attrezzo serve per prenderla?"
+    },
+    {
+      "id": "osserva",
+      "testo": "Guarda la candela vecchia: elettrodi arrotondati, distanza aumentata o depositi ti dicono come lavorava quel cilindro."
+    },
+    {
+      "id": "avvita-mano",
+      "testo": "Infila la candela nuova nel tubetto di gomma, oppure nella bussola con la sola prolunga, e avvitala a mano per diversi giri, senza cricchetto. Deve entrare liscia: se si blocca subito è storta, svitala e riprova.",
+      "attrezzo": "tubetto-gomma",
+      "testoGioco": "Avvita a mano la candela nuova: se il filetto non entra dritto, l’attrezzo deve slittare invece di forzare. Quale usi?"
+    },
+    {
+      "id": "serra",
+      "testo": "Serra la candela alla coppia indicata con la chiave dinamometrica, fino allo scatto. Una volta sola, senza ripassare.",
+      "attrezzo": "chiave-dinamometrica",
+      "datoTecnico": "coppia-candele",
+      "testoGioco": "Stringi la candela esattamente alla coppia indicata. Con che cosa?"
+    },
+    {
+      "id": "ricollega",
+      "testo": "Rimetti il cavo sulla candela premendo il cappuccio finché senti lo scatto. Poi ripeti gli ultimi passi per gli altri tre cilindri, uno alla volta."
+    },
+    {
+      "id": "prova",
+      "testo": "Rimonta l'eventuale copertura, avvia e controlla che il minimo sia regolare, prima a benzina e poi dopo il passaggio a gas."
+    }
+  ],
+  "erroriTipici": [
+    "Avvitare la candela nuova direttamente con il cricchetto: se entra storta rovina il filetto della testata in alluminio, una riparazione costosa.",
+    "Stringere 'a sentimento' invece che con la dinamometrica: troppo poco e la candela si allenta, troppo e si strappa il filetto.",
+    "Staccare tutti i cavi insieme e poi rimetterli nei cilindri sbagliati: il motore gira malissimo.",
+    "Tirare il cavo dal filo invece che dal cappuccio, rovinandolo dentro.",
+    "Non pulire il pozzetto: sabbia e foglie cadono nel cilindro appena esce la candela.",
+    "Montare candele con distanza degli elettrodi non controllata."
+  ],
+  "gioco": {
+    "distrattoriAttrezzi": [
+      "chiave-a-pappagallo",
+      "bussola-21",
+      "cacciavite",
+      "martello",
+      "multimetro"
+    ]
+  },
+  "fonti": [
+    "foc-guida-candele-mk7",
+    "autodoc-candele-fiesta-mk6",
+    "ford-wm-2002-motore-125",
+    "haynes-mk7-2013-manutenzione",
+    "ford-wm-2002-accensione",
+    "video-candele-fiesta-125",
+    "rta-216-fiesta-vi"
+  ]
+}

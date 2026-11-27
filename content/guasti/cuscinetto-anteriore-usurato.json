@@ -1,0 +1,20 @@
+{
+  "procedura": "cuscinetto-ruota",
+  "id": "cuscinetto-anteriore-usurato",
+  "nome": "Cuscinetto ruota anteriore sinistro consumato",
+  "componente": "cuscinetto-anteriore",
+  "spiegazione": "Le piste del cuscinetto si sono rovinate: girando produce un ronzio che cresce con la velocità. In curva a destra il peso dell'auto si sposta sul lato sinistro e il ronzio aumenta.",
+  "sintomi": [
+    "ronzio-velocita"
+  ],
+  "riparazione": "Sostituzione del cuscinetto (serve una pressa: lavoro da officina).",
+  "frequenza": "possibile",
+  "fonti": [
+    "repxpert-cuscinetti",
+    "tyrepower-ronzio"
+  ],
+  "osservazioni": {
+    "prova-strada-ronzio": "cambia-curva",
+    "ruota-anteriore-sollevata": "ruvido"
+  }
+}

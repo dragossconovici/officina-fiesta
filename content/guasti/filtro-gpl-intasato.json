@@ -1,0 +1,21 @@
+{
+  "procedura": null,
+  "id": "filtro-gpl-intasato",
+  "nome": "Filtri GPL intasati",
+  "componente": "filtri-gpl",
+  "spiegazione": "I filtri del gas sono intasati: al minimo il gas basta, ma quando chiedi potenza non ne passa abbastanza. Il motore si siede, strappa o la centralina torna a benzina.",
+  "sintomi": [
+    "spegnimento-passaggio-gpl",
+    "strappi-accelerazione"
+  ],
+  "riparazione": "Sostituzione dei filtri GPL: solo installatore.",
+  "frequenza": "documentata",
+  "fonti": [
+    "quotidiano-filtro-gpl",
+    "motor1-gpl-manutenzione"
+  ],
+  "osservazioni": {
+    "prova-solo-benzina": "sparisce",
+    "diagnosi-centralina-gas": "pressione-cala"
+  }
+}

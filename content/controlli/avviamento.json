@@ -1,0 +1,258 @@
+[
+  {
+    "id": "prova-chiave-attesa",
+    "nome": "Prova della chiave: quadro acceso 3 secondi, poi avvio",
+    "cosaFai": "La mattina, a motore freddo, giri la chiave su accensione senza avviare: senti la pompa benzina ronzare mentre mette in pressione il circuito. Aspetti 3 secondi, poi avvii.",
+    "costo": {
+      "valore": 0,
+      "unita": "€",
+      "nota": "la fai da solo"
+    },
+    "minuti": 5,
+    "fonti": [
+      "fiestast-long-crank"
+    ],
+    "esiti": [
+      {
+        "id": "normale",
+        "testo": "Nessuna differenza: anche dopo l'attesa il motorino gira circa 3 secondi prima che il motore parta.",
+        "normale": true
+      },
+      {
+        "id": "parte-subito",
+        "testo": "Con l'attesa il motore parte quasi subito, come a caldo."
+      }
+    ]
+  },
+  {
+    "id": "annusa-vano-motore",
+    "nome": "Apri il cofano la mattina e senti l'odore",
+    "cosaFai": "Prima di avviare, apri il cofano e annusa vicino al collettore e agli iniettori: cerchi odore di gas o di benzina.",
+    "costo": {
+      "valore": 0,
+      "unita": "€",
+      "nota": "la fai da solo"
+    },
+    "minuti": 2,
+    "esiti": [
+      {
+        "id": "normale",
+        "testo": "Nessun odore particolare di gas o di benzina.",
+        "normale": true
+      },
+      {
+        "id": "gas-lieve",
+        "testo": "Un leggero odore di gas, appena percettibile, vicino agli iniettori del GPL."
+      }
+    ]
+  },
+  {
+    "id": "misura-batteria",
+    "nome": "Misura della batteria con il multimetro",
+    "cosaFai": "Con l'auto ferma da ore misuri la tensione ai poli della batteria. Poi un aiutante avvia mentre leggi quanto scende la tensione durante l'avviamento.",
+    "costo": {
+      "valore": 10,
+      "unita": "€",
+      "nota": "stima di gioco (officina)"
+    },
+    "minuti": 10,
+    "attrezzi": [
+      "multimetro"
+    ],
+    "fonti": [
+      "rac-tensione-batteria",
+      "haynes-test-batteria"
+    ],
+    "esiti": [
+      {
+        "id": "normale",
+        "testo": "A riposo 12,6 V; durante l'avviamento scende intorno a 10,5 V e risale subito. Il motorino gira con un ritmo regolare.",
+        "normale": true
+      },
+      {
+        "id": "debole",
+        "testo": "A riposo 12,2 V; durante l'avviamento crolla a 8,9 V e il motorino rallenta in modo evidente."
+      }
+    ]
+  },
+  {
+    "id": "obd-codici",
+    "nome": "Lettura codici di errore (OBD)",
+    "cosaFai": "Colleghi il lettore alla presa [[obd]] sotto il cruscotto e leggi i codici di errore memorizzati dalla centralina motore.",
+    "costo": {
+      "valore": 20,
+      "unita": "€",
+      "nota": "stima di gioco (officina)"
+    },
+    "minuti": 10,
+    "attrezzi": [
+      "lettore-obd"
+    ],
+    "esiti": [
+      {
+        "id": "normale",
+        "testo": "Nessun codice di errore memorizzato.",
+        "normale": true
+      },
+      {
+        "id": "codice-ckp",
+        "testo": "Codice P0335: problema nel circuito del sensore albero motore."
+      },
+      {
+        "id": "p0300",
+        "testo": "P0300: mancate accensioni casuali su più cilindri."
+      },
+      {
+        "id": "p0302",
+        "testo": "P0302: mancate accensioni sul cilindro 2."
+      },
+      {
+        "id": "p0133",
+        "testo": "P0133: la sonda lambda prima del catalizzatore risponde lentamente."
+      },
+      {
+        "id": "p0420",
+        "testo": "P0420: efficienza del catalizzatore sotto la soglia."
+      },
+      {
+        "id": "p0171",
+        "testo": "P0171: miscela troppo magra."
+      }
+    ],
+    "fonti": [
+      "autodoc-obd-elenco",
+      "autodoc-p0300",
+      "autodoc-p0171"
+    ]
+  },
+  {
+    "id": "obd-temperatura-freddo",
+    "nome": "Lettura OBD della temperatura motore, a freddo",
+    "cosaFai": "La mattina, prima di avviare, con il lettore OBD leggi la temperatura che il sensore [[ect]] comunica alla centralina e la confronti con quella esterna. Dopo una notte devono essere simili.",
+    "costo": {
+      "valore": 20,
+      "unita": "€",
+      "nota": "stima di gioco (officina)"
+    },
+    "minuti": 10,
+    "attrezzi": [
+      "lettore-obd"
+    ],
+    "esiti": [
+      {
+        "id": "normale",
+        "testo": "La centralina legge 6 °C con 5 °C all'esterno: valore coerente.",
+        "normale": true
+      },
+      {
+        "id": "sballata",
+        "testo": "La centralina legge 55 °C con il motore fermo da tutta la notte e 5 °C all'esterno: il sensore mente."
+      }
+    ]
+  },
+  {
+    "id": "smonta-candele",
+    "nome": "Smonta e osserva le candele",
+    "cosaFai": "Smonti le quattro candele, guardi elettrodi e colore dell'isolante, misuri la distanza tra gli elettrodi e le rimonti alla coppia giusta.",
+    "costo": {
+      "valore": 40,
+      "unita": "€",
+      "nota": "stima di gioco (manodopera)"
+    },
+    "minuti": 40,
+    "attrezzi": [
+      "bussola-candele",
+      "prolunga",
+      "cricchetto",
+      "chiave-dinamometrica",
+      "spessimetro-candele"
+    ],
+    "esiti": [
+      {
+        "id": "normale",
+        "testo": "Elettrodi con spigoli netti, isolante grigio-nocciola, distanza nella norma: candele in buono stato.",
+        "normale": true
+      },
+      {
+        "id": "usurate",
+        "testo": "Elettrodo centrale arrotondato e distanza tra gli elettrodi visibilmente aumentata su tutte e quattro: candele consumate."
+      }
+    ]
+  },
+  {
+    "id": "manometro-tenuta-pressione",
+    "nome": "Manometro: pressione benzina e tenuta a motore spento",
+    "cosaFai": "Colleghi un manometro al circuito della benzina, avvii, poi spegni e controlli quanto cala la pressione dopo un'ora. Lavoro con rischio di incendio: si fa con attenzione, in officina.",
+    "costo": {
+      "valore": 60,
+      "unita": "€",
+      "nota": "stima di gioco (officina)"
+    },
+    "minuti": 75,
+    "attrezzi": [
+      "manometro-benzina"
+    ],
+    "avvisi": [
+      "benzina-pressione"
+    ],
+    "esiti": [
+      {
+        "id": "normale",
+        "testo": "La pressione arriva subito al valore di lavoro e un'ora dopo lo spegnimento è quasi invariata.",
+        "normale": true
+      },
+      {
+        "id": "cala",
+        "testo": "La pressione arriva al valore di lavoro, ma un'ora dopo lo spegnimento è scesa quasi a zero."
+      }
+    ]
+  },
+  {
+    "id": "pieno-benzina-fresca",
+    "nome": "Benzina fresca: pieno e qualche giorno a benzina",
+    "cosaFai": "Consumi la benzina vecchia viaggiando a benzina, fai il pieno di benzina fresca e la usi per qualche giorno. Poi riprovi l'avviamento a freddo.",
+    "costo": {
+      "valore": 40,
+      "unita": "€",
+      "nota": "stima di gioco (differenza di carburante)"
+    },
+    "minuti": 30,
+    "esiti": [
+      {
+        "id": "normale",
+        "testo": "Nessun cambiamento: la mattina il motorino gira ancora circa 3 secondi.",
+        "normale": true
+      },
+      {
+        "id": "migliora",
+        "testo": "L'avviamento a freddo torna rapido."
+      }
+    ]
+  },
+  {
+    "id": "verifica-impianto-gpl",
+    "nome": "Verifica dell'impianto GPL dall'installatore",
+    "cosaFai": "Porti l'auto da un installatore autorizzato: controlla la tenuta degli iniettori gas, cerca perdite con il rilevatore e legge la centralina gas con il suo software.",
+    "costo": {
+      "valore": 80,
+      "unita": "€",
+      "nota": "stima di gioco"
+    },
+    "minuti": 60,
+    "richiedeInstallatore": true,
+    "fonti": [
+      "texa-g12b-gpl"
+    ],
+    "esiti": [
+      {
+        "id": "normale",
+        "testo": "Nessuna perdita, iniettori gas a tenuta, taratura nella norma.",
+        "normale": true
+      },
+      {
+        "id": "trafila",
+        "testo": "Un iniettore GPL non chiude bene: durante la sosta il gas trafila nel collettore di aspirazione."
+      }
+    ]
+  }
+]

@@ -1,0 +1,161 @@
+[
+  {
+    "id": "tensione-motore-acceso",
+    "nome": "Tensione della batteria a motore acceso",
+    "cosaFai": "Con il multimetro sui poli della batteria misuri la tensione a motore acceso, prima senza carichi e poi con luci, ventola e lunotto termico accesi.",
+    "costo": { "valore": 10, "unita": "€", "nota": "stima di gioco (officina)" },
+    "minuti": 10,
+    "attrezzi": ["multimetro"],
+    "fonti": ["foc-alternatore-126", "foc-smart-charge-125"],
+    "esiti": [
+      { "id": "normale", "testo": "A motore acceso la tensione sale chiaramente sopra quella a riposo e cambia accendendo i carichi: la ricarica funziona.", "normale": true },
+      { "id": "non-carica", "testo": "A motore acceso la tensione resta intorno a 12,4 V, come a motore spento, e con i carichi scende: la batteria non viene ricaricata." }
+    ]
+  },
+  {
+    "id": "test-batteria-carico",
+    "nome": "Prova della batteria con il tester",
+    "cosaFai": "Ricarichi la batteria con un caricabatterie e la provi con il tester sotto carico, che ne stima lo stato di salute.",
+    "costo": { "valore": 15, "unita": "€", "nota": "stima di gioco (officina)" },
+    "minuti": 20,
+    "attrezzi": ["tester-batteria"],
+    "esiti": [
+      { "id": "normale", "testo": "Dopo la ricarica la batteria risulta in buona salute.", "normale": true },
+      { "id": "esaurita", "testo": "Anche dopo la ricarica il tester indica una batteria esaurita, con capacità molto ridotta." }
+    ]
+  },
+  {
+    "id": "corrente-riposo",
+    "nome": "Assorbimento a auto spenta",
+    "cosaFai": "Chiudi l'auto, aspetti che le centraline vadano 'a dormire' e misuri con la pinza amperometrica quanta corrente esce dalla batteria. Se è alta, togli un fusibile alla volta per trovare il circuito.",
+    "costo": { "valore": 40, "unita": "€", "nota": "stima di gioco (officina)" },
+    "minuti": 60,
+    "attrezzi": ["pinza-amperometrica"],
+    "fonti": ["foc-scarica-batteria"],
+    "esiti": [
+      { "id": "normale", "testo": "A auto addormentata l'assorbimento è bassissimo, come deve essere.", "normale": true },
+      { "id": "alto", "testo": "L'assorbimento resta alto anche dopo un'ora; togliendo i fusibili scompare con quello della luce del bagagliaio: l'interruttore del portellone è difettoso e la luce resta accesa." }
+    ]
+  },
+  {
+    "id": "livello-vaschetta",
+    "nome": "Livello nella vaschetta, a motore freddo",
+    "cosaFai": "A motore freddo guardi il livello del liquido rispetto ai segni MIN e MAX della vaschetta.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 2,
+    "avvisi": ["liquido-caldo"],
+    "esiti": [
+      { "id": "normale", "testo": "Il livello è tra MIN e MAX.", "normale": true },
+      { "id": "basso", "testo": "Il livello è sotto il MIN: manca liquido." }
+    ]
+  },
+  {
+    "id": "ispezione-perdite-liquido",
+    "nome": "Cerca perdite di liquido",
+    "cosaFai": "Con una torcia guardi tubi, radiatore, pompa e la scatola del termostato sul retro del motore, cercando gocce o croste colorate di antigelo secco.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 15,
+    "fonti": ["foc-scatola-termostato-125", "foc-perdita-liquido"],
+    "esiti": [
+      { "id": "normale", "testo": "Nessuna traccia di perdite all'esterno.", "normale": true },
+      { "id": "crosta-termostato", "testo": "Sotto la scatola del termostato c'è una crosta di antigelo secco che cola lungo il motore." }
+    ]
+  },
+  {
+    "id": "tubo-radiatore-caldo",
+    "nome": "Tocca il tubo superiore del radiatore a motore caldo",
+    "cosaFai": "Con il motore in temperatura tocchi con cautela (con un guanto) il tubo grosso che va dal motore alla parte alta del radiatore.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 15,
+    "avvisi": ["liquido-caldo"],
+    "esiti": [
+      { "id": "normale", "testo": "Il tubo è caldo come il motore: il liquido circola nel radiatore.", "normale": true },
+      { "id": "freddo", "testo": "Il motore è caldissimo ma il tubo del radiatore è appena tiepido: il liquido non arriva al radiatore." }
+    ]
+  },
+  {
+    "id": "ventola-al-minimo",
+    "nome": "Lascia il motore al minimo e guarda la ventola",
+    "cosaFai": "Lasci l'auto ferma al minimo, cofano aperto, e guardi se la ventola parte quando la lancetta sale.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 20,
+    "fonti": ["foc-ventola-125-2010", "foc-ventola-non-parte"],
+    "esiti": [
+      { "id": "normale", "testo": "Quando la temperatura sale la ventola parte e la lancetta torna al suo posto.", "normale": true },
+      { "id": "non-parte", "testo": "La lancetta continua a salire ma la ventola resta ferma." }
+    ]
+  },
+  {
+    "id": "prova-pressione-circuito",
+    "nome": "Prova di pressione del circuito (a freddo)",
+    "cosaFai": "Monti la pompa sulla vaschetta e metti in pressione il circuito a motore freddo, controllando se la pressione cala e da dove esce il liquido.",
+    "costo": { "valore": 35, "unita": "€", "nota": "stima di gioco (officina)" },
+    "minuti": 30,
+    "attrezzi": ["pompa-prova-circuito"],
+    "esiti": [
+      { "id": "normale", "testo": "Il circuito tiene la pressione senza perdite.", "normale": true },
+      { "id": "perde-fuori", "testo": "La pressione cala e il liquido gocciola dalla guarnizione della scatola del termostato." },
+      { "id": "perde-dentro", "testo": "La pressione cala lentamente ma fuori non si vede nessuna goccia: il liquido va da qualche parte dentro il motore." }
+    ]
+  },
+  {
+    "id": "test-gas-combusti",
+    "nome": "Test dei gas combusti nel liquido",
+    "cosaFai": "Con il tester appoggiato sulla vaschetta aspiri l'aria sopra il liquido a motore acceso: il reagente cambia colore se ci sono gas di scarico.",
+    "costo": { "valore": 30, "unita": "€", "nota": "stima di gioco (officina)" },
+    "minuti": 20,
+    "attrezzi": ["tester-co2-liquido"],
+    "fonti": ["haynes-guarnizione"],
+    "esiti": [
+      { "id": "normale", "testo": "Il reagente non cambia colore.", "normale": true },
+      { "id": "positivo", "testo": "Il reagente cambia colore: nel liquido ci sono gas di scarico." }
+    ]
+  },
+  {
+    "id": "prova-slittamento",
+    "nome": "Prova di slittamento in marcia alta",
+    "cosaFai": "In 4ª marcia a circa 2000 giri acceleri a fondo, guardando contagiri e tachimetro.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 10,
+    "esiti": [
+      { "id": "normale", "testo": "Giri e velocità salgono insieme: la frizione tiene.", "normale": true },
+      { "id": "slitta", "testo": "Il contagiri sale di colpo ma la velocità quasi non aumenta: la frizione slitta." }
+    ]
+  },
+  {
+    "id": "punto-stacco",
+    "nome": "Dove stacca il pedale della frizione",
+    "cosaFai": "Da fermo, in prima, alzi lentamente il pedale e noti a che punto della corsa l'auto comincia a muoversi.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 5,
+    "esiti": [
+      { "id": "normale", "testo": "La frizione attacca più o meno a metà corsa del pedale.", "normale": true },
+      { "id": "alto", "testo": "La frizione attacca solo quando il pedale è quasi tutto su." }
+    ]
+  },
+  {
+    "id": "livello-liquido-freni",
+    "nome": "Livello del liquido freni/frizione nel tempo",
+    "cosaFai": "Segni il livello del serbatoio del liquido freni (che alimenta anche la frizione: da verificare sulla tua auto) e lo ricontrolli dopo una settimana.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 5,
+    "esiti": [
+      { "id": "normale", "testo": "Il livello è rimasto uguale.", "normale": true },
+      { "id": "cala", "testo": "Il livello è sceso in modo evidente, ma ruote e tubi dei freni sono asciutti." }
+    ]
+  },
+  {
+    "id": "ispezione-campana",
+    "nome": "Guarda sotto la giunzione motore-cambio",
+    "cosaFai": "Da sotto, con una torcia, guardi la parte bassa della campana del cambio, dove motore e cambio si uniscono.",
+    "costo": { "valore": 25, "unita": "€", "nota": "stima di gioco (manodopera)" },
+    "minuti": 20,
+    "attrezzi": ["cric", "cavalletti"],
+    "avvisi": ["auto-sollevata"],
+    "fonti": ["fiestast-cilindretto"],
+    "esiti": [
+      { "id": "normale", "testo": "La giunzione è asciutta, solo un po' di polvere.", "normale": true },
+      { "id": "bagnata", "testo": "La parte bassa della campana è bagnata di un liquido limpido e scivoloso." }
+    ]
+  }
+]

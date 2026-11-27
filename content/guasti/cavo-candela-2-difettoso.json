@@ -1,0 +1,20 @@
+{
+  "procedura": "sostituzione-candele",
+  "id": "cavo-candela-2-difettoso",
+  "nome": "Cavo candela del cilindro 2 difettoso",
+  "componente": "cavi-candela",
+  "spiegazione": "L'isolante del cavo del cilindro 2 è invecchiato e lascia scappare la scintilla: quel cilindro a volte non si accende. Scambiando i cavi il difetto si sposta con il cavo.",
+  "sintomi": [
+    "spia-motore",
+    "minimo-irregolare"
+  ],
+  "riparazione": "Sostituzione dei cavi candela (meglio tutti e quattro).",
+  "frequenza": "possibile",
+  "fonti": [
+    "autodoc-p0300"
+  ],
+  "osservazioni": {
+    "obd-codici": "p0302",
+    "scambio-cavi": "segue"
+  }
+}

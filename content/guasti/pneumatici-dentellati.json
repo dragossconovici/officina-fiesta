@@ -1,0 +1,19 @@
+{
+  "procedura": null,
+  "id": "pneumatici-dentellati",
+  "nome": "Pneumatici consumati a dente di sega",
+  "componente": "mozzo-posteriore",
+  "spiegazione": "I tasselli del battistrada si sono consumati in modo irregolare (spesso dietro, per assetto o ammortizzatori stanchi). Producono un ronzio che sembra un cuscinetto, ma che cambia con il tipo di asfalto e non in curva.",
+  "sintomi": [
+    "ronzio-velocita"
+  ],
+  "riparazione": "Sostituire o invertire le gomme e controllare l'assetto. Il cuscinetto non c'entra.",
+  "frequenza": "possibile",
+  "fonti": [
+    "7zap-ronzio-gomme",
+    "tyrepower-ronzio"
+  ],
+  "osservazioni": {
+    "ispezione-pneumatici": "dentellato"
+  }
+}

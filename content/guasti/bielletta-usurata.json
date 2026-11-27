@@ -1,0 +1,20 @@
+{
+  "procedura": "sostituzione-biellette",
+  "id": "bielletta-usurata",
+  "nome": "Bielletta della barra stabilizzatrice con gioco",
+  "componente": "biellette",
+  "spiegazione": "Lo snodo della bielletta ha preso gioco: sulle buche piccole e sul pavé la barra stabilizzatrice batte con un 'toc' secco e leggero.",
+  "sintomi": [
+    "colpo-buche"
+  ],
+  "riparazione": "Sostituzione della bielletta (meglio entrambe): lavoro fai da te.",
+  "frequenza": "possibile",
+  "fonti": [
+    "delphi-biellette",
+    "rac-biellette",
+    "foc-colpo-anteriore"
+  ],
+  "osservazioni": {
+    "ispezione-biellette": "gioco"
+  }
+}

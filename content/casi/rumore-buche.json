@@ -1,0 +1,23 @@
+{
+  "id": "rumore-buche",
+  "titolo": "Rumore sordo sulle buche",
+  "difficolta": 2,
+  "racconto": "Sulle buche e sui dossi sento dei colpi, come se qualcosa fosse lento. Sull'asfalto liscio niente.",
+  "domandeCliente": [
+    { "domanda": "È un colpo secco o un tonfo sordo?", "risposta": "Direi sordo... ma a volte più secco, è difficile da descrivere." },
+    { "domanda": "Succede anche girando il volante da fermo?", "risposta": "Non ci ho mai fatto caso." },
+    { "domanda": "L'auto rimbalza più del solito?", "risposta": "Forse un po', sulle ondulazioni." },
+    { "domanda": "Da quanto tempo?", "risposta": "Qualche mese, sta peggiorando." }
+  ],
+  "guastiPossibili": [
+    { "guasto": "bielletta-usurata", "peso": 3 },
+    { "guasto": "boccole-ponte-usurate", "peso": 2 },
+    { "guasto": "supporto-montante-usurato", "peso": 2 },
+    { "guasto": "ammortizzatore-anteriore-scarico", "peso": 2 }
+  ],
+  "controlliDisponibili": ["prova-buche", "sterzata-da-fermo", "test-rimbalzo", "ispezione-ammortizzatori", "ispezione-biellette", "ispezione-ponte"],
+  "sostituzioniPossibili": ["biellette", "boccole-ponte", "supporti-montante", "ammortizzatori-anteriori"],
+  "percorsoConsigliato": ["prova-buche", "sterzata-da-fermo", "test-rimbalzo", "ispezione-ammortizzatori", "ispezione-biellette", "ispezione-ponte"],
+  "ragionamento": "I rumori delle sospensioni si inseguono a esclusione. Il primo passo è capire se vengono da davanti o da dietro: una prova lenta su buche e pavé con il finestrino aperto. Poi le prove gratuite: sterzare da fermo (un colpo indica il supporto superiore del montante), spingere ogni angolo per vedere se rimbalza, guardare gli ammortizzatori cercando olio.\n\nSolo dopo si solleva l'auto e si fa leva su biellette, snodi e boccole del ponte: il gioco si sente con la mano. Le biellette sono il pezzo che più spesso fa 'toc' sulle buche piccole, ma costano poco proprio per questo vengono cambiate a caso: se il rumore era dietro, hai speso per niente.\n\nSulla Mk7 le boccole del ponte posteriore sono un punto debole segnalato; quando il rumore viene chiaramente da dietro sono il primo sospetto.",
+  "fonti": ["delphi-biellette", "rac-biellette", "polybush-ponte-mk7", "foc-rumore-posteriore", "foc-colpo-sterzo"]
+}

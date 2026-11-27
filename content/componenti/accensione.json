@@ -1,0 +1,47 @@
+[
+  {
+    "id": "candele", "nome": "Candele", "sistema": "accensione", "svgId": "candele",
+    "cosaFa": "Ogni cilindro ha una [[candela]] avvitata nella [[testata]]. Tra i suoi due elettrodi salta la scintilla che accende la [[miscela]].",
+    "comeSiRompe": "Gli elettrodi si consumano a ogni scintilla e la distanza tra loro aumenta: serve sempre più tensione per far saltare la scintilla, finché a volte non salta. Con il GPL, che brucia più caldo, il consumo è più rapido. Possono anche sporcarsi (fuliggine, olio).",
+    "sintomi": ["avviamento-lungo-freddo", "minimo-irregolare", "strappi-accelerazione"],
+    "collegatoA": ["cavi-candela", "bobina"],
+    "datiTecnici": ["tipo-candela", "distanza-elettrodi-candele", "coppia-candele", "bussola-candele", "intervallo-candele-benzina", "intervallo-candele-gpl"],
+    "procedure": ["sostituzione-candele"]
+  },
+  {
+    "id": "bobina", "nome": "Bobina di accensione", "sistema": "accensione", "svgId": "bobina",
+    "cosaFa": "La [[bobina]] trasforma i 12 volt in un impulso ad altissima tensione. Sul tuo motore è un blocco unico con le uscite numerate per i cavi dei quattro cilindri (forma esatta da verificare sulla Mk7).",
+    "comeSiRompe": "L'isolante interno si crepa con il calore e l'età: la scintilla si disperde e un cilindro non lavora. Candele molto consumate la affaticano perché le chiedono più tensione.",
+    "sintomi": ["minimo-irregolare", "strappi-accelerazione"],
+    "collegatoA": ["cavi-candela", "centralina-motore"],
+    "datiTecnici": ["coppia-bobina", "ordine-accensione"],
+    "procedure": []
+  },
+  {
+    "id": "cavi-candela", "nome": "Cavi candela", "sistema": "accensione", "svgId": "cavi-candela",
+    "cosaFa": "Portano l'alta tensione dalla bobina a ogni candela. Ogni cavo ha la sua lunghezza e il suo cilindro: vanno rimessi nella posizione numerata della bobina.",
+    "comeSiRompe": "L'isolante invecchia e lascia scappare la scintilla verso il motore, soprattutto con l'umidità. Tirarli dal cavo invece che dal cappuccio li danneggia dentro.",
+    "sintomi": ["minimo-irregolare", "strappi-accelerazione"],
+    "collegatoA": ["bobina", "candele"],
+    "datiTecnici": ["ordine-accensione"],
+    "procedure": ["sostituzione-candele"]
+  },
+  {
+    "id": "centralina-motore", "nome": "Centralina motore", "sistema": "accensione", "svgId": "centralina-motore",
+    "cosaFa": "La [[centralina]] legge i sensori (giri e posizione del motore, temperatura, aria) e decide quando comandare la bobina e quanto aprire gli iniettori benzina.",
+    "comeSiRompe": "Guasti rari. Più spesso il problema è un sensore che le dà informazioni sbagliate: lei esegue bene, ma sulla base di dati falsi.",
+    "sintomi": [],
+    "collegatoA": ["bobina", "sensore-albero-motore", "sensore-ect", "iniettori-benzina", "centralina-gpl"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "sensore-albero-motore", "nome": "Sensore albero motore (CKP)", "sistema": "accensione", "svgId": "sensore-albero-motore",
+    "cosaFa": "Legge i denti di una ruota sull'albero motore: dice alla centralina a che velocità gira il motore e in che posizione sono i pistoni. Senza questo segnale non c'è né scintilla né iniezione.",
+    "comeSiRompe": "Il sensore o il suo cavo si guasta, spesso con il caldo. Il motore gira con il motorino ma non parte, oppure si spegne di colpo.",
+    "sintomi": ["avviamento-lungo-freddo"],
+    "collegatoA": ["centralina-motore"],
+    "datiTecnici": [],
+    "procedure": []
+  }
+]

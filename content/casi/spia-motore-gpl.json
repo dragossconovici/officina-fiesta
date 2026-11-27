@@ -1,0 +1,90 @@
+{
+  "id": "spia-motore-gpl",
+  "titolo": "Spia motore accesa (auto a GPL)",
+  "difficolta": 3,
+  "racconto": "Mi si è accesa la spia motore arancione. La macchina va, ma ogni tanto mi sembra meno rotonda, soprattutto a gas.",
+  "domandeCliente": [
+    {
+      "domanda": "La spia è fissa o lampeggia?",
+      "risposta": "Fissa."
+    },
+    {
+      "domanda": "Il motore trema al minimo?",
+      "risposta": "Un pochino, a volte."
+    },
+    {
+      "domanda": "Va meglio a benzina?",
+      "risposta": "Forse sì, ma non ne sono sicuro."
+    },
+    {
+      "domanda": "Quando hai cambiato le candele?",
+      "risposta": "Non lo so."
+    }
+  ],
+  "guastiPossibili": [
+    {
+      "guasto": "candele-usurate",
+      "peso": 3
+    },
+    {
+      "guasto": "cavo-candela-2-difettoso",
+      "peso": 2
+    },
+    {
+      "guasto": "taratura-gpl-sbagliata",
+      "peso": 2
+    },
+    {
+      "guasto": "sonda-lambda-lenta",
+      "peso": 1
+    },
+    {
+      "guasto": "catalizzatore-esaurito",
+      "peso": 1
+    }
+  ],
+  "controlliDisponibili": [
+    "obd-codici",
+    "prova-solo-benzina",
+    "scambio-cavi",
+    "smonta-candele",
+    "obd-sonda-lambda",
+    "diagnosi-centralina-gas"
+  ],
+  "sostituzioniPossibili": [
+    "candele",
+    "cavi-candela",
+    "bobina",
+    "sonda-lambda",
+    "catalizzatore",
+    "taratura-gpl"
+  ],
+  "osservazioniCaso": {
+    "candele-usurate": {
+      "obd-codici": "p0300"
+    },
+    "taratura-gpl-sbagliata": {
+      "obd-codici": "p0300"
+    },
+    "sonda-lambda-lenta": {
+      "obd-codici": "p0420"
+    }
+  },
+  "percorsoConsigliato": [
+    "obd-codici",
+    "prova-solo-benzina",
+    "smonta-candele",
+    "scambio-cavi",
+    "obd-sonda-lambda",
+    "diagnosi-centralina-gas"
+  ],
+  "ragionamento": "Con la spia accesa il primo controllo è sempre leggere il codice: costa poco e indirizza tutto il resto. Il codice però dice cosa la centralina ha notato, non quale pezzo è rotto.\n\nP0300 (mancate accensioni su più cilindri) su un'auto a GPL con candele di età sconosciuta fa pensare prima alle candele. P0302 (un solo cilindro) si indaga scambiando i cavi: se il codice si sposta con il cavo, è il cavo. Attenzione: anche una miscela troppo magra a gas fa perdere colpi e dà P0300. Se a benzina il difetto sparisce, il colpevole è la taratura del gas, non le candele.\n\nP0420 (catalizzatore) è il codice che costa di più, e può comparire anche quando la sonda lambda davanti è solo pigra: prima di cambiare il catalizzatore si guarda il segnale della sonda in tempo reale. Un buon meccanico esclude sonde e mancate accensioni, che possono ingannare la diagnosi o rovinare anche il catalizzatore nuovo.",
+  "fonti": [
+    "autodoc-obd-elenco",
+    "autodoc-p0300",
+    "autodoc-p0171",
+    "fibra-panda-gpl",
+    "texa-g12b-gpl",
+    "motor1-gpl-manutenzione"
+  ]
+}

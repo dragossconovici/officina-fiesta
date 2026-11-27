@@ -1,0 +1,19 @@
+{
+  "procedura": "pastiglie-dischi-anteriori",
+  "id": "pastiglie-finite",
+  "nome": "Pastiglie anteriori consumate fino al supporto",
+  "componente": "pastiglie",
+  "spiegazione": "Il materiale d'attrito è finito e il supporto metallico della pastiglia sfrega sul disco: fischio metallico e disco rigato.",
+  "sintomi": [
+    "fischio-frenata"
+  ],
+  "riparazione": "Sostituzione delle pastiglie e, se rigati, dei dischi.",
+  "frequenza": "possibile",
+  "fonti": [
+    "haynes-mk7-2013-manutenzione"
+  ],
+  "osservazioni": {
+    "prova-frenata": "fischio",
+    "spessore-pastiglie": "finite"
+  }
+}

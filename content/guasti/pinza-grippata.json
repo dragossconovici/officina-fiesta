@@ -1,0 +1,20 @@
+{
+  "procedura": "pastiglie-dischi-anteriori",
+  "id": "pinza-grippata",
+  "nome": "Pinza anteriore destra con perno guida bloccato",
+  "componente": "pinza-anteriore",
+  "spiegazione": "Un perno guida della pinza si è bloccato: la pinza non scorre e una pastiglia resta appoggiata al disco. Il disco si surriscalda e la frenata vibra, proprio come con un disco irregolare; la differenza la fanno le pastiglie consumate in modo diverso e il perno bloccato.",
+  "sintomi": [
+    "auto-tira-lato"
+  ],
+  "riparazione": "Pulizia e ingrassaggio dei perni o sostituzione della pinza; pastiglie nuove.",
+  "frequenza": "possibile",
+  "fonti": [
+    "goparts-pinza-fiesta"
+  ],
+  "osservazioni": {
+    "prova-frenata": "vibra",
+    "spessore-pastiglie": "irregolari",
+    "ispezione-pinze": "grippata"
+  }
+}

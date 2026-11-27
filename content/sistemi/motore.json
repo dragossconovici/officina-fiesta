@@ -1,0 +1,17 @@
+{
+  "id": "motore",
+  "nome": "Motore",
+  "ordine": 1,
+  "descrizione": "Il 1.25 Duratec (famiglia Sigma) è un quattro cilindri in linea con due alberi a camme in testa e 16 valvole, comandati da una cinghia di distribuzione. Le punterie sono meccaniche: il gioco delle valvole non si regola da solo.",
+  "svg": "motore.svg",
+  "componenti": [
+    "testata-valvole",
+    "cinghia-distribuzione",
+    "olio-motore",
+    "filtro-olio",
+    "filtro-aria"
+  ],
+  "avvisi": [],
+  "soloInstallatore": false,
+  "stato": "completo"
+}

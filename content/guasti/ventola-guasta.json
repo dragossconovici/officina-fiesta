@@ -1,0 +1,20 @@
+{
+  "procedura": null,
+  "id": "ventola-guasta",
+  "nome": "Elettroventola che non parte",
+  "componente": "ventola-radiatore",
+  "spiegazione": "La ventola non si accende (motorino, resistenza, fusibile o comando). In marcia l'aria basta, ma in coda o al minimo la temperatura sale.",
+  "sintomi": [
+    "temperatura-alta"
+  ],
+  "riparazione": "Ricerca del guasto nel circuito della ventola (fusibile, resistenza, relè o motorino) e riparazione.",
+  "frequenza": "documentata",
+  "fonti": [
+    "foc-ventola-125-2010",
+    "foc-ventola-non-parte",
+    "honestjohn-surriscaldamento"
+  ],
+  "osservazioni": {
+    "ventola-al-minimo": "non-parte"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "cambio-olio-filtro",
+  "titolo": "Cambio olio e filtro",
+  "sistema": "motore",
+  "difficolta": 1,
+  "minuti": { "valore": { "min": 45, "max": 90 }, "unita": "min", "nota": "stima per un principiante" },
+  "giudizio": "fai_da_te",
+  "giudizioSpiegazione": "Lavoro classico da fai-da-te. Serve lavorare sotto l'auto (su rampe o cavalletti, mai solo sul cric), smaltire l'olio vecchio in un centro di raccolta e non stringere troppo il tappo di scarico.",
+  "introduzione": "Il manuale Ford indica 3,8 L con filtro, ma nel motore resta sempre un po' di olio vecchio: per questo si versa meno del totale e si completa guardando l'astina. Lavorare con il motore tiepido aiuta l'olio a scendere, ma attenzione a non scottarti.",
+  "attrezzi": ["rampe", "cavalletti", "bussole-set", "cricchetto", "chiave-dinamometrica", "chiave-filtro-olio", "bacinella", "imbuto"],
+  "ricambi": [
+    { "nome": "Olio motore (5 L)", "costo": { "valore": { "min": 30, "max": 55 }, "unita": "€", "nota": "stima di gioco: specifica da verificare sul libretto" }, "codici": [] },
+    { "nome": "Filtro olio", "costo": { "valore": { "min": 6, "max": 15 }, "unita": "€", "nota": "stima di gioco" }, "codici": [] },
+    { "nome": "Rondella del tappo di scarico", "costo": { "valore": { "min": 1, "max": 3 }, "unita": "€", "nota": "stima di gioco" }, "codici": [] }
+  ],
+  "datiTecnici": ["capacita-olio", "specifica-olio", "coppia-tappo-olio"],
+  "avvisi": ["auto-sollevata", "olio-caldo"],
+  "passi": [
+    { "id": "sali", "testo": "Sali con le ruote anteriori sulle rampe (o solleva e metti i cavalletti), freno a mano tirato, marcia inserita.", "attrezzo": "rampe", "testoGioco": "Devi lavorare sotto il motore in sicurezza e con l'auto stabile. Su cosa la fai salire?", "avviso": "auto-sollevata" },
+    { "id": "tappo-carico", "testo": "Apri il tappo di carico sopra il motore: l'olio scende meglio." },
+    { "id": "scarica", "testo": "Metti la bacinella sotto e svita il tappo di scarico della coppa; lascia scendere l'olio per qualche minuto.", "attrezzo": "bacinella", "testoGioco": "Stai per svitare il tappo di scarico. Che cosa metti sotto?" },
+    { "id": "filtro", "testo": "Svita il filtro vecchio (esce ancora olio), unta di olio nuovo la guarnizione del filtro nuovo e avvitalo a mano finché appoggia, poi ancora circa tre quarti di giro.", "attrezzo": "chiave-filtro-olio", "testoGioco": "Il filtro vecchio è troppo stretto per svitarlo a mano. Che cosa usi?" },
+    { "id": "tappo", "testo": "Rimonta il tappo di scarico con la rondella nuova e serralo alla coppia indicata.", "attrezzo": "chiave-dinamometrica", "datoTecnico": "coppia-tappo-olio", "testoGioco": "Serra il tappo di scarico alla coppia indicata. Con che cosa?" },
+    { "id": "versa", "testo": "Scendi dalle rampe e, con l'auto in piano, versa circa 3,5 L di olio nuovo.", "attrezzo": "imbuto", "datoTecnico": "capacita-olio", "testoGioco": "Versa l'olio nel motore senza sporcare. Che cosa usi?" },
+    { "id": "astina", "testo": "Aspetta qualche minuto e controlla l'astina; rabbocca poco per volta fino vicino al MAX." },
+    { "id": "avvia", "testo": "Avvia per un minuto (la spia dell'olio deve spegnersi subito), controlla che filtro e tappo non perdano, spegni, aspetta e ricontrolla il livello." },
+    { "id": "smaltisci", "testo": "Porta olio e filtro usati a un centro di raccolta." }
+  ],
+  "erroriTipici": [
+    "Lavorare sotto l'auto sorretta solo dal cric.",
+    "Stringere troppo il tappo di scarico: si rovina il filetto della coppa.",
+    "Versare tutta la quantità teorica senza controllare l'astina: troppo olio fa danni quanto troppo poco.",
+    "Dimenticare la guarnizione vecchia del filtro attaccata al motore: il nuovo perde.",
+    "Buttare l'olio nel tombino."
+  ],
+  "gioco": { "distrattoriAttrezzi": ["cric", "martello", "chiave-a-pappagallo", "compressore-molle"] },
+  "fonti": ["ford-wm-2002-motore-125", "haynes-mk7-2013-manutenzione", "msfmh-olio-mk7", "cararac-olio"]
+}

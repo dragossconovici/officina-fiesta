@@ -1,0 +1,181 @@
+[
+  {
+    "id": "prova-strada-ronzio",
+    "nome": "Prova su strada: velocità, curve e tipi di asfalto",
+    "cosaFai": "Guidi a 50, 80 e 100 km/h, fai curve ampie a destra e a sinistra e passi su asfalti diversi, ascoltando come cambia il ronzio.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 20,
+    "fonti": ["tyrepower-ronzio", "7zap-ronzio-gomme"],
+    "esiti": [
+      { "id": "normale", "testo": "Il ronzio non cambia in curva, ma cambia parecchio passando da un asfalto all'altro.", "normale": true },
+      { "id": "cambia-curva", "testo": "Il ronzio cresce in curva verso destra e cala in curva verso sinistra; il tipo di asfalto conta poco." }
+    ]
+  },
+  {
+    "id": "ispezione-pneumatici",
+    "nome": "Controllo del battistrada",
+    "cosaFai": "Passi il palmo della mano sul battistrada nei due sensi e guardi l'usura di ogni gomma.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 10,
+    "fonti": ["7zap-ronzio-gomme"],
+    "esiti": [
+      { "id": "normale", "testo": "Battistrada consumato in modo regolare su tutte e quattro le gomme.", "normale": true },
+      { "id": "dentellato", "testo": "Le gomme posteriori hanno i tasselli consumati 'a dente di sega': in un verso la mano scorre liscia, nell'altro si impunta." }
+    ]
+  },
+  {
+    "id": "ruota-anteriore-sollevata",
+    "nome": "Ruote anteriori sollevate: gioco e rotazione",
+    "cosaFai": "Sollevi l'anteriore e metti i cavalletti. Scuoti ogni ruota tenendola in alto e in basso, poi la giri a mano ascoltando e sentendo con le dita sulla molla.",
+    "costo": { "valore": 25, "unita": "€", "nota": "stima di gioco (manodopera)" },
+    "minuti": 25,
+    "attrezzi": ["cric", "cavalletti"],
+    "avvisi": ["auto-sollevata"],
+    "esiti": [
+      { "id": "normale", "testo": "Nessun gioco; le ruote anteriori girano lisce e silenziose.", "normale": true },
+      { "id": "ruvido", "testo": "La ruota anteriore sinistra ha un filo di gioco e girandola si sente un fruscio ruvido, che si avverte anche sulla molla." }
+    ]
+  },
+  {
+    "id": "ruota-posteriore-sollevata",
+    "nome": "Ruote posteriori sollevate: gioco e rotazione",
+    "cosaFai": "Sollevi il posteriore e metti i cavalletti. Scuoti e giri a mano ogni ruota posteriore.",
+    "costo": { "valore": 25, "unita": "€", "nota": "stima di gioco (manodopera)" },
+    "minuti": 25,
+    "attrezzi": ["cric", "cavalletti"],
+    "avvisi": ["auto-sollevata"],
+    "esiti": [
+      { "id": "normale", "testo": "Nessun gioco; le ruote posteriori girano lisce (si sente solo il leggero strusciare dei freni).", "normale": true },
+      { "id": "ruvido", "testo": "La ruota posteriore sinistra gira con un rumore granuloso e ha un leggero gioco." }
+    ]
+  },
+  {
+    "id": "prova-buche",
+    "nome": "Prova su buche e pavé, a bassa velocità",
+    "cosaFai": "Con un aiutante, passi piano su dossi, tombini e pavé con il finestrino aperto, cercando di capire da dove viene il rumore.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 15,
+    "esiti": [
+      { "id": "normale", "testo": "Il rumore sembra venire davanti, ma è difficile dire di più.", "normale": true },
+      { "id": "dietro", "testo": "Il rumore viene chiaramente da dietro: un colpo sordo, anche partendo da fermo." }
+    ]
+  },
+  {
+    "id": "sterzata-da-fermo",
+    "nome": "Sterzate da fermo, motore acceso",
+    "cosaFai": "Con il motore acceso giri il volante da un lato all'altro, mentre un aiutante ascolta e tiene una mano sulla cima del montante sotto il cofano.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 5,
+    "fonti": ["foc-colpo-sterzo", "passionford-supporto-montante"],
+    "esiti": [
+      { "id": "normale", "testo": "Nessun colpo sterzando da fermo.", "normale": true },
+      { "id": "colpo", "testo": "A ogni cambio di direzione si sente un colpo sordo e la mano sul supporto del montante sinistro lo avverte chiaramente." }
+    ]
+  },
+  {
+    "id": "test-rimbalzo",
+    "nome": "Prova del rimbalzo",
+    "cosaFai": "Spingi con forza verso il basso ogni angolo dell'auto e lasci andare, contando le oscillazioni.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 5,
+    "esiti": [
+      { "id": "normale", "testo": "Ogni angolo torna su e si ferma subito.", "normale": true },
+      { "id": "rimbalza", "testo": "L'angolo anteriore sinistro scende facilmente e oscilla due o tre volte prima di fermarsi." }
+    ]
+  },
+  {
+    "id": "ispezione-biellette",
+    "nome": "Ispezione biellette e snodi (auto sollevata)",
+    "cosaFai": "Con l'anteriore sui cavalletti, fai leva delicatamente sulle biellette e sugli snodi e guardi le cuffie di gomma.",
+    "costo": { "valore": 25, "unita": "€", "nota": "stima di gioco (manodopera)" },
+    "minuti": 20,
+    "attrezzi": ["cric", "cavalletti", "leva"],
+    "avvisi": ["auto-sollevata"],
+    "fonti": ["delphi-biellette", "rac-biellette"],
+    "esiti": [
+      { "id": "normale", "testo": "Snodi di biellette e bracci senza gioco, cuffie integre.", "normale": true },
+      { "id": "gioco", "testo": "La bielletta sinistra ha gioco nello snodo superiore: facendo leva si sente un 'tac' e la cuffia è crepata." }
+    ]
+  },
+  {
+    "id": "ispezione-ponte",
+    "nome": "Ispezione boccole del ponte posteriore",
+    "cosaFai": "Sotto l'auto guardi le due grosse boccole che fissano il ponte alla carrozzeria e fai leva tra ponte e supporto.",
+    "costo": { "valore": 25, "unita": "€", "nota": "stima di gioco (manodopera)" },
+    "minuti": 20,
+    "attrezzi": ["cric", "cavalletti", "leva"],
+    "avvisi": ["auto-sollevata"],
+    "fonti": ["polybush-ponte-mk7", "foc-rumore-posteriore"],
+    "esiti": [
+      { "id": "normale", "testo": "Boccole del ponte integre, il ponte non si sposta facendo leva.", "normale": true },
+      { "id": "crepata", "testo": "Una boccola del ponte ha crepe profonde e la gomma si è staccata: facendo leva il ponte si sposta di qualche millimetro." }
+    ]
+  },
+  {
+    "id": "ispezione-ammortizzatori",
+    "nome": "Controllo visivo degli ammortizzatori",
+    "cosaFai": "Guardi il corpo di ogni ammortizzatore cercando olio che trasuda.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 10,
+    "esiti": [
+      { "id": "normale", "testo": "Ammortizzatori asciutti, solo un po' di polvere.", "normale": true },
+      { "id": "trafila", "testo": "L'ammortizzatore anteriore sinistro è sporco di olio che ha raccolto la polvere." }
+    ]
+  },
+  {
+    "id": "prova-frenata",
+    "nome": "Prova di frenata su strada",
+    "cosaFai": "Su una strada libera freni con decisione da 80 km/h e poi più dolcemente da 50, con le mani leggere sul volante.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 10,
+    "avvisi": ["impianto-frenante"],
+    "esiti": [
+      { "id": "normale", "testo": "L'auto frena dritta, senza vibrazioni né rumori strani.", "normale": true },
+      { "id": "vibra", "testo": "Pedale e volante vibrano in modo evidente, soprattutto frenando da velocità alta." },
+      { "id": "fischio", "testo": "Si sente un fischio metallico stridulo appena tocchi il freno." },
+      { "id": "tira", "testo": "L'auto tira a destra in frenata e a fine giro una ruota sembra più calda." }
+    ]
+  },
+  {
+    "id": "spessore-pastiglie",
+    "nome": "Smonta le ruote anteriori e misura le pastiglie",
+    "cosaFai": "Con l'anteriore sui cavalletti togli le ruote e guardi lo spessore delle pastiglie interne ed esterne.",
+    "costo": { "valore": 25, "unita": "€", "nota": "stima di gioco (manodopera)" },
+    "minuti": 25,
+    "attrezzi": ["cric", "cavalletti", "chiave-ruote"],
+    "avvisi": ["auto-sollevata"],
+    "esiti": [
+      { "id": "normale", "testo": "Pastiglie con materiale abbondante e consumate in modo uguale sui due lati.", "normale": true },
+      { "id": "finite", "testo": "Le pastiglie sono quasi a zero: il supporto metallico ha rigato il disco." },
+      { "id": "irregolari", "testo": "A destra la pastiglia interna è molto più consumata di quella esterna; a sinistra sono uguali." }
+    ]
+  },
+  {
+    "id": "comparatore-disco",
+    "nome": "Comparatore e calibro sui dischi",
+    "cosaFai": "Monti il comparatore e giri il disco per misurare quanto ondeggia; con il calibro misuri lo spessore in più punti.",
+    "costo": { "valore": 35, "unita": "€", "nota": "stima di gioco (officina)" },
+    "minuti": 30,
+    "attrezzi": ["comparatore", "calibro", "cric", "cavalletti"],
+    "avvisi": ["auto-sollevata"],
+    "fonti": ["foc-vibrazioni-freni"],
+    "esiti": [
+      { "id": "normale", "testo": "Il disco gira dritto e lo spessore è uguale tutto intorno, sopra il minimo.", "normale": true },
+      { "id": "irregolare", "testo": "Lo spessore del disco varia di qualche centesimo da un punto all'altro e si vedono chiazze scure di materiale di pastiglia." }
+    ]
+  },
+  {
+    "id": "ispezione-pinze",
+    "nome": "Controllo pinze e perni guida",
+    "cosaFai": "Smonti la pinza dalla staffa e controlli che i perni guida scorrano liberi e che il pistoncino rientri senza sforzo.",
+    "costo": { "valore": 40, "unita": "€", "nota": "stima di gioco (manodopera)" },
+    "minuti": 40,
+    "attrezzi": ["cric", "cavalletti", "chiave-ruote", "bussole-set", "arretra-pistoncino"],
+    "avvisi": ["auto-sollevata", "impianto-frenante"],
+    "fonti": ["goparts-pinza-fiesta"],
+    "esiti": [
+      { "id": "normale", "testo": "Perni guida liberi e ingrassati, pistoncini che rientrano bene.", "normale": true },
+      { "id": "grippata", "testo": "Sulla pinza destra un perno guida è bloccato dalla ruggine: la pinza non scorre." }
+    ]
+  }
+]

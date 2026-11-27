@@ -1,0 +1,77 @@
+[
+  {
+    "id": "prova-solo-benzina",
+    "nome": "Qualche giorno solo a benzina",
+    "cosaFai": "Con il commutatore lasci l'auto sempre a benzina per qualche giorno e osservi se il difetto resta.",
+    "costo": { "valore": 30, "unita": "€", "nota": "stima di gioco (differenza di carburante)" },
+    "minuti": 15,
+    "esiti": [
+      { "id": "normale", "testo": "Nessuna differenza: il difetto c'è anche viaggiando a benzina.", "normale": true },
+      { "id": "sparisce", "testo": "A benzina il difetto sparisce del tutto: compare solo quando l'auto va a gas." }
+    ]
+  },
+  {
+    "id": "ascolta-sibilo",
+    "nome": "Ascolta il vano motore al minimo",
+    "cosaFai": "A motore acceso al minimo ascolti attorno al collettore di aspirazione e ai tubi in gomma, cercando un soffio o un sibilo.",
+    "costo": { "valore": 0, "unita": "€", "nota": "la fai da solo" },
+    "minuti": 5,
+    "esiti": [
+      { "id": "normale", "testo": "Nessun sibilo, solo il rumore normale del motore.", "normale": true },
+      { "id": "sibilo", "testo": "Si sente un sibilo vicino a un tubetto di gomma sul collettore: è crepato." }
+    ]
+  },
+  {
+    "id": "obd-correzioni-miscela",
+    "nome": "OBD: correzioni della miscela a benzina",
+    "cosaFai": "Con il lettore OBD guardi di quanto la centralina deve correggere la benzina iniettata (fuel trim), al minimo e a 2500 giri, viaggiando a benzina.",
+    "costo": { "valore": 20, "unita": "€", "nota": "stima di gioco (officina)" },
+    "minuti": 15,
+    "attrezzi": ["lettore-obd"],
+    "fonti": ["autodoc-p0171"],
+    "esiti": [
+      { "id": "normale", "testo": "Correzioni piccole, vicine a zero, sia al minimo sia a 2500 giri.", "normale": true },
+      { "id": "magra", "testo": "Al minimo la centralina aggiunge molta benzina (+20% circa), a 2500 giri molto meno: entra aria che non passa dal sensore." }
+    ]
+  },
+  {
+    "id": "diagnosi-centralina-gas",
+    "nome": "Diagnosi della centralina gas dall'installatore",
+    "cosaFai": "L'installatore collega il suo computer alla centralina gas: guarda pressione e temperatura del gas, tempi degli iniettori GPL e confronto con la benzina, in prova su strada.",
+    "costo": { "valore": 80, "unita": "€", "nota": "stima di gioco" },
+    "minuti": 60,
+    "richiedeInstallatore": true,
+    "fonti": ["texa-g12b-gpl"],
+    "esiti": [
+      { "id": "normale", "testo": "Pressione del gas stabile e taratura nella norma.", "normale": true },
+      { "id": "pressione-cala", "testo": "Al minimo la pressione del gas è giusta, ma in accelerazione cala molto: il gas non passa abbastanza." },
+      { "id": "pressione-instabile", "testo": "La pressione del gas oscilla anche al minimo e non si stabilizza: il riduttore non regola bene." },
+      { "id": "taratura", "testo": "Pressione stabile, ma a gas la miscela è molto più magra che a benzina: la taratura non è più adatta agli iniettori e al motore attuali." },
+      { "id": "trafila", "testo": "Un iniettore GPL non chiude bene: durante la sosta il gas trafila nel collettore." }
+    ]
+  },
+  {
+    "id": "scambio-cavi",
+    "nome": "Scambia due cavi candela e rileggi i codici",
+    "cosaFai": "Scambi tra loro i cavi dei cilindri 2 e 3 sulla bobina e sulle candele (in modo che ogni cilindro riceva il cavo dell'altro), cancelli i codici e guidi; poi rileggi i codici.",
+    "costo": { "valore": 15, "unita": "€", "nota": "stima di gioco (manodopera)" },
+    "minuti": 30,
+    "attrezzi": ["lettore-obd"],
+    "esiti": [
+      { "id": "normale", "testo": "Il codice di errore torna uguale a prima.", "normale": true },
+      { "id": "segue", "testo": "Ora il codice indica il cilindro 3: il difetto si è spostato insieme al cavo." }
+    ]
+  },
+  {
+    "id": "obd-sonda-lambda",
+    "nome": "OBD: segnale della sonda lambda in tempo reale",
+    "cosaFai": "A motore caldo, a benzina, guardi sul lettore OBD la tensione della sonda lambda prima del catalizzatore: deve oscillare rapidamente tra magro e ricco.",
+    "costo": { "valore": 20, "unita": "€", "nota": "stima di gioco (officina)" },
+    "minuti": 15,
+    "attrezzi": ["lettore-obd"],
+    "esiti": [
+      { "id": "normale", "testo": "Il segnale della sonda oscilla rapidamente, più volte al secondo.", "normale": true },
+      { "id": "lenta", "testo": "Il segnale oscilla pigramente, una volta ogni qualche secondo." }
+    ]
+  }
+]

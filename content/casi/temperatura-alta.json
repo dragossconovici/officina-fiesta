@@ -1,0 +1,23 @@
+{
+  "id": "temperatura-alta",
+  "titolo": "La temperatura sale",
+  "difficolta": 2,
+  "racconto": "Oggi la lancetta della temperatura è salita molto più del solito. Mi sono fermato, ho lasciato raffreddare e sono ripartito piano. Ho paura di rompere il motore.",
+  "domandeCliente": [
+    { "domanda": "Saliva in coda o anche in marcia veloce?", "risposta": "Non saprei, ero un po' in coda e un po' in tangenziale." },
+    { "domanda": "Hai rabboccato il liquido di recente?", "risposta": "Qualche mese fa ne ho aggiunto un po'." },
+    { "domanda": "Hai visto fumo bianco dallo scarico?", "risposta": "Non mi pare." },
+    { "domanda": "Il riscaldamento scalda?", "risposta": "Sì, anzi oggi era tiepido a un certo punto." }
+  ],
+  "guastiPossibili": [
+    { "guasto": "perdita-scatola-termostato", "peso": 3 },
+    { "guasto": "termostato-bloccato", "peso": 2 },
+    { "guasto": "ventola-guasta", "peso": 2 },
+    { "guasto": "guarnizione-testata", "peso": 1 }
+  ],
+  "controlliDisponibili": ["livello-vaschetta", "ispezione-perdite-liquido", "tubo-radiatore-caldo", "ventola-al-minimo", "prova-pressione-circuito", "test-gas-combusti"],
+  "sostituzioniPossibili": ["scatola-termostato", "motorino-ventola", "guarnizione-testata"],
+  "percorsoConsigliato": ["livello-vaschetta", "ispezione-perdite-liquido", "tubo-radiatore-caldo", "ventola-al-minimo", "prova-pressione-circuito", "test-gas-combusti"],
+  "ragionamento": "Il primo controllo, gratuito e a motore freddo, è il livello nella vaschetta: senza liquido non c'è raffreddamento, e il cliente ha già detto di averne aggiunto. Se il livello è basso si cerca dove va: sul 1.25 la scatola di plastica del termostato è il punto di perdita più noto, e lascia una crosta di antigelo sul retro del motore.\n\nSe il livello è giusto si guarda la circolazione e la ventola: tubo del radiatore freddo con motore caldo indica un termostato che non apre; ventola ferma con la lancetta che sale indica un guasto nel circuito della ventola.\n\nLa guarnizione della testata si sospetta quando il liquido sparisce senza perdite visibili: la prova di pressione e il test dei gas combusti la confermano prima di spendere centinaia di euro. E non si continua a guidare con la temperatura alta: è proprio il surriscaldamento che danneggia la guarnizione.",
+  "fonti": ["foc-termostato-mk7", "foc-scatola-termostato-125", "foc-perdita-surriscaldo-125", "foc-ventola-125-2010", "foc-guarnizione-2010", "carchecker-125-mk6", "haynes-guarnizione"]
+}

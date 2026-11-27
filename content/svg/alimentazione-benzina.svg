@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" role="img" aria-label="Schema dell'alimentazione benzina">
+  <!-- collettore di aspirazione (sfondo) -->
+  <rect class="sfondo" x="170" y="150" width="175" height="60" rx="8"/>
+  <text class="nota" x="257" y="232" text-anchor="middle">collettore di aspirazione → cilindri</text>
+
+  <g class="filo">
+    <path d="M100 285 V40 H200"/>
+    <path d="M150 285 C150 250 140 220 120 220"/>
+    <path d="M118 175 H170"/>
+  </g>
+  <text class="nota" x="108" y="130">tubo</text>
+  <text class="nota" x="108" y="144">benzina</text>
+
+  <g id="serbatoio-benzina" class="comp">
+    <rect x="16" y="240" width="170" height="64" rx="12"/>
+    <text x="40" y="296">Serbatoio</text>
+  </g>
+
+  <g id="pompa-benzina" class="comp">
+    <rect x="80" y="250" width="40" height="34" rx="4"/>
+    <text x="100" y="271" text-anchor="middle" class="piccolo">pompa</text>
+  </g>
+
+  <g id="canister" class="comp">
+    <rect x="62" y="160" width="56" height="70" rx="20"/>
+    <text x="90" y="200" text-anchor="middle" class="piccolo">canister</text>
+  </g>
+
+  <g id="rail-benzina" class="comp">
+    <rect x="200" y="30" width="140" height="20" rx="6"/>
+    <text x="270" y="24" text-anchor="middle">flauto (rail)</text>
+  </g>
+
+  <g id="iniettori-benzina" class="comp">
+    <path class="tratto" d="M220 50 V150"/>
+    <path class="tratto" d="M255 50 V150"/>
+    <path class="tratto" d="M290 50 V150"/>
+    <path class="tratto" d="M325 50 V150"/>
+    <rect x="212" y="80" width="16" height="36" rx="3"/>
+    <rect x="247" y="80" width="16" height="36" rx="3"/>
+    <rect x="282" y="80" width="16" height="36" rx="3"/>
+    <rect x="317" y="80" width="16" height="36" rx="3"/>
+    <text x="272" y="136" text-anchor="middle" class="piccolo">iniettori</text>
+  </g>
+</svg>

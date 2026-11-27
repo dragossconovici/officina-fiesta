@@ -1,0 +1,21 @@
+{
+  "procedura": null,
+  "id": "cilindretto-frizione-perde",
+  "nome": "Cilindretto concentrico che perde sul disco",
+  "componente": "cilindretto-frizione",
+  "spiegazione": "Il cilindretto concentrico perde liquido dentro la campana: il liquido bagna il disco, che slitta anche se non è consumato. Il livello del serbatoio cala senza perdite visibili ai freni.",
+  "sintomi": [
+    "frizione-slitta"
+  ],
+  "riparazione": "Sostituzione del cilindretto e del disco contaminato (si smonta il cambio): officina.",
+  "frequenza": "documentata",
+  "fonti": [
+    "honestjohn-frizione",
+    "fiestast-cilindretto"
+  ],
+  "osservazioni": {
+    "prova-slittamento": "slitta",
+    "livello-liquido-freni": "cala",
+    "ispezione-campana": "bagnata"
+  }
+}

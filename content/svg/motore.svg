@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" role="img" aria-label="Schema del motore">
+  <rect class="sfondo" x="110" y="120" width="170" height="120" rx="8"/>
+  <text class="nota" x="195" y="200" text-anchor="middle">basamento e 4 pistoni</text>
+  <g class="filo">
+    <path d="M60 80 H110"/>
+    <path d="M195 240 V262"/>
+    <path d="M280 255 H300"/>
+  </g>
+
+  <g id="filtro-aria" class="comp">
+    <rect x="14" y="58" width="60" height="44" rx="6"/>
+    <text x="44" y="78" text-anchor="middle" class="piccolo">filtro</text>
+    <text x="44" y="92" text-anchor="middle" class="piccolo">aria</text>
+  </g>
+
+  <g id="testata-valvole" class="comp">
+    <rect x="110" y="56" width="170" height="60" rx="6"/>
+    <text x="195" y="80" text-anchor="middle">Testata</text>
+    <text x="195" y="98" text-anchor="middle" class="piccolo">16 valvole · punterie</text>
+  </g>
+
+  <g id="cinghia-distribuzione" class="comp">
+    <path class="tratto" d="M296 70 C330 70 330 230 296 230"/>
+    <circle cx="300" cy="72" r="10"/>
+    <circle cx="300" cy="228" r="10"/>
+    <text x="352" y="155" text-anchor="end" class="piccolo">cinghia</text>
+  </g>
+
+  <g id="olio-motore" class="comp">
+    <rect x="125" y="262" width="140" height="40" rx="8"/>
+    <text x="195" y="287" text-anchor="middle">coppa olio</text>
+  </g>
+
+  <g id="filtro-olio" class="comp">
+    <rect x="300" y="240" width="44" height="40" rx="10"/>
+    <text x="322" y="296" text-anchor="middle" class="piccolo">filtro olio</text>
+  </g>
+</svg>

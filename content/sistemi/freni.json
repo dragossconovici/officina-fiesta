@@ -1,0 +1,20 @@
+{
+  "id": "freni",
+  "nome": "Freni",
+  "ordine": 8,
+  "descrizione": "Dischi autoventilati davanti; dietro, sul 1.25, probabilmente tamburi (da verificare sulla tua auto).",
+  "svg": "freni.svg",
+  "componenti": [
+    "pompa-freni",
+    "pinza-anteriore",
+    "pastiglie",
+    "disco-anteriore",
+    "freni-posteriori"
+  ],
+  "avvisi": [
+    "impianto-frenante",
+    "auto-sollevata"
+  ],
+  "soloInstallatore": false,
+  "stato": "completo"
+}

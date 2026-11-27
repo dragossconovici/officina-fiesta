@@ -1,0 +1,20 @@
+{
+  "procedura": "cuscinetto-ruota",
+  "id": "mozzo-posteriore-usurato",
+  "nome": "Cuscinetto del mozzo posteriore sinistro consumato",
+  "componente": "mozzo-posteriore",
+  "spiegazione": "Il cuscinetto dentro il mozzo posteriore si è consumato. Come davanti, il ronzio cresce con la velocità e cambia in curva. Dietro non si regola: si cambia il mozzo completo.",
+  "sintomi": [
+    "ronzio-velocita"
+  ],
+  "riparazione": "Sostituzione del mozzo posteriore completo (imbullonato).",
+  "frequenza": "possibile",
+  "fonti": [
+    "foc-cuscinetto-post",
+    "ford-shop-mozzo-post"
+  ],
+  "osservazioni": {
+    "prova-strada-ronzio": "cambia-curva",
+    "ruota-posteriore-sollevata": "ruvido"
+  }
+}

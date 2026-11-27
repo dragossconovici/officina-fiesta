@@ -1,0 +1,158 @@
+{
+  "id": "ammortizzatori-molle-anteriori",
+  "titolo": "Ammortizzatori e molle anteriori (montanti)",
+  "sistema": "sospensioni-sterzo",
+  "difficolta": 3,
+  "minuti": {
+    "valore": {
+      "min": 180,
+      "max": 300
+    },
+    "unita": "min",
+    "nota": "stima, entrambi i lati"
+  },
+  "giudizio": "meccanico",
+  "giudizioSpiegazione": "Per cambiare ammortizzatore, molla o supporto bisogna comprimere la molla: è il lavoro più pericoloso tra quelli di questa app. Molti fai-da-te comprano montanti già assemblati (ammortizzatore, molla e supporto pronti) per evitare la compressione, ma resta un lavoro pesante sulle sospensioni. Senza esperienza, meglio il meccanico. Dopo il lavoro serve il controllo della convergenza.",
+  "introduzione": "Ammortizzatori e molle si cambiano sempre in coppia sullo stesso asse. Le coppie sotto riguardano il dado dello stelo e il supporto in alto; le viti tra montante e portamozzo sono da verificare sul manuale.",
+  "attrezzi": [
+    "cric",
+    "cavalletti",
+    "chiave-ruote",
+    "bussole-set",
+    "chiavi-combinate",
+    "cricchetto",
+    "chiave-dinamometrica",
+    "compressore-molle",
+    "brugola-stelo"
+  ],
+  "ricambi": [
+    {
+      "nome": "Coppia ammortizzatori anteriori",
+      "costo": {
+        "valore": {
+          "min": 60,
+          "max": 130
+        },
+        "unita": "€",
+        "fonti": [
+          "autodoc-ridex-ammortizzatore"
+        ],
+        "nota": "circa 30 € l'uno per un marchio economico (nov. 2026), di più per marchi di qualità"
+      },
+      "codici": []
+    },
+    {
+      "nome": "Coppia supporti superiori con cuscinetto",
+      "costo": {
+        "valore": {
+          "min": 40,
+          "max": 90
+        },
+        "unita": "€",
+        "nota": "stima di gioco"
+      },
+      "codici": []
+    },
+    {
+      "nome": "Coppia molle (se rotte o affaticate)",
+      "costo": {
+        "valore": {
+          "min": 50,
+          "max": 120
+        },
+        "unita": "€",
+        "nota": "stima di gioco"
+      },
+      "codici": []
+    }
+  ],
+  "datiTecnici": [
+    "coppia-dado-stelo",
+    "coppia-supporto-montante",
+    "coppia-biellette",
+    "coppia-bulloni-ruota",
+    "coppia-montante-portamozzo"
+  ],
+  "avvisi": [
+    "auto-sollevata",
+    "molle-compresse"
+  ],
+  "passi": [
+    {
+      "id": "solleva",
+      "testo": "Allenta i bulloni della ruota, solleva l'anteriore, metti i cavalletti e togli la ruota.",
+      "attrezzo": "cavalletti",
+      "testoGioco": "Prima di lavorare sulle sospensioni, su cosa appoggi l'auto sollevata?",
+      "avviso": "auto-sollevata"
+    },
+    {
+      "id": "staccati",
+      "testo": "Svita il dado della bielletta dal montante e sgancia il cablaggio del sensore ABS. Non aprire il circuito dei freni."
+    },
+    {
+      "id": "portamozzo",
+      "testo": "Svita i fissaggi inferiori del montante sul portamozzo, sostenendo il portamozzo perché non tiri tubi e cavi. Questi fissaggi non si riusano: servono nuovi."
+    },
+    {
+      "id": "alto",
+      "testo": "Sotto il cofano, sul lato sinistro, sposta il serbatoio del liquido freni senza aprire il circuito. Svita i tre dadi in cima al montante, tenendolo con l'altra mano, e sfilalo dal passaruota."
+    },
+    {
+      "id": "comprimi",
+      "testo": "Segna ordine e verso di tutti i pezzi. Con il montante in una morsa, aggancia i due ganci di un compressore adatto a questa molla uno di fronte all'altro e comprimi poco per volta, alternando, finché le calotte non sono più in pressione.",
+      "attrezzo": "compressore-molle",
+      "testoGioco": "Devi togliere il carico della molla dal supporto. Che attrezzo usi?",
+      "avviso": "molle-compresse"
+    },
+    {
+      "id": "dado-stelo",
+      "testo": "Svita il dado centrale tenendo fermo lo stelo, togli supporto e molla compressa e trasferiscili sull'ammortizzatore nuovo.",
+      "attrezzo": "brugola-stelo",
+      "testoGioco": "Svitando il dado centrale lo stelo gira con lui. Con che cosa lo tieni fermo?"
+    },
+    {
+      "id": "serra-stelo",
+      "testo": "Monta un dado dello stelo nuovo e serralo alla coppia indicata. Solo allora decomprimi la molla poco per volta, controllando che le spire siano nelle calotte e che i riferimenti dei pezzi siano allineati.",
+      "attrezzo": "chiave-dinamometrica",
+      "datoTecnico": "coppia-dado-stelo",
+      "testoGioco": "Serra il dado dello stelo alla coppia indicata. Con che cosa?"
+    },
+    {
+      "id": "rimonta",
+      "testo": "Rimonta il montante: dadi in alto, fissaggi nuovi sul portamozzo, bielletta e cablaggio ABS. Serra tutto alle coppie indicate.",
+      "datoTecnico": "coppia-montante-portamozzo"
+    },
+    {
+      "id": "ruota",
+      "testo": "Rimonta la ruota, abbassa l'auto e serra i bulloni alla coppia indicata.",
+      "datoTecnico": "coppia-bulloni-ruota"
+    },
+    {
+      "id": "convergenza",
+      "testo": "Ripeti dall'altro lato e porta l'auto a controllare la convergenza."
+    }
+  ],
+  "erroriTipici": [
+    "Usare compressori economici o un solo gancio: la molla può schizzare via.",
+    "Svitare il dado dello stelo con la molla ancora carica.",
+    "Lasciare il portamozzo appeso al tubo del freno o al cavo ABS.",
+    "Cambiare un solo ammortizzatore.",
+    "Dimenticare il controllo della convergenza: le gomme si consumano in fretta."
+  ],
+  "gioco": {
+    "distrattoriAttrezzi": [
+      "chiave-a-pappagallo",
+      "martello",
+      "cric",
+      "leva",
+      "saldatrice"
+    ]
+  },
+  "fonti": [
+    "foc-montanti-mk7",
+    "fiestast-strut-torque",
+    "autodoc-montante-ja8",
+    "ford-wm-2014-sosp-ant",
+    "rta-216-fiesta-vi"
+  ]
+}

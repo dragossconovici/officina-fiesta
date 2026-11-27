@@ -1,0 +1,19 @@
+# Netlify: a ogni push sul ramo principale ricompila e pubblica il sito.
+# La build controlla anche i contenuti (npm run validate) e i tipi: se qualcosa non torna, il sito resta alla versione precedente.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# i modelli 3D e gli audio cambiano di rado: il browser li tiene in cache
+[[headers]]
+  for = "/modelli/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/suoni/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

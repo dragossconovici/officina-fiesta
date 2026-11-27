@@ -1,0 +1,20 @@
+{
+  "id": "impianto-gpl",
+  "nome": "Impianto GPL",
+  "ordine": 3,
+  "descrizione": "Impianto aggiunto dopo l’acquisto. Il gas liquido va dal serbatoio al riduttore, che lo fa evaporare; poi quattro iniettori gas lo spruzzano nel collettore. Una centralina gas copia i comandi degli iniettori benzina. Ogni intervento è riservato a un installatore autorizzato.",
+  "svg": "impianto-gpl.svg",
+  "componenti": [
+    "serbatoio-gpl",
+    "filtri-gpl",
+    "riduttore-gpl",
+    "iniettori-gpl",
+    "centralina-gpl",
+    "commutatore-gpl"
+  ],
+  "avvisi": [
+    "gpl-installatore"
+  ],
+  "soloInstallatore": true,
+  "stato": "completo"
+}

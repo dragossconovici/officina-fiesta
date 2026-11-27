@@ -1,0 +1,131 @@
+{
+  "id": "cuscinetto-ruota",
+  "titolo": "Cuscinetto ruota (anteriore e posteriore)",
+  "sistema": "sospensioni-sterzo",
+  "difficolta": 3,
+  "minuti": {
+    "valore": {
+      "min": 60,
+      "max": 180
+    },
+    "unita": "min",
+    "nota": "stima: dietro meno, davanti di più"
+  },
+  "giudizio": "meccanico",
+  "giudizioSpiegazione": "Davanti il cuscinetto è piantato a pressione nel portamozzo: serve una pressa e, sbagliando, lo si rovina in montaggio. È un lavoro da officina. Dietro invece si cambia il mozzo completo imbullonato: lavoro più semplice, alla portata di chi ha attrezzi e esperienza.",
+  "introduzione": "Sulla tua generazione dietro c'è un mozzo completo con cuscinetto incorporato, che non si regola; davanti un cuscinetto da piantare nel portamozzo, con dentro l'anello per il sensore ABS. La coppia del dado del mozzo anteriore non l'abbiamo trovata: va letta sul manuale.",
+  "attrezzi": [
+    "cric",
+    "cavalletti",
+    "chiave-ruote",
+    "bussole-set",
+    "cricchetto",
+    "chiave-dinamometrica",
+    "pressa"
+  ],
+  "ricambi": [
+    {
+      "nome": "Cuscinetto anteriore",
+      "costo": {
+        "valore": {
+          "min": 25,
+          "max": 70
+        },
+        "unita": "€",
+        "nota": "stima di gioco"
+      },
+      "codici": []
+    },
+    {
+      "nome": "Mozzo posteriore completo",
+      "costo": {
+        "valore": {
+          "min": 40,
+          "max": 100
+        },
+        "unita": "€",
+        "nota": "stima di gioco; verifica che sia per freni a tamburo se la tua auto li ha"
+      },
+      "codici": []
+    }
+  ],
+  "datiTecnici": [
+    "coppia-dado-mozzo",
+    "coppia-bulloni-ruota",
+    "coppia-snodo-braccio",
+    "coppia-viti-mozzo-posteriore",
+    "coppia-montante-portamozzo"
+  ],
+  "avvisi": [
+    "auto-sollevata",
+    "impianto-frenante"
+  ],
+  "passi": [
+    {
+      "id": "diagnosi",
+      "testo": "Conferma quale ruota: ronzio che cambia in curva, gioco e rotazione ruvida con la ruota sollevata."
+    },
+    {
+      "id": "solleva",
+      "testo": "Allenta i bulloni, solleva, metti i cavalletti e togli la ruota.",
+      "attrezzo": "cavalletti",
+      "testoGioco": "Prima di togliere la ruota, su cosa appoggi l'auto?",
+      "avviso": "auto-sollevata"
+    },
+    {
+      "id": "freni",
+      "testo": "Smonta il freno senza aprire il circuito: davanti pinza (appesa con un filo) e disco; dietro il tamburo."
+    },
+    {
+      "id": "posteriore",
+      "testo": "Dietro il cuscinetto è integrato nel mozzo: svita le viti del mozzo dal ponte, monta il mozzo nuovo e serra in tre fasi alla coppia indicata.",
+      "datoTecnico": "coppia-viti-mozzo-posteriore"
+    },
+    {
+      "id": "anteriore",
+      "testo": "Davanti: stacca dado di trasmissione, sensore ABS, snodo dello sterzo e snodo del braccio con un estrattore adatto (senza fare leva tra snodo e portamozzo, e proteggendo il giunto), poi i fissaggi del montante. Sfila il portamozzo dalla trasmissione e portalo alla pressa."
+    },
+    {
+      "id": "pressa",
+      "testo": "Con la pressa si separa il mozzo, si toglie l'anello di fermo e si spinge fuori il cuscinetto. Dopo aver pulito le sedi si pianta quello nuovo spingendo solo sull'anello esterno, con l'anello rosa del sensore ABS verso la trasmissione. Un cuscinetto smontato non si riusa.",
+      "attrezzo": "pressa",
+      "testoGioco": "Il cuscinetto anteriore è piantato a pressione nel portamozzo. Con che cosa lo togli e lo monti?"
+    },
+    {
+      "id": "rimonta",
+      "testo": "Rimonta portamozzo, freni e semiasse con i fissaggi nuovi; serra il dado di trasmissione alla coppia indicata e fai controllare la geometria.",
+      "attrezzo": "chiave-dinamometrica",
+      "datoTecnico": "coppia-dado-mozzo",
+      "testoGioco": "Serra il dado del mozzo alla coppia indicata dal manuale. Con che cosa?"
+    },
+    {
+      "id": "ruota",
+      "testo": "Rimonta la ruota, abbassa e serra i bulloni alla coppia indicata; prova su strada.",
+      "datoTecnico": "coppia-bulloni-ruota"
+    }
+  ],
+  "erroriTipici": [
+    "Piantare il cuscinetto spingendo sull'anello interno: si rovina in montaggio e ronza subito.",
+    "Fare leva tra snodo e portamozzo, rovinando snodo e cuffia.",
+    "Riusare il dado del mozzo quando è previsto nuovo.",
+    "Cambiare il cuscinetto della ruota sbagliata (il lato si capisce dalla prova in curva).",
+    "Scambiare un ronzio di gomme dentellate per un cuscinetto."
+  ],
+  "gioco": {
+    "distrattoriAttrezzi": [
+      "martello",
+      "chiave-a-pappagallo",
+      "compressore-molle",
+      "saldatrice"
+    ]
+  },
+  "fonti": [
+    "repxpert-cuscinetti",
+    "autotrade-schaeffler-fiesta",
+    "ford-shop-mozzo-post",
+    "foc-cuscinetto-post",
+    "henderson-mozzo-post",
+    "ford-wm-2014-sosp-ant",
+    "rta-216-fiesta-vi"
+  ]
+}

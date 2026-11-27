@@ -1,0 +1,74 @@
+[
+  {
+    "id": "motore-freddo",
+    "titolo": "Lavora a motore freddo",
+    "testo": "Il motore caldo scotta e la testata in alluminio dilatata si rovina facilmente svitando le candele. Aspetta un paio d'ore dallo spegnimento.",
+    "livello": "attenzione"
+  },
+  {
+    "id": "chiave-tolta",
+    "titolo": "Chiave fuori dal quadro",
+    "testo": "Togli la chiave dal quadro: con l'accensione inserita la bobina può dare scariche ad alta tensione.",
+    "livello": "pericolo"
+  },
+  {
+    "id": "benzina-pressione",
+    "titolo": "Circuito benzina in pressione",
+    "testo": "Il circuito della benzina resta in pressione anche a motore spento. Aprirlo senza scaricare la pressione spruzza benzina: rischio di incendio. Niente fiamme, scintille o sigarette; batteria scollegata; procedura di scarico da verificare sul manuale.",
+    "livello": "pericolo"
+  },
+  {
+    "id": "batteria",
+    "titolo": "Batteria",
+    "testo": "Scollega prima il polo negativo e ricollegalo per ultimo, così un attrezzo che tocca la carrozzeria non fa corto. L'acido è corrosivo e in carica la batteria libera gas esplosivo.",
+    "livello": "pericolo"
+  },
+  {
+    "id": "gpl-installatore",
+    "titolo": "Solo installatore autorizzato",
+    "testo": "Ogni intervento sul circuito del gas (serbatoio, multivalvola, tubi, riduttore, iniettori gas, filtri, taratura) è riservato a un installatore autorizzato. L'app lo spiega ma non lo propone come fai da te.",
+    "livello": "pericolo"
+  },
+  {
+    "id": "auto-sollevata",
+    "titolo": "Auto sollevata: sempre i cavalletti",
+    "testo": "Il cric serve solo a sollevare. Prima di mettere mani o corpo sotto l'auto metti i cavalletti sotto i punti di appoggio previsti, con freno a mano tirato, marcia inserita e ruote bloccate.",
+    "livello": "pericolo"
+  },
+  {
+    "id": "airbag",
+    "titolo": "Airbag",
+    "testo": "Non lavorare su volante, piantone o cablaggi gialli. Dopo aver scollegato la batteria aspetta il tempo indicato da Ford prima di toccare componenti dell'airbag (tempo da verificare sul manuale).",
+    "livello": "pericolo"
+  },
+  {
+    "id": "molle-compresse",
+    "titolo": "Molle compresse",
+    "testo": "Una molla di sospensione compressa accumula un'energia enorme: se sfugge dal compressore può ferire gravemente. Usa solo compressori adatti, ganci ben agganciati e opposti, mai attrezzi improvvisati. Se non hai esperienza, porta il montante a comprimere in officina.",
+    "livello": "pericolo"
+  },
+  {
+    "id": "impianto-frenante",
+    "titolo": "Impianto frenante",
+    "testo": "Dai freni dipende la tua sicurezza. Coppie corrette, niente olio o grasso su dischi e pastiglie, pompa il pedale prima di muoverti e fai una prova a bassa velocità. Non soffiare la polvere dei freni.",
+    "livello": "pericolo"
+  },
+  {
+    "id": "liquido-caldo",
+    "titolo": "Liquido di raffreddamento caldo",
+    "testo": "Mai aprire il tappo della vaschetta a motore caldo: il liquido bollente esce in pressione. Il liquido è tossico: tienilo lontano da bambini e animali e portalo a un centro di raccolta.",
+    "livello": "pericolo"
+  },
+  {
+    "id": "olio-caldo",
+    "titolo": "Olio caldo e smaltimento",
+    "testo": "L'olio appena scaricato può scottare. L'olio usato va portato a un centro di raccolta, mai nel tombino o nella terra.",
+    "livello": "attenzione"
+  },
+  {
+    "id": "gpl-niente-fai-da-te",
+    "titolo": "Impianto GPL: niente fai da te",
+    "testo": "Per legge e per sicurezza, ogni intervento sul circuito del gas spetta a un installatore autorizzato. Tu puoi tenere il calendario della manutenzione e accorgerti dei sintomi.",
+    "livello": "pericolo"
+  }
+]

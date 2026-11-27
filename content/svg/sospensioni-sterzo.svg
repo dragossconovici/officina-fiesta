@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340" role="img" aria-label="Schema di sospensioni e sterzo">
+  <text class="nota" x="8" y="16">DAVANTI (lato sinistro)</text>
+  <text class="nota" x="270" y="16" text-anchor="middle">DIETRO</text>
+  <line class="sfondo-linee" x1="180" y1="20" x2="180" y2="330" style="stroke: var(--bordo); stroke-dasharray: 4 4"/>
+
+  <g id="supporto-montante" class="comp">
+    <rect x="66" y="26" width="48" height="16" rx="4"/>
+    <text x="122" y="38" class="piccolo">supporto</text>
+  </g>
+  <g id="montante-anteriore" class="comp">
+    <rect x="80" y="46" width="20" height="110" rx="4"/>
+    <path class="tratto" d="M72 60 l36 8 l-36 8 l36 8 l-36 8 l36 8 l-36 8"/>
+    <text x="16" y="110" class="piccolo">montante</text>
+  </g>
+  <g id="cuscinetto-anteriore" class="comp">
+    <circle cx="90" cy="190" r="22"/>
+    <text x="90" y="194" text-anchor="middle" class="piccolo">mozzo</text>
+  </g>
+  <g id="braccio-inferiore" class="comp">
+    <path class="tratto" d="M96 212 L160 230"/>
+    <circle cx="160" cy="230" r="6"/>
+    <text x="120" y="250" class="piccolo">braccio</text>
+  </g>
+  <g id="biellette" class="comp">
+    <path class="tratto" d="M104 130 L130 170"/>
+    <text x="134" y="150" class="piccolo">bielletta</text>
+  </g>
+  <g id="barra-stabilizzatrice" class="comp">
+    <path class="tratto" d="M130 170 H172"/>
+    <text x="128" y="186" class="piccolo">barra</text>
+  </g>
+  <g id="sterzo-epas" class="comp">
+    <rect x="20" y="270" width="140" height="26" rx="6"/>
+    <text x="90" y="288" text-anchor="middle" class="piccolo">sterzo elettrico</text>
+  </g>
+
+  <g id="ammortizzatore-posteriore" class="comp">
+    <rect x="300" y="60" width="16" height="100" rx="4"/>
+    <path class="tratto" d="M220 80 l30 8 l-30 8 l30 8 l-30 8 l30 8"/>
+    <text x="230" y="64" class="piccolo">molla</text>
+    <text x="322" y="112" class="piccolo">amm.</text>
+  </g>
+  <g id="ponte-posteriore" class="comp">
+    <rect x="200" y="170" width="140" height="22" rx="6"/>
+    <text x="270" y="210" text-anchor="middle" class="piccolo">ponte torcente + boccole</text>
+  </g>
+  <g id="mozzo-posteriore" class="comp">
+    <circle cx="320" cy="250" r="22"/>
+    <text x="296" y="290" text-anchor="middle" class="piccolo">mozzo posteriore</text>
+  </g>
+</svg>

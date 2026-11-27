@@ -1,0 +1,21 @@
+{
+  "procedura": null,
+  "id": "taratura-gpl-sbagliata",
+  "nome": "Taratura dell’impianto GPL non più adatta",
+  "componente": "centralina-gpl",
+  "spiegazione": "La taratura della centralina gas è stata fatta anni fa: con iniettori, riduttore e motore invecchiati, a gas la miscela è diventata troppo magra. A benzina la centralina motore corregge da sola, a gas no.",
+  "sintomi": [
+    "spegnimento-passaggio-gpl",
+    "spia-motore"
+  ],
+  "riparazione": "Nuova taratura (e controllo degli iniettori GPL): solo installatore.",
+  "frequenza": "possibile",
+  "fonti": [
+    "texa-g12b-gpl",
+    "autodoc-p0171"
+  ],
+  "osservazioni": {
+    "prova-solo-benzina": "sparisce",
+    "diagnosi-centralina-gas": "taratura"
+  }
+}

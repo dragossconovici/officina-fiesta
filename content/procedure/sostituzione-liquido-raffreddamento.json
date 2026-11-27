@@ -1,0 +1,103 @@
+{
+  "id": "sostituzione-liquido-raffreddamento",
+  "titolo": "Sostituzione del liquido di raffreddamento",
+  "sistema": "raffreddamento",
+  "difficolta": 2,
+  "minuti": {
+    "valore": {
+      "min": 60,
+      "max": 120
+    },
+    "unita": "min",
+    "nota": "stima, compreso lo spurgo dell'aria"
+  },
+  "giudizio": "fai_da_te_esperto",
+  "giudizioSpiegazione": "Fattibile, ma il difficile non è svuotare: è far uscire l'aria dal circuito dopo. Una bolla d'aria rimasta dentro può far surriscaldare il motore. Il tipo di liquido giusto per la tua auto è ancora da verificare: senza quel dato, meglio farlo fare a chi lo conosce.",
+  "introduzione": "Il liquido protegge dal gelo e dalla corrosione e scalda anche il riduttore del GPL. Si lavora sempre a motore freddo. Capacità e intervallo sono in conflitto tra le fonti; il tipo di liquido è da verificare.",
+  "attrezzi": [
+    "bacinella",
+    "imbuto",
+    "bussole-set",
+    "cricchetto",
+    "cacciavite"
+  ],
+  "ricambi": [
+    {
+      "nome": "Liquido di raffreddamento (circa 6 L di miscela)",
+      "costo": {
+        "valore": {
+          "min": 15,
+          "max": 35
+        },
+        "unita": "€",
+        "nota": "stima di gioco; tipo da verificare"
+      },
+      "codici": []
+    }
+  ],
+  "datiTecnici": [
+    "capacita-liquido-raffreddamento",
+    "tipo-liquido-raffreddamento",
+    "intervallo-liquido-raffreddamento"
+  ],
+  "avvisi": [
+    "liquido-caldo",
+    "auto-sollevata"
+  ],
+  "passi": [
+    {
+      "id": "freddo",
+      "testo": "Lascia raffreddare completamente il motore e scollega la batteria. Mai aprire il tappo della vaschetta a motore caldo.",
+      "avviso": "liquido-caldo"
+    },
+    {
+      "id": "tappo",
+      "testo": "Apri piano il tappo della vaschetta."
+    },
+    {
+      "id": "scarica",
+      "testo": "Togli la protezione sotto il motore, metti la bacinella sotto il radiatore e sfila il manicotto inferiore. Lascia uscire tutto il liquido; se è sporco, sciacqua il circuito con acqua e fallo uscire di nuovo.",
+      "attrezzo": "bacinella",
+      "testoGioco": "Stai per scaricare il liquido dal radiatore. Che cosa metti sotto?"
+    },
+    {
+      "id": "richiudi",
+      "testo": "Riattacca il manicotto inferiore del radiatore e la protezione."
+    },
+    {
+      "id": "riempi",
+      "testo": "Riempi lentamente dalla vaschetta con la miscela giusta, fino a stare tra MIN e MAX. Richiudi il tappo e ricollega la batteria.",
+      "attrezzo": "imbuto",
+      "testoGioco": "Versa il liquido nuovo nella vaschetta senza sporcare. Che cosa usi?"
+    },
+    {
+      "id": "spurga",
+      "testo": "In folle, freno a mano tirato e all'aperto: tieni il motore a 2.500 giri per 15 minuti, dai alcune salite a 5.000 giri tornando al minimo, poi 4.000 giri per 10 secondi e 2.500 giri per 10 minuti. Spegni e lascia raffreddare."
+    },
+    {
+      "id": "controlla",
+      "testo": "A motore freddo rabbocca fino a MAX, controlla che il riscaldamento scaldi e cerca perdite. Reimposta orologio e radio e porta il liquido vecchio a un centro di raccolta."
+    }
+  ],
+  "erroriTipici": [
+    "Aprire il tappo a motore caldo: il liquido bollente esce in pressione.",
+    "Mescolare liquidi di tipo diverso.",
+    "Usare solo acqua: niente protezione da gelo e corrosione.",
+    "Non spurgare l'aria: il motore surriscalda anche con il circuito pieno.",
+    "Disperdere il liquido: è tossico."
+  ],
+  "gioco": {
+    "distrattoriAttrezzi": [
+      "chiave-dinamometrica",
+      "martello",
+      "compressore-molle"
+    ]
+  },
+  "fonti": [
+    "haynes-mk7-2013-manutenzione",
+    "liquisearch-sigma-duratec",
+    "autodoc-antigelo-fiesta",
+    "foc-spurgo-liquido",
+    "rta-216-fiesta-vi"
+  ]
+}

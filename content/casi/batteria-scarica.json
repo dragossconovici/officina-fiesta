@@ -1,0 +1,26 @@
+{
+  "id": "batteria-scarica",
+  "titolo": "La batteria si scarica",
+  "difficolta": 2,
+  "racconto": "Per due volte questa settimana la mattina l'auto non è partita: batteria a terra. Con i cavi è ripartita e poi è andata normale tutto il giorno.",
+  "domandeCliente": [
+    { "domanda": "Si accende la spia della batteria guidando?", "risposta": "Non l'ho notata... ma non ci ho fatto molta attenzione." },
+    { "domanda": "Quanti anni ha la batteria?", "risposta": "Non lo so." },
+    { "domanda": "Fai viaggi lunghi o solo tragitti brevi?", "risposta": "Un po' e un po'. Il problema è capitato anche dopo un viaggio lungo." },
+    { "domanda": "Hai notato qualche luce rimasta accesa?", "risposta": "Non mi pare, ma di notte non ho guardato." }
+  ],
+  "guastiPossibili": [
+    { "guasto": "batteria-debole", "peso": 3 },
+    { "guasto": "alternatore-non-carica", "peso": 2 },
+    { "guasto": "assorbimento-parassita", "peso": 2 }
+  ],
+  "controlliDisponibili": ["misura-batteria", "tensione-motore-acceso", "test-batteria-carico", "corrente-riposo"],
+  "sostituzioniPossibili": ["batteria", "alternatore", "interruttore-portellone"],
+  "osservazioniCaso": {
+    "alternatore-non-carica": { "misura-batteria": "debole" },
+    "assorbimento-parassita": { "misura-batteria": "debole" }
+  },
+  "percorsoConsigliato": ["misura-batteria", "tensione-motore-acceso", "test-batteria-carico", "corrente-riposo"],
+  "ragionamento": "Una batteria scarica la mattina ha tre cause possibili: la batteria non tiene più la carica, non viene ricaricata, oppure qualcosa la consuma di notte. Misurare la batteria la mattina dice solo che è scarica, non perché: in tutti e tre i casi il risultato è simile.\n\nIl controllo decisivo da pochi euro è la tensione a motore acceso: se non sale, l'alternatore non carica e cambiare la batteria non serve a niente. Se la ricarica funziona, si ricarica la batteria e la si prova con il tester: se è sana, il colpevole è un assorbimento notturno, da cercare con la pinza amperometrica togliendo un fusibile alla volta.\n\nL'errore classico è comprare subito una batteria nuova: se la causa era l'alternatore o una luce rimasta accesa, anche la batteria nuova si scaricherà.",
+  "fonti": ["rac-tensione-batteria", "haynes-test-batteria", "foc-alternatore-126", "foc-spia-batteria", "foc-scarica-batteria"]
+}

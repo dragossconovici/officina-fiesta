@@ -1,0 +1,629 @@
+[
+  {
+    "id": "ford-wm-2002-motore-125",
+    "titolo": "Manuale d'officina Ford Fiesta 2002 (gen. precedente) – 303-01A Motore 1.25 Duratec-16V Sigma, specifiche",
+    "url": "https://workshop-manuals.com/ford/fiesta_2002.25_11.2001/mechanical_repairs/3_powertrain/303_engine/303-01a_engine_1.25l_duratec-16v_(sigma)-1.4l_duratec-16v_(sigma)-1.6l_duratec-16v_(sigma)/specifications/",
+    "tipo": "manuale_ford_gen_prec",
+    "note": "Stesso motore 1.25 Sigma della tua auto, ma Fiesta 2002-2008."
+  },
+  {
+    "id": "ford-wm-2002-alimentazione-125",
+    "titolo": "Manuale d'officina Ford Fiesta 2002 (gen. precedente) – 303-04B Alimentazione 1.25 Sigma, specifiche",
+    "url": "https://workshop-manuals.com/ford/fiesta_2002.25_11.2001/mechanical_repairs/3_powertrain/303_engine/303-04b_fuel_charging_and_controls_1.25l_duratec-16v_(sigma)-1.4l_duratec-16v_(sigma)-1.6l_duratec-16v_(sigma)/specifications/",
+    "tipo": "manuale_ford_gen_prec"
+  },
+  {
+    "id": "haynes-mk7-2013-manutenzione",
+    "titolo": "Haynes – Ford Fiesta Mk7 routine maintenance guide (2013-2017)",
+    "url": "https://uk.haynes.com/blogs/tips-tutorials/ford-fiesta-mk7-routine-maintenance-guide-2013-to-2017-models",
+    "tipo": "haynes"
+  },
+  {
+    "id": "haynes-mk7-problemi",
+    "titolo": "Haynes – Ford Fiesta Mk7 (2008-2017) problems",
+    "url": "https://haynes.com/en-gb/tips-tutorials/ford-fiesta-mk7-2008-2017-problems",
+    "tipo": "haynes"
+  },
+  {
+    "id": "auto-data-125-82",
+    "titolo": "auto-data.net – Fiesta VII (Mk7) 5 porte 1.25 82 CV",
+    "url": "https://www.auto-data.net/en/ford-fiesta-vii-mk7-5-door-1.25-82hp-8024",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "liquisearch-sigma-duratec",
+    "titolo": "Ford Sigma engine – Duratec (tabella motori 2008)",
+    "url": "https://www.liquisearch.com/ford_sigma_engine/duratec",
+    "tipo": "articolo"
+  },
+  {
+    "id": "skauto-snjb",
+    "titolo": "SK Auto – Mk VI 1.25 (Duratec) codice motore SNJB",
+    "url": "https://www.skautoandgm.co.uk/how-to-guides/ford/fiesta/mk-vi-1-25-duratec-engine-code-snjb/",
+    "tipo": "articolo"
+  },
+  {
+    "id": "autodoc-bosch-hr7mev",
+    "titolo": "Autodoc – candela Bosch HR7MEV (con equivalenze)",
+    "url": "https://www.autodoc.co.uk/bosch/14739910",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "spareto-bosch-0242236633",
+    "titolo": "Spareto – candela Bosch 0 242 236 633",
+    "url": "https://spareto.com/products/bosch-spark-plug/0-242-236-633",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "foc-distanza-candele",
+    "titolo": "Ford Owners Club – Spark plug gap (discussione)",
+    "url": "https://www.fordownersclub.com/forums/topic/101423-spark-plug-gap/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-gap-nuove-candele",
+    "titolo": "Ford Owners Club – Do I need to gap new spark plugs",
+    "url": "https://www.fordownersclub.com/forums/topic/118478-do-i-need-to-gap-new-spark-plugs/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-guida-candele-mk7",
+    "titolo": "Ford Owners Club – Guida sostituzione candele e cavi Mk7 (1.25 Duratec 16v)",
+    "url": "https://www.fordownersclub.com/forums/topic/142502-guide-replacing-spark-plugsignition-plugs-leads-mk7/",
+    "tipo": "forum",
+    "note": "Guida di un proprietario per la 1.25 Duratec 16v 2008-13, letta per intero il 23/11/2026: bussola 14 mm a doppio esagono, avvio a mano con la sola prolunga, distanza 1-1,3 mm, 15 Nm. Nella stessa discussione un utente con Fiesta Zetec S parla di bussola da 16 mm."
+  },
+  {
+    "id": "autodoc-candele-fiesta-mk6",
+    "titolo": "Autodoc – Sostituzione candele Fiesta Mk6 (JA8)",
+    "url": "https://club.autodoc.co.uk/manuals/how-to-change-spark-plugs-on-ford-fiesta-mk6-hatchback-ja8-jr8-replacement-guide-22900",
+    "tipo": "articolo",
+    "note": "Generazione precedente, stesso motore 1.25."
+  },
+  {
+    "id": "motor1-gpl-manutenzione",
+    "titolo": "Motor1 – Auto a GPL: 6 mosse per mantenerla in salute",
+    "url": "https://it.motor1.com/features/219052/auto-a-gpl-guida-facile-per-la-manutenzione/",
+    "tipo": "articolo"
+  },
+  {
+    "id": "sicurauto-gpl-manutenzione",
+    "titolo": "Sicurauto – Impianto GPL: quanto costa la manutenzione",
+    "url": "https://www.sicurauto.it/sicuredu/impianto-gpl/impianto-gpl-quanto-costa-la-manutenzione-e-revisione/",
+    "tipo": "articolo"
+  },
+  {
+    "id": "quattroruote-gpl-avviamento",
+    "titolo": "Forum Quattroruote – avviamento a benzina e commutazione a GPL",
+    "url": "https://forum.quattroruote.it/threads/gpl.149805/post-3148386",
+    "tipo": "forum"
+  },
+  {
+    "id": "fiestaitalia-difficolta-avviamento",
+    "titolo": "Ford Fiesta Italia – Difficoltà avviamento (pompa benzina sostituita)",
+    "url": "https://www.fordfiestaitalia.com/forum/34-problemi-vari/251464.html",
+    "tipo": "forum"
+  },
+  {
+    "id": "fiestast-long-crank",
+    "titolo": "Fiesta ST Forum – Cranks for long time before catching (valvola di non ritorno)",
+    "url": "https://www.fiestastforum.com/threads/cranks-for-long-time-before-catching.31622/",
+    "tipo": "forum"
+  },
+  {
+    "id": "motor1-avviamento-lungo-gpl",
+    "titolo": "Forum Motor1 – Avviamento lungo (GPL)",
+    "url": "https://forum.motor1.com/topic/54515-avviamento-lungo/",
+    "tipo": "forum"
+  },
+  {
+    "id": "motor1-avviamento-freddo",
+    "titolo": "Forum Motor1 – Avviamento difficoltoso a freddo",
+    "url": "https://forum.motor1.com/topic/51621-avviamento-difficoltoso-a-freddo/page/3/",
+    "tipo": "forum"
+  },
+  {
+    "id": "camperonline-gpl-riparte-male",
+    "titolo": "Camperonline – Auto a GPL che riparte male (sonda temperatura, accumulo gas)",
+    "url": "https://www.camperonline.it/forum/tecnica/meccanica/auto-a-gpl-che-riparte-male-solo-dopo-poca-strada/43421",
+    "tipo": "forum"
+  },
+  {
+    "id": "fordfiestaorg-ckp",
+    "titolo": "fordfiesta.org – Mk7 starting problem and CKP codes",
+    "url": "https://www.fordfiesta.org/threads/ford-fiesta-mk7-starting-problem-and-ckp-codes.8893/",
+    "tipo": "forum"
+  },
+  {
+    "id": "rac-tensione-batteria",
+    "titolo": "RAC – Car battery voltage",
+    "url": "https://www.rac.co.uk/drive/advice/car-maintenance/car-battery-voltage/",
+    "tipo": "articolo"
+  },
+  {
+    "id": "haynes-test-batteria",
+    "titolo": "Haynes – How to test a car battery with a multimeter",
+    "url": "https://us.haynes.com/blogs/tips-tutorials/how-test-car-battery-multimeter",
+    "tipo": "haynes"
+  },
+  {
+    "id": "autodoc-p0171",
+    "titolo": "Auto-doc – Codice P0171: significato",
+    "url": "https://club.auto-doc.it/obd-codes/p0171",
+    "tipo": "articolo"
+  },
+  {
+    "id": "texa-g12b-gpl",
+    "titolo": "Texa Edu G12b – impianti GPL (materiale di formazione)",
+    "url": "https://www.texa.it/wp-content/uploads/2021/02/texaedu-g12b-it.pdf",
+    "tipo": "articolo"
+  },
+  {
+    "id": "brc-uso-manutenzione-2024",
+    "titolo": "BRC – Libretto uso e manutenzione impianti GPL (2024)",
+    "url": "https://brc.it/wp-content/uploads/2024/07/90AV99001082_Uso_Manutenzione_BRC_2024_LR.pdf",
+    "tipo": "costruttore_gpl"
+  },
+  {
+    "id": "ford-uso-2014-ruote",
+    "titolo": "Manuale d'uso Ford Fiesta 2014 (USA) – coppia dadi ruota",
+    "url": "https://www.manualowl.com/am/Ford/2014-Fiesta/Manual/7868?page=237",
+    "tipo": "manuale_ford"
+  },
+  {
+    "id": "fiestast-psa-nuts",
+    "titolo": "Fiesta ST Forum – PSA for your nuts (coppia dadi ruota dal manuale Ford)",
+    "url": "https://www.fiestastforum.com/threads/psa-for-your-nuts.25058/post-525478",
+    "tipo": "forum"
+  },
+  {
+    "id": "ford-perf-handling-pack",
+    "titolo": "Ford Performance – Istruzioni Handling Pack Fiesta 2011-2012 (coppie ammortizzatori posteriori)",
+    "url": "https://performanceparts.ford.com/download/instructionsheets/FORDINSTSHTM-FR3-FA.PDF",
+    "tipo": "manuale_ford",
+    "note": "Documento Ford per la Fiesta Mk7 del mercato USA."
+  },
+  {
+    "id": "autodoc-ammortizzatori-post-mk6",
+    "titolo": "Autodoc – Sostituzione ammortizzatori posteriori Fiesta Mk6 Van (PDF)",
+    "url": "https://club.autodoc.co.uk/pdf-manuals/club/ford/fiesta-mk6-van/shock-absorber/pdf/EN-how-to-change-rear-shock-absorbers-on-ford-fiesta-mk6-van-replacement-guide.pdf",
+    "tipo": "articolo",
+    "note": "Generazione e carrozzeria diverse."
+  },
+  {
+    "id": "msfmh-ammortizzatori-post-mk7",
+    "titolo": "Motorsport for Mental Health – Fiesta Mk7 rear shock absorber replacement",
+    "url": "https://motorsportformentalhealth.com/2023/07/12/ford-fiesta-mk7-rear-shock-absorber-replacement/",
+    "tipo": "articolo"
+  },
+  {
+    "id": "msfmh-olio-mk7",
+    "titolo": "Motorsport for Mental Health – Cambio olio e filtro Fiesta Mk7.5",
+    "url": "https://motorsportformentalhealth.com/2021/07/23/how-to-change-the-oil-and-filter-on-a-mk-7-5-ford-fiesta",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fiestast-strut-torque",
+    "titolo": "Fiesta ST Forum – Strut torque specs (dado stelo 48 Nm, supporto 30 Nm)",
+    "url": "https://www.fiestastforum.com/goto/post?id=105604",
+    "tipo": "forum"
+  },
+  {
+    "id": "autodoc-montante-ja8",
+    "titolo": "Autodoc – Sostituzione montante anteriore Fiesta JA8 (PDF)",
+    "url": "https://club.autodoc.co.uk/pdf-manuals/club/fiesta/6-ja-jr/front-shock-strut/pdf/EN-how-to-change-front-suspension-strut-on-ford-fiesta-ja8-replacement-guide.pdf",
+    "tipo": "articolo",
+    "note": "Generazione precedente."
+  },
+  {
+    "id": "foc-montanti-mk7",
+    "titolo": "Ford Owners Club – Guida sostituzione/ricostruzione montanti anteriori Mk7",
+    "url": "https://www.fordownersclub.com/forums/topic/142473-guide-replacing-or-rebuilding-front-struts-mk7-2011/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-braccio-mk7",
+    "titolo": "Ford Owners Club – Fiesta Mk7 wishbone bolts torque",
+    "url": "https://www.fordownersclub.com/forums/topic/83416-fiesta-mk7-wishbone-bolts-torque/",
+    "tipo": "forum"
+  },
+  {
+    "id": "ford-wm-2014-sosp-ant",
+    "titolo": "Manuale d'officina Ford Fiesta 2014 – 204-01 Sospensione anteriore",
+    "url": "https://vnx.su/content/avto/ford/fiesta-2014/Resources/Service_Manual/serg1604429.htm",
+    "tipo": "manuale_ford"
+  },
+  {
+    "id": "fofiesta7-pinza",
+    "titolo": "Manuale Ford Fiesta 2014-2019 – Pinza freno anteriore, rimozione e installazione",
+    "url": "https://www.fofiesta7.com/ford_fiesta_brake_caliper_removal_and_installation-101.html",
+    "tipo": "manuale_ford"
+  },
+  {
+    "id": "fiestastoc-pinza",
+    "titolo": "Fiesta ST Owners Club – Torque settings for caliper bolts",
+    "url": "https://www.fiestastoc.com/threads/torque-settings-for-caliper-bolts.324126/",
+    "tipo": "forum"
+  },
+  {
+    "id": "ford-shop-dischi-258",
+    "titolo": "Ford UK shop – Dischi freno anteriori Fiesta Mk7 258 mm ventilati",
+    "url": "https://shop.ford.co.uk/products/front-fiesta-mk7-front-brake-discs-pair-258mm-vented",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "wilco-disco-258",
+    "titolo": "Wilco Direct – Disco freno anteriore Allied Nippon (Fiesta 1.25 Mk7)",
+    "url": "https://www.wilcodirect.co.uk/ford-fiesta-1.2-petrol-2009/product/brake-friction-br-discs-disc-br/brake-disc/CL-AND6020",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "autodoc-ferodo-ddf1740",
+    "titolo": "Auto-doc.it – Coppia dischi Ferodo DDF1740 258×23 mm",
+    "url": "https://www.auto-doc.it/ferodo/1505500",
+    "tipo": "catalogo",
+    "note": "Prezzo visto nei risultati di ricerca (nov. 2026); verificare la compatibilità."
+  },
+  {
+    "id": "autodoc-ridex-ammortizzatore",
+    "titolo": "Auto-doc.it – Ammortizzatore anteriore Ridex per Fiesta Mk6/Mk7",
+    "url": "https://www.auto-doc.it/ridex/8248361",
+    "tipo": "catalogo",
+    "note": "Prezzo visto nei risultati di ricerca (nov. 2026); verificare la compatibilità."
+  },
+  {
+    "id": "repxpert-cuscinetti",
+    "titolo": "REPXPERT/Schaeffler – Guida sostituzione cuscinetti ruota Fiesta",
+    "url": "https://pmmonline.co.uk/?p=26547",
+    "tipo": "articolo"
+  },
+  {
+    "id": "autotrade-schaeffler-fiesta",
+    "titolo": "Autotrade – Schaeffler: installazione cuscinetto ruota Fiesta",
+    "url": "https://www.autotrade.ie/index.php/schaeffler-demonstrates-fiesta-wheel-bearing-installation/54092",
+    "tipo": "articolo"
+  },
+  {
+    "id": "ford-shop-mozzo-post",
+    "titolo": "Ford UK shop – Mozzo posteriore con cuscinetto Fiesta Mk7 08-12",
+    "url": "https://shop.ford.co.uk/products/fiesta-mk7-rear-o-s-or-n-s-wheel-hub-bearing-assembly-08-12",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "foc-cuscinetto-post",
+    "titolo": "Ford Owners Club – Noisy rear wheel bearing (Mk7: solo mozzo completo)",
+    "url": "https://www.fordownersclub.com/forums/topic/95482-noisy-rear-wheel-bearing-adjustment/",
+    "tipo": "forum"
+  },
+  {
+    "id": "henderson-mozzo-post",
+    "titolo": "Henderson Bearings – Mozzo posteriore Fiesta 2008-2014 (versioni a tamburo)",
+    "url": "https://www.hendersonbearings.co.uk/phu56654-ford-fiesta-2008-2014-rear-wheel-abs-brand-pfi.html",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "polybush-ponte-mk7",
+    "titolo": "Polybush – Boccole ponte posteriore Fiesta Mk7",
+    "url": "https://polybush.co.uk/?p=43502",
+    "tipo": "catalogo",
+    "note": "Venditore: interesse commerciale."
+  },
+  {
+    "id": "foc-rumore-posteriore",
+    "titolo": "Ford Owners Club – Fiesta Mk7 NSR rattle/knock",
+    "url": "https://www.fordownersclub.com/forums/topic/114232-fiesta-mk7-nsr-rattleknock/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-colpo-sterzo",
+    "titolo": "Ford Owners Club – Steering knocking noise Mk7 Fiesta",
+    "url": "https://www.fordownersclub.com/forums/topic/116040-steering-knocking-noise-mk7-fiesta/",
+    "tipo": "forum"
+  },
+  {
+    "id": "passionford-supporto-montante",
+    "titolo": "Passion Ford – Front suspension loose top mount (Fiesta)",
+    "url": "https://passionford.com/forum/fiesta/415911-front-suspension-loose-top-mount.html",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-dischi-1-25",
+    "titolo": "Ford Owners Club – Fiesta 2011 1.25 Zetec front discs keep warping",
+    "url": "https://www.fordownersclub.com/forums/topic/113315-fiesta-2011-125-zetec-front-discs-keep-warping/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-vibrazioni-freni",
+    "titolo": "Ford Owners Club – Brake vibrations",
+    "url": "https://www.fordownersclub.com/forums/topic/103925-brake-vibrations/",
+    "tipo": "forum"
+  },
+  {
+    "id": "honestjohn-frizione",
+    "titolo": "Honest John – Is the Fiesta susceptible to clutch problems?",
+    "url": "https://www.honestjohn.co.uk/askhj/answer/60282/is-the-fiesta-susceptible-to-clutch-problems-",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fiestast-cilindretto",
+    "titolo": "Fiesta ST Forum – Slave cylinder replacement issues (cilindretto concentrico)",
+    "url": "https://www.fiestastforum.com/goto/post?id=505972",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-spia-batteria",
+    "titolo": "Ford Owners Club – Intermittent red battery light",
+    "url": "https://www.fordownersclub.com/forums/topic/126136-intermittent-red-battery-light/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-alternatore-126",
+    "titolo": "Ford Owners Club – Alternator problems, only 12.6 V",
+    "url": "https://www.fordownersclub.com/forums/topic/111304-alternator-problems-only-126v/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-smart-charge-125",
+    "titolo": "Ford Owners Club – 2011 Fiesta 1.25 Zetec: spia batteria e giri che salgono",
+    "url": "https://www.fordownersclub.com/forums/topic/131865-2011-fiesta-125-zetec-batter-light-comes-on-and-revs-raise/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-scarica-batteria",
+    "titolo": "Ford Owners Club – Battery drain, not sure what is causing it",
+    "url": "https://www.fordownersclub.com/forums/topic/148520-battery-drain-not-sure-whats-causing-it/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-termostato-mk7",
+    "titolo": "Ford Owners Club – Guida sostituzione termostato/scatola Mk7 2011 (1.25)",
+    "url": "https://www.fordownersclub.com/forums/topic/142565-guide-replacing-thermostatthermostat-housing-mk7-2011/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-scatola-termostato-125",
+    "titolo": "Ford Owners Club – Replacing thermostat housing on Mk6 1.25",
+    "url": "https://www.fordownersclub.com/forums/topic/103572-any-advice-on-replacing-thermostat-housing-on-mk-6-125/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-perdita-liquido",
+    "titolo": "Ford Owners Club – Fiesta coolant leak help",
+    "url": "https://www.fordownersclub.com/forums/topic/160813-fiesta-coolent-leak-help/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-spurgo-liquido",
+    "titolo": "Ford Owners Club – Guida coolant flush/burp",
+    "url": "https://www.fordownersclub.com/forums/topic/142389-guide-coolant-flush-burp-mk7-2011/",
+    "tipo": "forum",
+    "note": "Il testo cita anche la JA8 (Mk6): verificare."
+  },
+  {
+    "id": "autodoc-antigelo-fiesta",
+    "titolo": "Autodoc – Sostituzione antigelo Ford Fiesta (intervalli)",
+    "url": "https://club.autodoc.co.uk/manuals/oils-and-fluids/antifreeze/ford/fiesta",
+    "tipo": "articolo"
+  },
+  {
+    "id": "cararac-olio",
+    "titolo": "Cararac – Olio motore Ford Fiesta, capacità",
+    "url": "https://cararac.com/engine_oil/ford/fiesta.html",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "comma-ib5",
+    "titolo": "Comma Oil – Scheda Fiesta 1.25 2008-2012 (cambio iB5)",
+    "url": "https://app.commaoil.com/products/results/91053175/1/print:true",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "foc-olio-cambio",
+    "titolo": "Ford Owners Club – Mk7 gearbox oil change",
+    "url": "https://www.fordownersclub.com/forums/topic/16647-mk7-gearbox-oil-change/",
+    "tipo": "forum"
+  },
+  {
+    "id": "carsguide-cinghia",
+    "titolo": "CarsGuide – Ford Fiesta 2011: quando cambiare la cinghia di distribuzione",
+    "url": "https://www.carsguide.com.au/car-advice/q-and-a/ford-fiesta-2011-when-should-i-change-the-timing-belt-75677",
+    "tipo": "articolo"
+  },
+  {
+    "id": "repco-fiesta-2010",
+    "titolo": "Repco – 2010 Ford Fiesta (intervallo cinghia)",
+    "url": "https://www.repco.co.nz/parts-finder/2010-ford-fiesta",
+    "tipo": "catalogo"
+  },
+  {
+    "id": "carmechanics-fiesta-2009",
+    "titolo": "Car Mechanics – Progetto Fiesta Mk7 1.25 (cinghia 100.000 miglia / 10 anni)",
+    "url": "https://www.pressreader.com/uk/car-mechanics-uk/20180501/281621010917806",
+    "tipo": "articolo"
+  },
+  {
+    "id": "autodoc-p0300",
+    "titolo": "Auto-doc – Codice P0300: significato",
+    "url": "https://club.auto-doc.it/obd-codes/p0300",
+    "tipo": "articolo"
+  },
+  {
+    "id": "autodoc-p0174",
+    "titolo": "Auto-doc – Codice P0174: significato",
+    "url": "https://club.auto-doc.it/obd-codes/p0174",
+    "tipo": "articolo"
+  },
+  {
+    "id": "autodoc-obd-elenco",
+    "titolo": "Auto-doc – Elenco completo codici OBD2",
+    "url": "https://club.auto-doc.it/obd-codes/all",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fibra-panda-gpl",
+    "titolo": "Forum Fibra – Panda 1.2 GPL, spia motore e mancate accensioni (iniettore GPL)",
+    "url": "https://forum.fibra.click/d/54533-panda-12-gpl-spia-motore-mancate-accensioni/16",
+    "tipo": "forum"
+  },
+  {
+    "id": "quotidiano-filtro-gpl",
+    "titolo": "Quotidiano Motori – Quando va cambiato il filtro GPL",
+    "url": "https://motori.quotidiano.net/comefare/manutenzione-va-cambiato-filtro-gpl.htm",
+    "tipo": "articolo"
+  },
+  {
+    "id": "sicurauto-polmone",
+    "titolo": "Sicurauto – Costo sostituzione polmone GPL",
+    "url": "https://www.sicurauto.it/ricambi-e-accessori/tecnica-e-manutenzione/costo-sostituzione-polmone-gpl-meglio-cambiare-o-revisionare/",
+    "tipo": "articolo"
+  },
+  {
+    "id": "motor1-passaggio-gpl-fiesta",
+    "titolo": "Forum Motor1 – Problemi passaggio GPL Fiesta 1.4",
+    "url": "https://forum.motor1.com/topic/146157-problemi-passaggio-gpl-fiesta-14-bzgpl/",
+    "tipo": "forum"
+  },
+  {
+    "id": "fiestaitalia-gpl-soluzione",
+    "titolo": "Ford Fiesta Italia – Problemi andando a GPL? Trovata la soluzione",
+    "url": "https://www.fordfiestaitalia.com/forum/34-problemi-vari/34973-problemi-andando-a-gpl-trovata-la-soluzione.html?start=1500",
+    "tipo": "forum"
+  },
+  {
+    "id": "brc-uso-manutenzione-2021",
+    "titolo": "BRC – Libretto uso e manutenzione impianti GPL (2021)",
+    "url": "https://brc.it/wp-content/uploads/2021/07/Uso_Manutenzione_BRC_2021_LR.pdf",
+    "tipo": "costruttore_gpl"
+  },
+  {
+    "id": "sicurauto-gpl",
+    "titolo": "Sicurauto – Impianto GPL: guida",
+    "url": "https://www.sicurauto.it/sicuredu/impianto-gpl",
+    "tipo": "articolo"
+  },
+  {
+    "id": "autoexpress-richiami",
+    "titolo": "Auto Express – Used Ford Fiesta Mk7: problems and recalls",
+    "url": "https://www.autoexpress.co.uk/ford/fiesta/356270/used-ford-fiesta-mk7-2008-2017-problems-recalls",
+    "tipo": "articolo"
+  },
+  {
+    "id": "autodoc-filtro-aria-fiesta",
+    "titolo": "Autodoc – Sostituzione filtro aria Ford Fiesta",
+    "url": "https://club.autodoc.co.uk/manuals/engine/air-filter/ford/fiesta",
+    "tipo": "articolo"
+  },
+  {
+    "id": "foc-ventola-125-2010",
+    "titolo": "Ford Owners Club – Fiesta 1.25 2010 Mk7: problemi ventola radiatore",
+    "url": "https://www.fordownersclub.com/forums/topic/96480-fiesta-125-2010-mk7-with-ac-coolant-radiator-fan-issues/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-ventola-non-parte",
+    "titolo": "Ford Owners Club – Radiator fan not working when it should",
+    "url": "https://www.fordownersclub.com/forums/topic/137815-radiator-fan-not-working-when-it-should/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-perdita-surriscaldo-125",
+    "titolo": "Ford Owners Club – Coolant loss/overheating Fiesta 1.25 2010",
+    "url": "https://www.fordownersclub.com/forums/topic/128128-coolant-lossoverheating-fiesta-125-2010/",
+    "tipo": "forum"
+  },
+  {
+    "id": "foc-guarnizione-2010",
+    "titolo": "Ford Owners Club – Ford Fiesta 2010: problema guarnizione testata",
+    "url": "https://www.fordownersclub.com/forums/topic/161950-help-needed-%E2%80%93-ford-fiesta-2010-head-gasket-issue/",
+    "tipo": "forum"
+  },
+  {
+    "id": "honestjohn-surriscaldamento",
+    "titolo": "Honest John – Why does my Ford Fiesta keep overheating?",
+    "url": "https://good-garage-guide.honestjohn.co.uk/askhj/answer/86289/why-does-my-ford-fiesta-keep-overheating-",
+    "tipo": "articolo"
+  },
+  {
+    "id": "carchecker-125-mk6",
+    "titolo": "Carchecker – Ford Fiesta Mk6 1.25: punti deboli (termostato)",
+    "url": "https://www.carchecker.pro/reports/ford_fiesta_mk6_1.25.html",
+    "tipo": "articolo",
+    "note": "Generazione precedente, stesso motore."
+  },
+  {
+    "id": "haynes-guarnizione",
+    "titolo": "Haynes – 5 segni di guarnizione della testata bruciata",
+    "url": "https://us.haynes.com/blogs/tips-tutorials/5-signs-you-have-blown-head-gasket-and-how-prevent-it",
+    "tipo": "haynes"
+  },
+  {
+    "id": "7zap-ronzio-gomme",
+    "titolo": "7zap – Gomma che ronza: dentellatura o cuscinetto?",
+    "url": "https://7zap.com/cs/articles/wheels/tire-looks-fine-but-hums-on-one-corner-feathering-cupping-or-hub-bearing-starting-to-talk",
+    "tipo": "articolo"
+  },
+  {
+    "id": "tyrepower-ronzio",
+    "titolo": "Tyrepower – Differenza tra rumore delle gomme e del cuscinetto",
+    "url": "https://www.tyrepower.com.au/news/the-difference-between-tyre-noise-and-wheel-bearing-noise",
+    "tipo": "articolo"
+  },
+  {
+    "id": "autodoc-biellette-mk7",
+    "titolo": "Autodoc – Sostituzione biellette barra stabilizzatrice anteriore Fiesta Mk7 Van",
+    "url": "https://club.autodoc.co.uk/manuals/how-to-change-front-anti-roll-bar-links-on-ford-fiesta-mk7-van-replacement-guide-26293",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rac-biellette",
+    "titolo": "RAC – Anti-roll bar link: manutenzione e sostituzione",
+    "url": "https://www.rac.co.uk/drive/advice/car-maintenance/anti-roll-bar-link-maintenance-and-replacement/",
+    "tipo": "articolo"
+  },
+  {
+    "id": "delphi-biellette",
+    "titolo": "Delphi – Sintomi di una bielletta barra stabilizzatrice guasta",
+    "url": "https://www.delphiautoparts.com/apac/mom/how-to/article/symptoms-of-a-bad-anti-roll-bar-link",
+    "tipo": "articolo"
+  },
+  {
+    "id": "foc-colpo-anteriore",
+    "titolo": "Ford Owners Club – Fiesta knocking from front end",
+    "url": "https://www.fordownersclub.com/forums/topic/154037-fiesta-knocking-from-front-end-running-out-of-ideas/",
+    "tipo": "forum"
+  },
+  {
+    "id": "goparts-pinza-fiesta",
+    "titolo": "Go-Parts – Fiesta 2011-2019: pinza anteriore che si blocca",
+    "url": "https://www.go-parts.com/garage/disc-brake-caliper-ford-fiesta-2011-2019",
+    "tipo": "articolo"
+  },
+  {
+    "id": "ford-wm-2002-accensione",
+    "titolo": "Manuale d'officina Ford Fiesta 2002 (gen. precedente) – 303-07A Accensione, specifiche",
+    "url": "https://workshop-manuals.com/ford/fiesta_2002.25_11.2001/mechanical_repairs/3_powertrain/303_engine/303-07a_engine_ignition/specifications/",
+    "tipo": "manuale_ford_gen_prec",
+    "note": "Candele 15 Nm, viti della bobina 6 Nm. Fiesta 2002-2008, stessa famiglia di motori."
+  },
+  {
+    "id": "video-candele-fiesta-125",
+    "titolo": "MrEdde – Sostituzione candele Ford Fiesta 2010 1.2 (video)",
+    "url": "https://www.youtube.com/watch?v=UQug_lMHlkY",
+    "tipo": "video",
+    "note": "Utile per vedere pozzetti, cavi e accesso. Non è una procedura ufficiale: stacca tutti i cavi insieme e, nelle inquadrature controllate, stringe con il cricchetto senza dinamometrica."
+  },
+  {
+    "id": "ford-uso-it-2012",
+    "titolo": "Ford Fiesta – Manuale dell'utente italiano (edizione 02/2012)",
+    "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/ITITA_CG3545_FTA_og_201202.pdf",
+    "tipo": "manuale_ford",
+    "note": "Documento ufficiale Ford con dati per il 1.25 Duratec. Liquidi e capacità pp. 146-147, coppia dadi ruota p. 163."
+  },
+  {
+    "id": "rta-216-fiesta-vi",
+    "titolo": "RTA n° 216 – Ford Fiesta VI 1.25 82 cv e 1.4 TDCi 68 cv (edizione italiana)",
+    "url": "https://www.revue-technique-auto.fr/RTA/58-ford-eu/fiesta",
+    "tipo": "manuale_tecnico",
+    "note": "Manuale tecnico indipendente, non Ford. Motore pp. 11-21, cambio p. 79, sospensioni p. 89, freni pp. 107-110. Il link porta al catalogo dell’editore (edizione francese B742)."
+  }
+]

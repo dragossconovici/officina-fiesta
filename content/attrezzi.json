@@ -1,0 +1,496 @@
+[
+  {
+    "id": "bussola-candele",
+    "nome": "Bussola per candele",
+    "aCosaServe": "Bussola lunga con un gommino interno che trattiene la candela, così la estrai dal pozzetto senza farla cadere. La misura va verificata (14 o 16 mm).",
+    "costo": {
+      "valore": {
+        "min": 8,
+        "max": 20
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "prolunga",
+    "nome": "Prolunga per cricchetto",
+    "aCosaServe": "Asta che allunga il cricchetto per arrivare alle candele in fondo ai pozzetti.",
+    "costo": {
+      "valore": {
+        "min": 5,
+        "max": 15
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "cricchetto",
+    "nome": "Cricchetto",
+    "aCosaServe": "Manico a scatto su cui si montano le bussole: svita e avvita senza staccare la bussola a ogni giro.",
+    "costo": {
+      "valore": {
+        "min": 10,
+        "max": 30
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "chiave-dinamometrica",
+    "nome": "Chiave dinamometrica",
+    "aCosaServe": "Cricchetto speciale che scatta quando raggiungi la coppia impostata (forza di serraggio, in newton-metro). Per le candele serve un modello per coppie basse.",
+    "costo": {
+      "valore": {
+        "min": 25,
+        "max": 70
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "spessimetro-candele",
+    "nome": "Spessimetro per candele",
+    "aCosaServe": "Calibro a fili o a moneta per misurare la distanza tra gli elettrodi della candela.",
+    "costo": {
+      "valore": {
+        "min": 3,
+        "max": 10
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "aria-compressa",
+    "nome": "Aria compressa o pennello",
+    "aCosaServe": "Per togliere sporco e sabbia dai pozzetti delle candele prima di svitarle, così non cadono nel cilindro.",
+    "costo": {
+      "valore": {
+        "min": 5,
+        "max": 15
+      },
+      "unita": "€",
+      "nota": "stima di gioco (bomboletta)"
+    }
+  },
+  {
+    "id": "tubetto-gomma",
+    "nome": "Tubetto di gomma",
+    "aCosaServe": "Infilato sulla testa della candela, permette di avvitarla a mano: se il filetto non entra dritto il tubetto slitta invece di forzare.",
+    "costo": {
+      "valore": {
+        "min": 0,
+        "max": 3
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "lettore-obd",
+    "nome": "Lettore OBD (adattatore ELM327 + app)",
+    "aCosaServe": "Si collega alla presa diagnostica sotto il cruscotto: legge i codici di errore e i dati in tempo reale della centralina (temperature, giri, correzioni della miscela).",
+    "costo": {
+      "valore": {
+        "min": 10,
+        "max": 30
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "multimetro",
+    "nome": "Multimetro",
+    "aCosaServe": "Strumento che misura tensione (volt), corrente e resistenza. Serve per controllare batteria e sensori.",
+    "costo": {
+      "valore": {
+        "min": 10,
+        "max": 30
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "manometro-benzina",
+    "nome": "Manometro per benzina",
+    "aCosaServe": "Misura la pressione nel circuito della benzina. Va collegato al circuito: lavoro con rischio di incendio, da fare con attenzione o in officina.",
+    "costo": {
+      "valore": {
+        "min": 30,
+        "max": 80
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "chiave-a-pappagallo",
+    "nome": "Pinza a pappagallo",
+    "aCosaServe": "Pinza regolabile per tubi e raccordi. Sui dadi li rovina: non si usa al posto di una chiave.",
+    "costo": {
+      "valore": {
+        "min": 8,
+        "max": 20
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "bussola-21",
+    "nome": "Bussola corta da 21 mm",
+    "aCosaServe": "Bussola normale, corta e senza gommino: troppo corta per i pozzetti delle candele.",
+    "costo": {
+      "valore": {
+        "min": 3,
+        "max": 8
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "cacciavite",
+    "nome": "Cacciavite piatto",
+    "aCosaServe": "Per viti con taglio e per fare leva con delicatezza su clip di plastica.",
+    "costo": {
+      "valore": {
+        "min": 2,
+        "max": 8
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "martello",
+    "nome": "Martello",
+    "aCosaServe": "Utile in carrozzeria e sospensioni; mai su candele, sensori o plastiche.",
+    "costo": {
+      "valore": {
+        "min": 8,
+        "max": 20
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "cric",
+    "nome": "Cric",
+    "aCosaServe": "Solleva l'auto da un punto di sollevamento. Serve solo a sollevare: non si lavora mai sotto un'auto retta dal solo cric.",
+    "costo": {
+      "valore": {
+        "min": 30,
+        "max": 80
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "cavalletti",
+    "nome": "Cavalletti di sicurezza",
+    "aCosaServe": "Supporti regolabili che reggono l'auto sollevata. Obbligatori prima di mettere mani o corpo sotto l'auto.",
+    "costo": {
+      "valore": {
+        "min": 25,
+        "max": 60
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "chiave-ruote",
+    "nome": "Chiave per bulloni ruota",
+    "aCosaServe": "Chiave a croce o bussola lunga per svitare e avvitare i bulloni delle ruote.",
+    "costo": {
+      "valore": {
+        "min": 10,
+        "max": 25
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "chiavi-combinate",
+    "nome": "Chiavi combinate",
+    "aCosaServe": "Chiavi con un lato aperto e uno ad anello, nelle misure più comuni: per dadi e viti dove la bussola non entra.",
+    "costo": {
+      "valore": {
+        "min": 15,
+        "max": 40
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "bussole-set",
+    "nome": "Set di bussole",
+    "aCosaServe": "Bussole di varie misure da montare sul cricchetto, anche con punte Torx e a brugola.",
+    "costo": {
+      "valore": {
+        "min": 20,
+        "max": 60
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "leva",
+    "nome": "Leva / piede di porco",
+    "aCosaServe": "Per fare leva su componenti di sospensione, con cautela e solo dove previsto.",
+    "costo": {
+      "valore": {
+        "min": 8,
+        "max": 20
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "compressore-molle",
+    "nome": "Compressore per molle",
+    "aCosaServe": "Attrezzo con due ganci a vite che comprime la molla del montante per poterlo smontare. Una molla compressa accumula moltissima energia: va usato con estrema attenzione.",
+    "costo": {
+      "valore": {
+        "min": 30,
+        "max": 80
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "brugola-stelo",
+    "nome": "Chiave a brugola/esagonale per lo stelo",
+    "aCosaServe": "Tiene fermo lo stelo dell'ammortizzatore mentre sviti il dado centrale, così non gira.",
+    "costo": {
+      "valore": {
+        "min": 5,
+        "max": 15
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "arretra-pistoncino",
+    "nome": "Arretra-pistoncino (o morsetto)",
+    "aCosaServe": "Spinge indietro il pistoncino della pinza per fare spazio alle pastiglie nuove, più spesse.",
+    "costo": {
+      "valore": {
+        "min": 10,
+        "max": 30
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "spazzola-ferro",
+    "nome": "Spazzola di ferro",
+    "aCosaServe": "Pulisce ruggine e sporco dalle sedi delle pastiglie e dal mozzo.",
+    "costo": {
+      "valore": {
+        "min": 3,
+        "max": 10
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "calibro",
+    "nome": "Calibro",
+    "aCosaServe": "Misura spessori, per esempio quello del disco freno.",
+    "costo": {
+      "valore": {
+        "min": 10,
+        "max": 30
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "comparatore",
+    "nome": "Comparatore con base magnetica",
+    "aCosaServe": "Misura di quanto un disco 'ondeggia' mentre gira (centesimi di millimetro).",
+    "costo": {
+      "valore": {
+        "min": 25,
+        "max": 60
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "pressa",
+    "nome": "Pressa idraulica",
+    "aCosaServe": "Spinge fuori e dentro i cuscinetti piantati a pressione. Attrezzo da officina.",
+    "costo": {
+      "valore": {
+        "min": 150,
+        "max": 400
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "chiave-filtro-olio",
+    "nome": "Chiave per filtro olio",
+    "aCosaServe": "Fascia o calotta che stringe il filtro per svitarlo.",
+    "costo": {
+      "valore": {
+        "min": 8,
+        "max": 20
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "bacinella",
+    "nome": "Bacinella di raccolta",
+    "aCosaServe": "Raccoglie olio o liquido scaricati. Vanno poi portati a un centro di raccolta, mai nel tombino.",
+    "costo": {
+      "valore": {
+        "min": 8,
+        "max": 20
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "imbuto",
+    "nome": "Imbuto",
+    "aCosaServe": "Per versare olio o liquido senza sporcare il motore.",
+    "costo": {
+      "valore": {
+        "min": 3,
+        "max": 8
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "rampe",
+    "nome": "Rampe",
+    "aCosaServe": "Rampe su cui salire con le ruote anteriori per lavorare sotto l'auto più stabilmente del cric.",
+    "costo": {
+      "valore": {
+        "min": 40,
+        "max": 80
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "tester-batteria",
+    "nome": "Tester batteria",
+    "aCosaServe": "Strumento che prova la batteria sotto carico e ne stima lo stato di salute.",
+    "costo": {
+      "valore": {
+        "min": 25,
+        "max": 60
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "pinza-amperometrica",
+    "nome": "Pinza amperometrica",
+    "aCosaServe": "Misura la corrente che passa in un cavo senza scollegarlo: utile per cercare chi scarica la batteria a auto spenta.",
+    "costo": {
+      "valore": {
+        "min": 30,
+        "max": 70
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "tester-co2-liquido",
+    "nome": "Tester gas combusti nel liquido",
+    "aCosaServe": "Un liquido reagente che cambia colore se nel circuito di raffreddamento ci sono gas di scarico (guarnizione della testata).",
+    "costo": {
+      "valore": {
+        "min": 30,
+        "max": 60
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "pompa-prova-circuito",
+    "nome": "Pompa prova pressione circuito",
+    "aCosaServe": "Mette in pressione il circuito di raffreddamento a motore freddo per trovare le perdite.",
+    "costo": {
+      "valore": {
+        "min": 40,
+        "max": 100
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "chiave-cinghia",
+    "nome": "Chiave per tenditore cinghia",
+    "aCosaServe": "Chiave sottile per allentare il tenditore della cinghia servizi.",
+    "costo": {
+      "valore": {
+        "min": 15,
+        "max": 40
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "smontagomme",
+    "nome": "Smontagomme",
+    "aCosaServe": "Macchina da gommista per togliere il pneumatico dal cerchio. Non serve per le sospensioni.",
+    "costo": {
+      "valore": {
+        "min": 500,
+        "max": 1500
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  },
+  {
+    "id": "saldatrice",
+    "nome": "Saldatrice",
+    "aCosaServe": "Unisce parti metalliche fondendole. Non si usa mai su componenti di sospensione o freno.",
+    "costo": {
+      "valore": {
+        "min": 100,
+        "max": 400
+      },
+      "unita": "€",
+      "nota": "stima di gioco"
+    }
+  }
+]

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" role="img" aria-label="Schema dell'impianto GPL">
+  <rect class="sfondo" x="200" y="20" width="145" height="44" rx="8"/>
+  <text class="nota" x="272" y="47" text-anchor="middle">collettore di aspirazione</text>
+  <g class="filo">
+    <path d="M70 250 V200"/>
+    <path d="M70 160 V120 H120"/>
+    <path d="M180 120 H230 V110"/>
+    <path d="M140 220 C180 220 210 210 230 200"/>
+    <path d="M60 30 H150"/>
+  </g>
+  <text class="nota" x="78" y="232">gas liquido</text>
+  <text class="nota" x="160" y="150">gas evaporato</text>
+
+  <g id="serbatoio-gpl" class="comp">
+    <rect x="16" y="250" width="150" height="56" rx="26"/>
+    <text x="91" y="283" text-anchor="middle">Serbatoio + multivalvola</text>
+  </g>
+
+  <g id="filtri-gpl" class="comp">
+    <rect x="50" y="160" width="40" height="40" rx="6"/>
+    <text x="70" y="184" text-anchor="middle" class="piccolo">filtri</text>
+  </g>
+
+  <g id="riduttore-gpl" class="comp">
+    <circle cx="150" cy="120" r="30"/>
+    <text x="150" y="124" text-anchor="middle" class="piccolo">riduttore</text>
+  </g>
+
+  <g id="iniettori-gpl" class="comp">
+    <rect x="210" y="66" width="120" height="44" rx="6"/>
+    <text x="270" y="93" text-anchor="middle" class="piccolo">iniettori GPL</text>
+  </g>
+
+  <g id="centralina-gpl" class="comp">
+    <rect x="230" y="180" width="110" height="44" rx="6"/>
+    <text x="285" y="207" text-anchor="middle" class="piccolo">centralina gas</text>
+  </g>
+
+  <g id="commutatore-gpl" class="comp">
+    <rect x="16" y="12" width="44" height="36" rx="6"/>
+    <text x="38" y="66" text-anchor="middle" class="piccolo">commutatore</text>
+  </g>
+  <text class="nota" x="150" y="26">all'abitacolo</text>
+</svg>

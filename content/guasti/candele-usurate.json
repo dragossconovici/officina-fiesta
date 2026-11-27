@@ -1,0 +1,21 @@
+{
+  "id": "candele-usurate",
+  "nome": "Candele consumate",
+  "componente": "candele",
+  "procedura": "sostituzione-candele",
+  "spiegazione": "Gli elettrodi delle candele si sono consumati e la distanza tra loro è aumentata. A freddo la miscela si accende con più difficoltà e serve una scintilla forte, che le candele consumate non danno più. Con il GPL le candele si consumano prima.",
+  "sintomi": [
+    "avviamento-lungo-freddo",
+    "minimo-irregolare",
+    "strappi-accelerazione"
+  ],
+  "riparazione": "Sostituzione delle quattro candele (lavoro fai da te, vedi la procedura in Officina).",
+  "frequenza": "documentata",
+  "fonti": [
+    "motor1-gpl-manutenzione",
+    "sicurauto-gpl-manutenzione"
+  ],
+  "osservazioni": {
+    "smonta-candele": "usurate"
+  }
+}

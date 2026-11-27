@@ -1,0 +1,19 @@
+{
+  "procedura": null,
+  "id": "termostato-bloccato",
+  "nome": "Termostato bloccato chiuso",
+  "componente": "termostato",
+  "spiegazione": "Il termostato non si apre più: il liquido resta nel motore e non va al radiatore, quindi la temperatura sale anche in marcia.",
+  "sintomi": [
+    "temperatura-alta"
+  ],
+  "riparazione": "Sostituzione del termostato (sul 1.25 spesso insieme alla scatola).",
+  "frequenza": "documentata",
+  "fonti": [
+    "carchecker-125-mk6",
+    "foc-termostato-mk7"
+  ],
+  "osservazioni": {
+    "tubo-radiatore-caldo": "freddo"
+  }
+}

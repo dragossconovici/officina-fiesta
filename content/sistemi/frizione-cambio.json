@@ -1,0 +1,18 @@
+{
+  "id": "frizione-cambio",
+  "nome": "Frizione e cambio",
+  "ordine": 7,
+  "descrizione": "Frizione a comando idraulico e cambio manuale a 5 marce (IB5).",
+  "svg": "frizione-cambio.svg",
+  "componenti": [
+    "pompa-frizione",
+    "cilindretto-frizione",
+    "disco-frizione",
+    "cambio-ib5"
+  ],
+  "avvisi": [
+    "auto-sollevata"
+  ],
+  "soloInstallatore": false,
+  "stato": "completo"
+}

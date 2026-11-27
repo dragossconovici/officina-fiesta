@@ -1,0 +1,19 @@
+{
+  "procedura": null,
+  "id": "disco-frizione-consumato",
+  "nome": "Disco frizione consumato",
+  "componente": "disco-frizione",
+  "spiegazione": "Il materiale d'attrito del disco è finito: la molla non riesce più a tenerlo stretto sotto sforzo e slitta. Il segno tipico è la frizione che attacca molto in alto.",
+  "sintomi": [
+    "frizione-slitta"
+  ],
+  "riparazione": "Sostituzione del kit frizione (conviene cambiare anche il cilindretto concentrico): officina.",
+  "frequenza": "possibile",
+  "fonti": [
+    "honestjohn-frizione"
+  ],
+  "osservazioni": {
+    "prova-slittamento": "slitta",
+    "punto-stacco": "alto"
+  }
+}

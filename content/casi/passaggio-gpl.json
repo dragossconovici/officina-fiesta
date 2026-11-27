@@ -1,0 +1,23 @@
+{
+  "id": "passaggio-gpl",
+  "titolo": "Minimo irregolare e spegnimenti a gas",
+  "difficolta": 3,
+  "racconto": "Quando l'impianto passa da benzina a gas il motore a volte vuole spegnersi, e al semaforo a gas il minimo balla. Un paio di volte si è proprio spento.",
+  "domandeCliente": [
+    { "domanda": "Va meglio a benzina?", "risposta": "Mi sembra di sì, ma vado quasi sempre a gas e non ho provato a lungo." },
+    { "domanda": "Perde potenza in salita o sorpasso?", "risposta": "Adesso che me lo chiede... a volte in salita sembra sedersi." },
+    { "domanda": "Quando hai fatto l'ultima manutenzione del GPL?", "risposta": "Non me lo ricordo, l'impianto c'era già quando l'ho comprata." },
+    { "domanda": "La spia motore si accende?", "risposta": "No, almeno finora." }
+  ],
+  "guastiPossibili": [
+    { "guasto": "filtro-gpl-intasato", "peso": 3 },
+    { "guasto": "riduttore-gpl-usurato", "peso": 2 },
+    { "guasto": "taratura-gpl-sbagliata", "peso": 2 },
+    { "guasto": "perdita-aria-aspirazione", "peso": 1 }
+  ],
+  "controlliDisponibili": ["prova-solo-benzina", "ascolta-sibilo", "obd-correzioni-miscela", "diagnosi-centralina-gas"],
+  "sostituzioniPossibili": ["filtri-gpl", "revisione-riduttore", "taratura-gpl", "tubetto-aspirazione"],
+  "percorsoConsigliato": ["ascolta-sibilo", "prova-solo-benzina", "obd-correzioni-miscela", "diagnosi-centralina-gas"],
+  "ragionamento": "La domanda chiave è: il difetto c'è anche a benzina? Se sì, il problema è nel motore (una presa d'aria, una candela, un sensore) e l'impianto GPL lo mette solo più in evidenza. Se a benzina sparisce, il problema è nell'impianto gas.\n\nPrima i controlli gratuiti o quasi: ascoltare il vano motore al minimo (una presa d'aria spesso fischia) e qualche giorno solo a benzina. Con il lettore OBD si guardano le correzioni della miscela a benzina: se la centralina aggiunge molta benzina al minimo, entra aria non misurata.\n\nSe il difetto è solo a gas, la diagnosi vera la fa l'installatore leggendo la centralina gas: pressione che cala sotto sforzo (filtri), pressione instabile (riduttore), oppure taratura da rifare. Ordine dei costi: i filtri sono la spesa minore e la manutenzione più trascurata, la revisione del riduttore la più cara. Ricorda: sul circuito del gas mette le mani solo l'installatore.",
+  "fonti": ["quotidiano-filtro-gpl", "sicurauto-polmone", "texa-g12b-gpl", "autodoc-p0171", "motor1-passaggio-gpl-fiesta", "fiestaitalia-gpl-soluzione"]
+}

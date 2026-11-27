@@ -1,0 +1,18 @@
+{
+  "id": "avviamento-ricarica",
+  "nome": "Avviamento e ricarica",
+  "ordine": 6,
+  "descrizione": "La batteria alimenta il motorino di avviamento che fa girare il motore finché non parte; poi l’alternatore ricarica la batteria.",
+  "svg": "avviamento-ricarica.svg",
+  "componenti": [
+    "batteria",
+    "motorino-avviamento",
+    "alternatore",
+    "cinghia-servizi"
+  ],
+  "avvisi": [
+    "batteria"
+  ],
+  "soloInstallatore": false,
+  "stato": "completo"
+}

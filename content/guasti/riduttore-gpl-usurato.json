@@ -1,0 +1,21 @@
+{
+  "procedura": null,
+  "id": "riduttore-gpl-usurato",
+  "nome": "Riduttore GPL con membrane invecchiate",
+  "componente": "riduttore-gpl",
+  "spiegazione": "Le membrane interne del riduttore hanno perso elasticità: la pressione del gas non è più stabile, e il motore oscilla al minimo o si spegne nel passaggio da benzina a gas.",
+  "sintomi": [
+    "spegnimento-passaggio-gpl",
+    "minimo-irregolare"
+  ],
+  "riparazione": "Revisione o sostituzione del riduttore: solo installatore.",
+  "frequenza": "documentata",
+  "fonti": [
+    "sicurauto-polmone",
+    "fiestaitalia-difficolta-avviamento"
+  ],
+  "osservazioni": {
+    "prova-solo-benzina": "sparisce",
+    "diagnosi-centralina-gas": "pressione-instabile"
+  }
+}

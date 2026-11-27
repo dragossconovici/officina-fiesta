@@ -1,0 +1,96 @@
+[
+  {
+    "id": "testata-valvole",
+    "nome": "Testata, valvole e punterie",
+    "sistema": "motore",
+    "svgId": "testata-valvole",
+    "cosaFa": "Nella [[testata]] ci sono 16 valvole (4 per cilindro) che aprono e chiudono i condotti di aria e scarico, spinte da due alberi a camme. Tra camma e valvola c'è una punteria meccanica: deve restare un piccolo gioco, così la valvola chiude bene anche quando si dilata col calore.",
+    "comeSiRompe": "Con il GPL le sedi delle valvole si consumano e il gioco si riduce. Il tuo motore ha punterie meccaniche, che non lo recuperano da sole: se il gioco sparisce la valvola non chiude del tutto, il cilindro perde compressione e la valvola può bruciarsi.",
+    "sintomi": [
+      "minimo-irregolare",
+      "avviamento-lungo-freddo"
+    ],
+    "collegatoA": [
+      "cinghia-distribuzione",
+      "candele",
+      "collettore-scarico"
+    ],
+    "datiTecnici": [
+      "gioco-valvole"
+    ],
+    "procedure": []
+  },
+  {
+    "id": "cinghia-distribuzione",
+    "nome": "Cinghia di distribuzione",
+    "sistema": "motore",
+    "svgId": "cinghia-distribuzione",
+    "cosaFa": "Cinghia dentata che collega l'albero motore agli alberi a camme, così le valvole si aprono esattamente al momento giusto rispetto ai pistoni. Lavora a secco, sotto un coperchio di plastica sul lato del motore.",
+    "comeSiRompe": "Invecchia con km e anni: la gomma si indurisce e si crepa, i denti si consumano, il tenditore cede. Spesso si rompe senza preavviso. Se il motore è di tipo 'interferente' (da verificare per il 1.25), la rottura fa urtare valvole e pistoni: danni gravi. Sulla tua auto non si sa quando è stata cambiata.",
+    "sintomi": [],
+    "collegatoA": [
+      "testata-valvole"
+    ],
+    "datiTecnici": [
+      "intervallo-cinghia"
+    ],
+    "procedure": []
+  },
+  {
+    "id": "olio-motore",
+    "nome": "Olio motore e coppa",
+    "sistema": "motore",
+    "svgId": "olio-motore",
+    "cosaFa": "L'olio sta nella coppa sotto il motore. Una pompa lo manda a cuscinetti, alberi a camme e pistoni: lubrifica, raffredda e porta via lo sporco. L'astina permette di controllarne il livello.",
+    "comeSiRompe": "Invecchia e perde le sue proprietà; il livello cala se il motore ne consuma o perde. Ford considera accettabile fino a 0,5 L ogni 1000 km sul motore della generazione precedente.",
+    "sintomi": [],
+    "collegatoA": [
+      "filtro-olio",
+      "testata-valvole"
+    ],
+    "datiTecnici": [
+      "capacita-olio",
+      "specifica-olio",
+      "coppia-tappo-olio"
+    ],
+    "procedure": [
+      "cambio-olio-filtro"
+    ]
+  },
+  {
+    "id": "filtro-olio",
+    "nome": "Filtro dell'olio",
+    "sistema": "motore",
+    "svgId": "filtro-olio",
+    "cosaFa": "Cartuccia avvitata sul basamento che trattiene le particelle sporche dell'olio.",
+    "comeSiRompe": "Si intasa con il tempo: una valvola interna lascia allora passare olio non filtrato. Si cambia a ogni cambio d'olio.",
+    "sintomi": [],
+    "collegatoA": [
+      "olio-motore"
+    ],
+    "datiTecnici": [
+      "capacita-olio"
+    ],
+    "procedure": [
+      "cambio-olio-filtro"
+    ]
+  },
+  {
+    "id": "filtro-aria",
+    "nome": "Filtro dell'aria",
+    "sistema": "motore",
+    "svgId": "filtro-aria",
+    "cosaFa": "Pannello di carta pieghettata nella scatola dell'aspirazione: trattiene polvere e sabbia prima che l'aria entri nel motore.",
+    "comeSiRompe": "Si intasa di polvere: il motore respira peggio e consuma di più. Si controlla e si sostituisce periodicamente.",
+    "sintomi": [
+      "consumi-alti"
+    ],
+    "collegatoA": [
+      "iniettori-benzina"
+    ],
+    "datiTecnici": [],
+    "procedure": [
+      "sostituzione-filtro-aria"
+    ]
+  }
+]

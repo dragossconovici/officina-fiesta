@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" role="img" aria-label="Schema dell'accensione">
+  <!-- testata e cilindri (sfondo, non cliccabile) -->
+  <rect class="sfondo" x="150" y="150" width="190" height="120" rx="10"/>
+  <text class="nota" x="245" y="290" text-anchor="middle">testata e 4 cilindri</text>
+  <g class="sfondo-linee">
+    <line x1="197" y1="150" x2="197" y2="270"/>
+    <line x1="245" y1="150" x2="245" y2="270"/>
+    <line x1="293" y1="150" x2="293" y2="270"/>
+  </g>
+  <text class="nota" x="174" y="262" text-anchor="middle">1</text>
+  <text class="nota" x="221" y="262" text-anchor="middle">2</text>
+  <text class="nota" x="269" y="262" text-anchor="middle">3</text>
+  <text class="nota" x="317" y="262" text-anchor="middle">4</text>
+
+  <!-- collegamenti -->
+  <g class="filo">
+    <path d="M80 70 H150"/>
+    <path d="M60 95 V250 H110"/>
+  </g>
+
+  <g id="centralina-motore" class="comp">
+    <rect x="16" y="45" width="88" height="50" rx="6"/>
+    <text x="60" y="66" text-anchor="middle">Centralina</text>
+    <text x="60" y="82" text-anchor="middle">motore</text>
+  </g>
+
+  <g id="bobina" class="comp">
+    <rect x="150" y="45" width="150" height="50" rx="6"/>
+    <text x="225" y="74" text-anchor="middle">Bobina</text>
+  </g>
+
+  <g id="cavi-candela" class="comp">
+    <path class="tratto" d="M170 95 C170 120 174 130 174 168"/>
+    <path class="tratto" d="M205 95 C205 120 221 130 221 168"/>
+    <path class="tratto" d="M245 95 C245 120 269 130 269 168"/>
+    <path class="tratto" d="M285 95 C285 120 317 130 317 168"/>
+    <text x="345" y="135" text-anchor="end">cavi</text>
+  </g>
+
+  <g id="candele" class="comp">
+    <rect x="166" y="168" width="16" height="34" rx="3"/>
+    <rect x="213" y="168" width="16" height="34" rx="3"/>
+    <rect x="261" y="168" width="16" height="34" rx="3"/>
+    <rect x="309" y="168" width="16" height="34" rx="3"/>
+    <text x="245" y="225" text-anchor="middle">candele</text>
+  </g>
+
+  <g id="sensore-albero-motore" class="comp">
+    <circle cx="125" cy="250" r="16"/>
+    <text x="125" y="290" text-anchor="middle">sensore</text>
+    <text x="125" y="304" text-anchor="middle">albero motore</text>
+  </g>
+</svg>

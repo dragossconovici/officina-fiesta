@@ -1,0 +1,24 @@
+{
+  "procedura": null,
+  "id": "perdita-scatola-termostato",
+  "nome": "Perdita dalla scatola del termostato",
+  "componente": "termostato",
+  "spiegazione": "La scatola di plastica del termostato (o la sua guarnizione) perde: il liquido cala piano piano finché ne manca abbastanza da far salire la temperatura. È un punto debole noto di questo motore.",
+  "sintomi": [
+    "perdita-liquido",
+    "temperatura-alta"
+  ],
+  "riparazione": "Sostituzione di scatola, guarnizione e termostato; rabbocco e spurgo.",
+  "frequenza": "documentata",
+  "fonti": [
+    "foc-termostato-mk7",
+    "foc-scatola-termostato-125",
+    "foc-perdita-liquido",
+    "haynes-mk7-problemi"
+  ],
+  "osservazioni": {
+    "livello-vaschetta": "basso",
+    "ispezione-perdite-liquido": "crosta-termostato",
+    "prova-pressione-circuito": "perde-fuori"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "procedura": null,
+  "id": "guarnizione-testata",
+  "nome": "Guarnizione della testata danneggiata",
+  "componente": "testata-valvole",
+  "spiegazione": "La guarnizione tra testata e basamento non tiene più: i gas di combustione entrano nel circuito del liquido e lo spingono fuori. Spesso è la conseguenza di un surriscaldamento precedente.",
+  "sintomi": [
+    "temperatura-alta",
+    "perdita-liquido"
+  ],
+  "riparazione": "Sostituzione della guarnizione con controllo della planarità della testata: lavoro da officina, costoso.",
+  "frequenza": "possibile",
+  "fonti": [
+    "foc-guarnizione-2010",
+    "haynes-guarnizione"
+  ],
+  "osservazioni": {
+    "livello-vaschetta": "basso",
+    "prova-pressione-circuito": "perde-dentro",
+    "test-gas-combusti": "positivo"
+  }
+}

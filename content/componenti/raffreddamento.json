@@ -1,0 +1,47 @@
+[
+  {
+    "id": "radiatore", "nome": "Radiatore", "sistema": "raffreddamento", "svgId": "radiatore",
+    "cosaFa": "Il radiatore sta davanti, dietro la griglia. Il liquido caldo ci passa dentro e cede calore all'aria che lo attraversa.",
+    "comeSiRompe": "Le alette si intasano di sporco, oppure il radiatore perde liquido per corrosione o per un urto.",
+    "sintomi": ["temperatura-alta"],
+    "collegatoA": ["termostato", "ventola-radiatore", "vaschetta-espansione"],
+    "datiTecnici": ["capacita-liquido-raffreddamento"],
+    "procedure": ["sostituzione-liquido-raffreddamento"]
+  },
+  {
+    "id": "termostato", "nome": "Termostato e scatola termostato", "sistema": "raffreddamento", "svgId": "termostato",
+    "cosaFa": "Valvola che a motore freddo resta chiusa (il liquido gira solo nel motore e scalda prima) e si apre quando il motore è caldo, mandando il liquido al radiatore. Sul 1.25 è in una scatola di plastica avvitata al motore.",
+    "comeSiRompe": "Può bloccarsi chiuso (il motore surriscalda) o aperto (il motore scalda poco, riscaldamento tiepido). La scatola di plastica e la sua guarnizione sono un punto di perdita frequente su questo motore.",
+    "sintomi": ["temperatura-alta", "perdita-liquido"],
+    "collegatoA": ["radiatore", "sensore-ect", "pompa-acqua"],
+    "datiTecnici": ["coppia-scatola-termostato"],
+    "procedure": []
+  },
+  {
+    "id": "pompa-acqua", "nome": "Pompa del liquido (pompa acqua)", "sistema": "raffreddamento", "svgId": "pompa-acqua",
+    "cosaFa": "Fa circolare il liquido di raffreddamento nel motore e verso il radiatore. È trascinata da una cinghia (quale delle due è da verificare sul tuo motore).",
+    "comeSiRompe": "La guarnizione dell'albero perde (gocce o crosta sotto la pompa) o il cuscinetto fa rumore. Raramente la girante si consuma e la circolazione cala.",
+    "sintomi": ["temperatura-alta", "perdita-liquido"],
+    "collegatoA": ["termostato", "radiatore"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "ventola-radiatore", "nome": "Elettroventola", "sistema": "raffreddamento", "svgId": "ventola-radiatore",
+    "cosaFa": "Ventilatore elettrico dietro il radiatore. Si accende quando l'aria di marcia non basta, per esempio in coda o al minimo con il motore caldo.",
+    "comeSiRompe": "Si guasta il motorino, il relè o il fusibile: in autostrada tutto bene, ma in coda la temperatura sale.",
+    "sintomi": ["temperatura-alta"],
+    "collegatoA": ["radiatore", "centralina-motore"],
+    "datiTecnici": [],
+    "procedure": []
+  },
+  {
+    "id": "vaschetta-espansione", "nome": "Vaschetta di espansione", "sistema": "raffreddamento", "svgId": "vaschetta-espansione",
+    "cosaFa": "Serbatoio trasparente con i segni MIN e MAX. Accoglie il liquido che si dilata col calore. Il tappo tiene il circuito in pressione.",
+    "comeSiRompe": "Il livello che cala indica una perdita. Mai aprire il tappo a motore caldo: il liquido bollente esce in pressione.",
+    "sintomi": ["perdita-liquido"],
+    "collegatoA": ["radiatore"],
+    "datiTecnici": ["tipo-liquido-raffreddamento"],
+    "procedure": ["sostituzione-liquido-raffreddamento"]
+  }
+]
