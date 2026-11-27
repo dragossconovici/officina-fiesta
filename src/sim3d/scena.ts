@@ -17,8 +17,7 @@ import { creaVanoMk7, impostaXPozzetti, impostaYTesta, POZZETTI_Z, USCITE_BOBINA
 import { creaCapannone } from './capannone';
 import { SuoniAuto } from './suoni';
 import { cambiaMarcia, MONDO, partenza, passoGuida, rimettiInPista, statoGuida, type StatoGuida } from './guida';
-import { creaAbitacolo, creaAperture, montaPlanciaScan, type Apertura } from './aperture';
-import { caricaScanPlancia } from './scanPlancia';
+import { creaAbitacolo, creaAperture, type Apertura } from './aperture';
 import { caricaScanVano, creaOcclusore, creaRaccordo, creaTexturaPozzetto, daScan, POZZETTI_SCAN, ritagliaCavi, ritagliaPezzi, type CavoScan, type ScanVano } from './scanVano';
 
 
@@ -206,12 +205,6 @@ export class ScenaOfficina {
     g.modello.updateMatrixWorld(true);
     this.aperture = creaAperture(g.modello);
     this.abitacolo = creaAbitacolo(g.modello);
-    // plancia scansionata dell'auto dell'utente: se manca resta quella generata
-    caricaScanPlancia()
-      .then((p) => {
-        if (!this.fermo && this.abitacolo) montaPlanciaScan(this.abitacolo, p);
-      })
-      .catch((e) => console.info('Scansione della plancia non disponibile, uso quella generata:', e?.message ?? e));
     this.modelloCaricato = true;
     this.datiGlb = g;
     this.unisciScanECarrozzeria();

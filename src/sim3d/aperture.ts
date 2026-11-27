@@ -581,14 +581,11 @@ export function creaAbitacolo(modello: THREE.Object3D) {
   };
 
   box(1.34, 2.5, 0.03, 0, 0.18, 0.36, scuro); // pavimento
-  // pezzi che la scansione della plancia sostituisce, se disponibile
-  const generati: THREE.Object3D[] = [];
-  generati.push(box(1.38, 0.42, 0.26, 0, -0.86, 0.9, plancia, 0.28)); // plancia
-  // parafiamma e pannello sotto il volante: la scansione non arriva fin qui, quindi ha il colore della sua plastica
-  box(1.38, 0.3, 0.42, 0, -1.1, 0.5, new THREE.MeshBasicMaterial({ color: 0x343a40 }));
-  generati.push(box(0.24, 0.5, 0.3, 0, -0.68, 0.72, plancia)); // consolle centrale
-  generati.push(box(0.17, 0.75, 0.13, 0, -0.08, 0.46, scuro)); // tunnel e leva
-  generati.push(box(0.32, 0.12, 0.09, 0.37, -0.66, 1.03, scuro)); // cupolino strumenti
+  box(1.38, 0.42, 0.26, 0, -0.86, 0.9, plancia, 0.28); // plancia
+  box(1.38, 0.3, 0.42, 0, -0.98, 0.58, scuro); // parafiamma
+  box(0.24, 0.5, 0.3, 0, -0.68, 0.72, plancia); // consolle centrale
+  box(0.17, 0.75, 0.13, 0, -0.08, 0.46, scuro); // tunnel e leva
+  box(0.32, 0.12, 0.09, 0.37, -0.66, 1.03, scuro); // cupolino strumenti
   box(1.02, 1.42, 0.012, 0, 0.36, 1.44, cielo); // cielo del tetto, più stretto della lamiera
   box(1.2, 0.46, 0.025, 0, 1.31, 0.62, scuro); // piano del bagagliaio, tutto dentro la scocca
   for (const l of [1, -1]) box(0.018, 0.46, 0.42, l * 0.6, 1.31, 0.83, scuro); // fianchi del bagagliaio
@@ -610,7 +607,6 @@ export function creaAbitacolo(modello: THREE.Object3D) {
   strumenti.position.set(0.37, -0.6, 1.0);
   strumenti.rotation.x = Math.PI / 2;
   g.add(strumenti);
-  generati.push(strumenti);
 
   const sedile = new THREE.Group();
   const cuscino = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.52, 0.14, 3, 3, 2), tessuto);
@@ -662,29 +658,9 @@ export function creaAbitacolo(modello: THREE.Object3D) {
   piantone.position.set(0.37, -0.55, 0.85);
   piantone.rotation.x = 0.42;
   g.add(piantone);
-  generati.push(portaVolante, piantone);
 
   const occhio = new THREE.Object3D();
   occhio.position.set(0.37, 0.16, 1.22);
   g.add(occhio);
-  return { gruppo: g, volante: volante as THREE.Object3D, occhio, guidatore, generati };
-}
-
-/** Monta la plancia scansionata al posto di quella generata: da qui in poi lo sterzo fa girare il volante vero. */
-export function montaPlanciaScan(ab: NonNullable<ReturnType<typeof creaAbitacolo>>, scan: { resto: THREE.Mesh; volante: THREE.Group }) {
-  ab.generati.forEach((o) => (o.visible = false));
-  ab.gruppo.add(scan.resto, scan.volante);
-  // fondo della plancia dove la scansione non è arrivata (estremità verso le portiere): arretrato dietro le superfici vere
-  // solo alle estremità: al centro coprirebbe quadro strumenti e bocchette
-  const matFondo = new THREE.MeshBasicMaterial({ color: 0x343a40 });
-  for (const l of [1, -1]) {
-    const fondo = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.36, 0.3), matFondo);
-    fondo.position.set(l * 0.57, -0.98, 0.93);
-    ab.gruppo.add(fondo);
-  }
-  ab.volante = scan.volante.userData.rotante as THREE.Object3D;
-  // guidatore e punto di vista centrati sul volante reale
-  const x = scan.volante.position.x;
-  ab.guidatore.position.x = x;
-  ab.occhio.position.x = x;
+  return { gruppo: g, volante, occhio };
 }
